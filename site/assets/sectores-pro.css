@@ -72,7 +72,7 @@ body.page-sectores .page-hero .lead {
 }
 
 .sec-stat small {
-  font: 600 9.5px/1.1 var(--mono);
+  font: 600 12px/1.1 var(--mono);
   letter-spacing: 0.13em;
   text-transform: uppercase;
   color: var(--ink-soft);
@@ -84,7 +84,7 @@ body.page-sectores .page-hero .lead {
 }
 
 .sec-stat span {
-  font: 400 11.5px/1.35 var(--ui);
+  font: 400 12.5px/1.35 var(--ui);
   color: var(--ink-soft);
 }
 
@@ -133,7 +133,7 @@ body.page-sectores .page-hero .lead {
   border-radius: 99px;
   background: color-mix(in srgb, var(--surface-2) 60%, var(--paper));
   color: var(--ink);
-  font: 400 13px/1.2 var(--ui);
+  font: 400 14px/1.2 var(--ui);
   padding: 9px 36px 9px 38px;
   box-shadow: var(--recess);
   transition: border-color 0.2s, box-shadow 0.2s;
@@ -160,7 +160,7 @@ body.page-sectores .page-hero .lead {
   border: none;
   background: color-mix(in srgb, var(--line-strong) 45%, transparent);
   color: var(--ink);
-  font: 600 12px/1 var(--ui);
+  font: 600 14px/1 var(--ui);
   display: none;
   place-items: center;
 }
@@ -177,7 +177,7 @@ body.page-sectores .page-hero .lead {
 }
 
 .sec-count-badge {
-  font: 600 10.5px/1 var(--mono);
+  font: 600 12.5px/1 var(--mono);
   letter-spacing: 0.08em;
   color: var(--ink-soft);
   padding: 7px 11px;
@@ -199,7 +199,7 @@ body.page-sectores .page-hero .lead {
   border: none;
   background: transparent;
   color: var(--ink-soft);
-  font: 500 12px/1 var(--ui);
+  font: 500 14px/1 var(--ui);
   padding: 7px 13px;
   border-radius: 99px;
   transition: transform 0.2s var(--ease), background-color 0.2s var(--ease);
@@ -229,7 +229,7 @@ body.page-sectores .page-hero .lead {
 }
 
 .chip-ct {
-  font: 600 10px/1 var(--mono);
+  font: 600 12px/1 var(--mono);
   padding: 2px 6px;
   border-radius: 99px;
   background: color-mix(in srgb, var(--line-strong) 40%, transparent);
@@ -277,7 +277,7 @@ body.page-sectores .page-hero .lead {
 [data-theme="night"] body.page-sectores .atlas-rail::-webkit-scrollbar-thumb { background: rgba(236, 207, 166, 0.28); }
 
 .atlas-rail-hd {
-  font: 600 9.5px/1 var(--mono);
+  font: 600 12px/1 var(--mono);
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--ink-soft);
@@ -337,12 +337,12 @@ body.page-sectores .page-hero .lead {
 
 .atlas-nav-meta strong {
   display: block;
-  font: 600 13px/1.2 var(--ui);
+  font: 600 14px/1.2 var(--ui);
 }
 
 .atlas-nav-meta small {
   display: block;
-  font: 500 10px/1.25 var(--mono);
+  font: 500 12px/1.25 var(--mono);
   opacity: 0.78;
   margin-top: 2px;
   white-space: nowrap;
@@ -351,7 +351,7 @@ body.page-sectores .page-hero .lead {
 }
 
 .atlas-nav-num {
-  font: 600 10px/1 var(--mono);
+  font: 600 12px/1 var(--mono);
   opacity: 0.65;
 }
 
@@ -385,7 +385,7 @@ body.page-sectores .page-hero .lead {
 }
 
 .atlas-title-wrap small {
-  font: 600 10px/1 var(--mono);
+  font: 600 12px/1 var(--mono);
   letter-spacing: 0.15em;
   text-transform: uppercase;
   color: var(--ink-soft);
@@ -430,14 +430,14 @@ body.page-sectores .page-hero .lead {
 }
 
 .atlas-kpi span {
-  font: 600 9px/1 var(--mono);
+  font: 600 12px/1 var(--mono);
   letter-spacing: 0.11em;
   text-transform: uppercase;
   color: var(--ink-soft);
 }
 
 .atlas-kpi b {
-  font: 600 13.5px/1.2 var(--ui);
+  font: 600 14px/1.2 var(--ui);
   color: var(--ink);
 }
 
@@ -451,7 +451,7 @@ body.page-sectores .page-hero .lead {
 }
 
 .atlas-pipe-lbl {
-  font: 600 10px/1 var(--mono);
+  font: 600 12px/1 var(--mono);
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--ink-soft);
@@ -462,7 +462,7 @@ body.page-sectores .page-hero .lead {
   border-radius: 99px;
   background: var(--paper);
   color: var(--ink);
-  font: 500 11.5px/1 var(--mono);
+  font: 500 12.5px/1 var(--mono);
   padding: 6px 12px;
   display: inline-flex;
   align-items: center;
@@ -512,13 +512,13 @@ body.page-sectores .page-hero .lead {
 }
 
 .atlas-step small {
-  font: 600 9.5px/1.1 var(--mono);
+  font: 600 12px/1.1 var(--mono);
   letter-spacing: 0.11em;
   color: var(--ink-soft);
 }
 
 .atlas-step b {
-  font: 600 13px/1.25 var(--ui);
+  font: 600 14px/1.25 var(--ui);
   color: var(--ink);
 }
 
@@ -536,7 +536,7 @@ body.page-sectores .page-hero .lead {
 }
 
 .atlas-detail-copy small {
-  font: 600 9.5px/1 var(--mono);
+  font: 600 12px/1 var(--mono);
   letter-spacing: 0.13em;
   text-transform: uppercase;
   color: var(--ink-soft);
@@ -568,14 +568,14 @@ body.page-sectores .page-hero .lead {
   border-radius: 10px;
   padding: 8px 11px;
   background: var(--paper);
-  font-size: 12.2px;
+  font-size: 14px;
   line-height: 1.38;
   color: var(--ink);
 }
 
 .atlas-specs-list li span {
   display: block;
-  font: 600 9px/1 var(--mono);
+  font: 600 12px/1 var(--mono);
   letter-spacing: 0.11em;
   text-transform: uppercase;
   color: var(--ink-soft);
@@ -599,7 +599,7 @@ body.page-sectores .page-hero .lead {
 }
 
 .hw-pill {
-  font: 500 10.5px/1 var(--mono);
+  font: 500 12.5px/1 var(--mono);
   padding: 5px 9px;
   border-radius: 8px;
   border: 1px solid var(--line-strong);
@@ -711,7 +711,7 @@ body.page-sectores .sector-card.is-hidden {
 }
 
 .sc-code {
-  font: 600 10px/1 var(--mono);
+  font: 600 12px/1 var(--mono);
   letter-spacing: 0.14em;
   color: var(--ink-soft);
   text-transform: uppercase;
@@ -726,7 +726,7 @@ body.page-sectores .sector-card h3 {
 }
 
 .sc-thesis {
-  font-size: 13.6px;
+  font-size: 14px;
   line-height: 1.52;
   color: var(--ink-soft);
 }
@@ -747,7 +747,7 @@ body.page-sectores .sector-card h3 {
   background: transparent;
   border-radius: 8px;
   padding: 6px 5px;
-  font: 600 10.5px/1.15 var(--mono);
+  font: 600 12.5px/1.15 var(--mono);
   color: var(--ink-soft);
   text-align: center;
   transition: background-color 0.2s, color 0.2s;
@@ -774,12 +774,12 @@ body.page-sectores .sector-card h3 {
 }
 
 .sc-mini-panel b {
-  font: 600 13.5px/1.25 var(--ui);
+  font: 600 14px/1.25 var(--ui);
   color: var(--ink);
 }
 
 .sc-mini-panel p {
-  font-size: 12.8px;
+  font-size: 14px;
   line-height: 1.48;
   color: var(--ink-soft);
 }
@@ -791,7 +791,7 @@ body.page-sectores .sector-card h3 {
 }
 
 .sc-metric-pill {
-  font: 500 10.5px/1 var(--mono);
+  font: 500 12.5px/1 var(--mono);
   padding: 5px 9px;
   border-radius: 8px;
   border: 1px solid var(--line);
@@ -854,11 +854,11 @@ body.page-sectores .sector-card h3 {
   border-collapse: collapse;
   min-width: 880px;
   text-align: left;
-  font-size: 12.8px;
+  font-size: 14px;
 }
 
 .sec-matrix-table th {
-  font: 600 10px/1.2 var(--mono);
+  font: 600 12px/1.2 var(--mono);
   letter-spacing: 0.13em;
   text-transform: uppercase;
   color: var(--ink-soft);
@@ -886,13 +886,13 @@ body.page-sectores .sector-card h3 {
 .sec-matrix-table td strong {
   color: var(--ink);
   display: block;
-  font: 600 13.5px/1.25 var(--ui);
+  font: 600 14px/1.25 var(--ui);
 }
 
 .sec-matrix-table td small {
   display: block;
   margin-top: 4px;
-  font: 400 10.5px/1.4 var(--mono);
+  font: 400 12.5px/1.4 var(--mono);
   color: var(--ink-soft);
 }
 
@@ -948,7 +948,7 @@ body.page-sectores .sector-card h3 {
   color: var(--ink-soft);
   border-radius: 13px;
   padding: 9px 14px;
-  font: 500 12.5px/1.2 var(--ui);
+  font: 500 14px/1.2 var(--ui);
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -957,7 +957,7 @@ body.page-sectores .sector-card h3 {
 }
 
 .plat-tab-btn small {
-  font: 600 9.5px/1 var(--mono);
+  font: 600 12px/1 var(--mono);
   opacity: 0.72;
   letter-spacing: 0.08em;
 }
@@ -994,7 +994,7 @@ body.page-sectores .sector-card h3 {
 }
 
 .plat-copy small {
-  font: 600 10px/1 var(--mono);
+  font: 600 12px/1 var(--mono);
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--ink-soft);
@@ -1024,7 +1024,7 @@ body.page-sectores .sector-card h3 {
 }
 
 .plat-stack-pills span {
-  font: 500 10.5px/1 var(--mono);
+  font: 500 12.5px/1 var(--mono);
   padding: 5px 10px;
   border-radius: 8px;
   border: 1px solid var(--line-strong);
@@ -1047,12 +1047,12 @@ body.page-sectores .sector-card h3 {
 }
 
 .plat-bullet-item b {
-  font: 600 12.8px/1.25 var(--ui);
+  font: 600 14px/1.25 var(--ui);
   color: var(--ink);
 }
 
 .plat-bullet-item span {
-  font-size: 12.4px;
+  font-size: 14px;
   line-height: 1.45;
   color: var(--ink-soft);
 }
@@ -1074,7 +1074,7 @@ body.page-sectores .sector-card h3 {
 }
 
 .atlas-inno-head small {
-  font: 600 10px/1 var(--mono);
+  font: 600 12px/1 var(--mono);
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--ink-soft);
@@ -1087,7 +1087,7 @@ body.page-sectores .sector-card h3 {
 }
 
 .plat-badge {
-  font: 600 9.5px/1 var(--mono);
+  font: 600 12px/1 var(--mono);
   letter-spacing: 0.06em;
   padding: 4px 8px;
   border-radius: 99px;
@@ -1119,7 +1119,7 @@ body.page-sectores .sector-card h3 {
 }
 
 .atlas-inno-card small {
-  font: 600 9px/1 var(--mono);
+  font: 600 12px/1 var(--mono);
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--c-sky);
@@ -1134,12 +1134,12 @@ body.page-sectores .sector-card h3 {
 }
 
 .atlas-inno-card b {
-  font: 600 13px/1.25 var(--ui);
+  font: 600 14px/1.25 var(--ui);
   color: var(--ink);
 }
 
 .atlas-inno-card span {
-  font-size: 12.2px;
+  font-size: 14px;
   line-height: 1.46;
   color: var(--ink-soft);
 }
@@ -1161,7 +1161,7 @@ body.page-sectores .sector-card h3 {
 }
 
 .sc-inno-strip-hd {
-  font: 600 9.5px/1 var(--mono);
+  font: 600 12px/1 var(--mono);
   letter-spacing: 0.11em;
   text-transform: uppercase;
   color: var(--ink-soft);
@@ -1177,7 +1177,7 @@ body.page-sectores .sector-card h3 {
   color: var(--ink);
   border-radius: 99px;
   padding: 2px 8px;
-  font: 600 9.5px/1.2 var(--mono);
+  font: 600 12px/1.2 var(--mono);
 }
 
 .sc-inno-next:hover {
@@ -1185,12 +1185,12 @@ body.page-sectores .sector-card h3 {
 }
 
 .sc-inno-strip b {
-  font: 600 12.6px/1.25 var(--ui);
+  font: 600 14px/1.25 var(--ui);
   color: var(--ink);
 }
 
 .sc-inno-strip span {
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.44;
   color: var(--ink-soft);
 }

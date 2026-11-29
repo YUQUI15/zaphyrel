@@ -486,18 +486,154 @@
     });
   }
 
-  /* Insignia Universal de Autoría Inferior Izquierda ("by ZAPHYREL") */
-  if (!window.__zaphyrelBadgeLoaded && !document.querySelector('script[src*="zaphyrel-badge.js"]')) {
-    const bs = document.createElement('script');
-    bs.src = root + 'assets/zaphyrel-badge.js';
-    bs.defer = true;
-    document.head.appendChild(bs);
+  /* ==========================================================================
+     CONTACTO DIRECTO & DOCK FLOTANTE (esquina inferior derecha)
+     Nota: zaphyrel-badge.js se reserva exclusivamente para proyectos externos/clientes.
+     ========================================================================== */
+  const CONTACT = {
+    phoneDisplay: '+51 982 797 859',
+    phoneRaw: '51982797859',
+    email: 'hola@zaphyrel.com',
+    // Dejar vacío '' hasta tener perfiles activos con publicaciones:
+    socials: {
+      instagram: '',
+      facebook: '',
+      tiktok: '',
+      linkedin: ''
+    }
+  };
+
+  const pageNav = document.body.dataset.nav || 'inicio';
+  const contextMessages = {
+    inicio: 'Hola Zaphyrel, visité zaphyrel.com y quiero consultar por una página web o sistema a medida para mi negocio.',
+    sectores: 'Hola Zaphyrel, estuve viendo sus soluciones por rubro en zaphyrel.com y quiero asesoría para mi negocio.',
+    ecosistema: 'Hola Zaphyrel, me interesa conectar mi web con el sistema interno de mi empresa.',
+    studio: 'Hola Zaphyrel, probé las demos en Studio OS y quiero cotizar un sistema similar para mi negocio.',
+    casos: 'Hola Zaphyrel, vi sus proyectos y blueprints en zaphyrel.com y quiero conversar sobre un proyecto.',
+    cotizar: 'Hola Zaphyrel, estoy configurando mi proyecto en zaphyrel.com y quiero una cotización.'
+  };
+
+  function waUrl(customMsg) {
+    const msg = customMsg || contextMessages[pageNav] || contextMessages.inicio;
+    return `https://wa.me/${CONTACT.phoneRaw}?text=${encodeURIComponent(msg)}`;
+  }
+
+  function mountContactDock() {
+    if (document.getElementById('zyContactDock')) return;
+    const dock = document.createElement('aside');
+    dock.id = 'zyContactDock';
+    dock.className = 'zy-dock';
+    dock.setAttribute('aria-label', 'Contacto directo Zaphyrel');
+
+    const socialDefs = [
+      { key: 'instagram', label: 'Instagram' },
+      { key: 'facebook', label: 'Facebook' },
+      { key: 'tiktok', label: 'TikTok' },
+      { key: 'linkedin', label: 'LinkedIn' }
+    ].filter(s => CONTACT.socials[s.key]);
+
+    const socialHtml = socialDefs.length
+      ? `<div class="zy-dock-socials">${socialDefs.map(s => `<a href="${esc(CONTACT.socials[s.key])}" target="_blank" rel="noopener noreferrer">${esc(s.label)} ↗</a>`).join('')}</div>`
+      : '';
+
+    dock.innerHTML = `
+      <div class="zy-dock-panel" id="zyDockPanel" role="dialog" aria-label="Canales de contacto Zaphyrel" aria-hidden="true">
+        <div class="zy-dock-hd">
+          <div>
+            <strong>Hablemos directo</strong>
+            <span>Atención personalizada · Perú &amp; LatAm</span>
+          </div>
+          <button type="button" class="zy-dock-close" id="zyDockClose" aria-label="Cerrar panel de contacto">✕</button>
+        </div>
+
+        <a class="zy-dock-wa" href="${waUrl()}" target="_blank" rel="noopener noreferrer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.95L0 24l6.31-1.65a11.88 11.88 0 0 0 5.75 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42ZM12.07 21.8h-.01a9.89 9.89 0 0 1-5.04-1.38l-.36-.22-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.52-5.24c0-5.46 4.44-9.9 9.91-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.88-9.9 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.88.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/></svg>
+          <span><b>Escribir por WhatsApp</b><small>Respuesta rápida · ${CONTACT.phoneDisplay}</small></span>
+          <span aria-hidden="true">→</span>
+        </a>
+
+        <div class="zy-dock-rows">
+          <div class="zy-dock-row">
+            <a class="zy-dock-link" href="tel:+${CONTACT.phoneRaw}">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <span><small>Llamar celular</small><b>${CONTACT.phoneDisplay}</b></span>
+            </a>
+            <button type="button" class="zy-dock-copy" data-copy="${CONTACT.phoneDisplay}">Copiar</button>
+          </div>
+
+          <div class="zy-dock-row">
+            <a class="zy-dock-link" href="mailto:${CONTACT.email}?subject=${encodeURIComponent('Consulta desde zaphyrel.com')}">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <span><small>Correo oficial</small><b>${CONTACT.email}</b></span>
+            </a>
+            <button type="button" class="zy-dock-copy" data-copy="${CONTACT.email}">Copiar</button>
+          </div>
+        </div>
+        ${socialHtml}
+      </div>
+
+      <button type="button" class="zy-dock-fab" id="zyDockFab" aria-expanded="false" aria-controls="zyDockPanel" aria-label="Abrir contacto directo de Zaphyrel">
+        <span class="zy-dock-dot" aria-hidden="true"></span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.95L0 24l6.31-1.65a11.88 11.88 0 0 0 5.75 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42ZM12.07 21.8h-.01a9.89 9.89 0 0 1-5.04-1.38l-.36-.22-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.52-5.24c0-5.46 4.44-9.9 9.91-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.88-9.9 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.88.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/></svg>
+        <span class="zy-dock-lbl">Hablemos</span>
+      </button>
+    `;
+    document.body.appendChild(dock);
+
+    const fab = dock.querySelector('#zyDockFab');
+    const panel = dock.querySelector('#zyDockPanel');
+    const closeBtn = dock.querySelector('#zyDockClose');
+
+    function setOpen(open) {
+      dock.classList.toggle('open', open);
+      fab.setAttribute('aria-expanded', open ? 'true' : 'false');
+      panel.setAttribute('aria-hidden', open ? 'false' : 'true');
+      ping(open ? 0.08 : 0.04);
+    }
+
+    fab.addEventListener('click', () => setOpen(!dock.classList.contains('open')));
+    closeBtn.addEventListener('click', () => setOpen(false));
+    document.addEventListener('click', e => {
+      if (dock.classList.contains('open') && !dock.contains(e.target)) setOpen(false);
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && dock.classList.contains('open')) setOpen(false);
+    });
+    dock.querySelectorAll('.zy-dock-copy').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const val = btn.dataset.copy;
+        navigator.clipboard?.writeText(val).catch(() => {});
+        const prev = btn.textContent;
+        btn.textContent = '✓ Listo';
+        setTimeout(() => { btn.textContent = prev; }, 1600);
+        ping(0.06);
+      });
+    });
+
+    // Sincronizar WhatsApp y teléfono en el footer si no están presentes aún
+    const ftCols = document.querySelectorAll('.site-footer .ft-col');
+    const contactCol = ftCols[ftCols.length - 1];
+    if (contactCol && !contactCol.querySelector('a[href*="wa.me"]')) {
+      const aWa = document.createElement('a');
+      aWa.href = waUrl();
+      aWa.target = '_blank';
+      aWa.rel = 'noopener noreferrer';
+      aWa.textContent = `WhatsApp: ${CONTACT.phoneDisplay}`;
+      contactCol.appendChild(aWa);
+    }
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', mountContactDock);
+  } else {
+    mountContactDock();
   }
 
   window.__zaphyrelShell = {
     ping,
     esc,
     palettes,
+    contact: { ...CONTACT, waUrl },
     getActivePalette: () => palettes[activePal]
   };
 })();

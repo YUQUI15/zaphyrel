@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ZAPHYREL — Software a Medida, Automatización Interna y Motores 3D / 360°</title>
-<meta name="description" content="Ecosistemas digitales integrales en Web, Escritorio, Apps Móviles Offline, Bots WhatsApp/OCR, Hardware QR y WebGL 3D para 16+ rubros: tiendas, clínicas, discotecas, restaurantes, hoteles, talleres, logística e inmobiliarias.">
+<title>ZAPHYREL — Web a Medida, Sistemas Internos y Automatización para Negocios</title>
+<meta name="description" content="Creamos tu página web, showrooms 3D y el sistema interno que ordena tu negocio: ventas, inventario, personal, bots WhatsApp y facturación SUNAT en Perú y Latinoamérica.">
 <meta name="theme-color" id="metaTheme" content="#FFFFFF">
 <link rel="canonical" href="https://zaphyrel.com/">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -12,8 +12,8 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ZAPHYREL">
 <meta property="og:locale" content="es_PE">
-<meta property="og:title" content="ZAPHYREL — Software a Medida, Automatización Interna y Motores 3D / 360°">
-<meta property="og:description" content="Ecosistemas digitales integrales en Web, Escritorio, Apps Móviles Offline, Bots WhatsApp/OCR, Hardware QR y WebGL 3D para 16+ rubros: tiendas, clínicas, discotecas, restaurantes, hoteles, talleres, logística e inmobiliarias.">
+<meta property="og:title" content="ZAPHYREL — Web a Medida, Sistemas Internos y Automatización para Negocios">
+<meta property="og:description" content="Creamos tu página web, showrooms 3D y el sistema interno que ordena tu negocio: ventas, inventario, personal, bots WhatsApp y facturación SUNAT.">
 <meta property="og:url" content="https://zaphyrel.com/">
 <meta property="og:image" content="https://zaphyrel.com/assets/og-zaphyrel.jpg">
 <meta property="og:image:type" content="image/jpeg">
@@ -21,12 +21,12 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="ZAPHYREL — Software a Medida, Motores WebGL 3D/360° y Automatización Interna">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="ZAPHYREL — Software a Medida, Automatización Interna y Motores 3D / 360°">
-<meta name="twitter:description" content="Ecosistemas digitales integrales en Web, Escritorio, Apps Móviles Offline, Bots WhatsApp/OCR, Hardware QR y WebGL 3D para 16+ rubros: tiendas, clínicas, discotecas, restaurantes, hoteles, talleres, logística e inmobiliarias.">
+<meta name="twitter:title" content="ZAPHYREL — Web a Medida, Sistemas Internos y Automatización">
+<meta name="twitter:description" content="Conectamos tu web comercial, ventas, inventario, personal, WhatsApp y facturación SUNAT en una sola plataforma hecha a tu medida.">
 <meta name="twitter:image" content="https://zaphyrel.com/assets/og-zaphyrel.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -35,8 +35,9 @@
   "url": "https://zaphyrel.com/",
   "logo": "https://zaphyrel.com/assets/apple-touch-icon.png",
   "email": "hola@zaphyrel.com",
+  "telephone": "+51 982 797 859",
   "areaServed": ["PE", "LatAm"],
-  "description": "Plataformas digitales a medida: sitios web y visores WebGL 3D/360° conectados con sistemas operativos internos de atención, verificación, personal, almacén y gerencia."
+  "description": "Plataformas digitales a medida: sitios web, visores 3D/360°, automatización WhatsApp y sistemas internos de ventas, personal, inventario y facturación SUNAT."
 }
 </script>
 <script type="importmap">
@@ -57,8 +58,6 @@
 <a class="skip-link" href="#contenido">Ir al contenido principal</a>
 <div class="prism-top-strip" aria-hidden="true"></div>
 <div class="progress" id="progress" aria-hidden="true"></div>
-<div class="cur-dot" id="dot" aria-hidden="true"></div>
-<div class="cur-ring" id="ring" aria-hidden="true"></div>
 
 <div class="veil" aria-hidden="true">
   <svg viewBox="0 0 120 120">
@@ -73,7 +72,7 @@
 <canvas id="prismField" aria-hidden="true"></canvas>
 <div class="tactile-grain" aria-hidden="true"></div>
 
-<!-- NAVEGACIÓN PRINCIPAL MULTI-PÁGINA -->
+<!-- NAVEGACIÓN PRINCIPAL LIMPIA -->
 <nav class="hud-top" aria-label="Navegación principal">
   <a class="brand" href="./" aria-label="Zaphyrel inicio">
     <svg viewBox="0 0 120 120" aria-hidden="true">
@@ -100,393 +99,330 @@
     </svg>
     <div>
       <span>ZAPHYREL</span>
-      <span class="brand-tag">TU EMPRESA, EN SU VERSIÓN MÁS LÚCIDA</span>
+      <span class="brand-tag">SOFTWARE A MEDIDA · 3D · AUTOMATIZACIÓN</span>
     </div>
   </a>
 
   <div class="nav-links" id="mainNavLinks">
     <a href="./" data-nav="inicio">Inicio</a>
-    <a href="sectores/" data-nav="sectores">Rubros y Cobertura</a>
-    <a href="ecosistema/" data-nav="ecosistema">Web + Interna</a>
-    <a href="studio/" data-nav="studio">Studio OS</a>
+    <a href="sectores/" data-nav="sectores">Soluciones</a>
+    <a href="ecosistema/" data-nav="ecosistema">Cómo Funciona</a>
+    <a href="studio/" data-nav="studio">Demos en Vivo</a>
     <a href="casos/" data-nav="casos">Proyectos</a>
-    <a href="cotizar/" data-nav="cotizar">Cotizar</a>
   </div>
 
   <div class="tools">
-    <button class="pill pill-hide" id="cmdBtn" type="button" aria-label="Abrir buscador rápido (Ctrl+K)">Buscar <span class="kbd">Ctrl K</span></button>
     <button class="pill" id="night" type="button" aria-pressed="false" aria-label="Cambiar entre modo claro y oscuro">☾ Noche</button>
-    <button class="pill pill-hide" id="sound" type="button" aria-pressed="false" aria-label="Activar o silenciar sonido de interfaz">♪ Audio</button>
     <button class="pill mob-menu-btn" id="mobMenuBtn" type="button" aria-expanded="false" aria-controls="mobDrawer" aria-label="Abrir menú de navegación">☰</button>
-    <a class="pill cta-nav pill-prism" href="cotizar/">Cotizar sistema</a>
+    <a class="pill cta-nav pill-prism" href="cotizar/">Cotizar proyecto</a>
   </div>
 </nav>
 
 <div class="mob-drawer" id="mobDrawer" aria-hidden="true">
   <a href="./"><span>Inicio</span><span>→</span></a>
-  <a href="sectores/"><span>Rubros y Cobertura Total</span><span>→</span></a>
-  <a href="ecosistema/"><span>Web + Operación Interna</span><span>→</span></a>
-  <a href="studio/"><span>Studio OS (12 Núcleos + 3D)</span><span>→</span></a>
-  <a href="casos/"><span>Proyectos &amp; Demos</span><span>→</span></a>
-  <a href="cotizar/"><span>Configurar y Cotizar Proyecto</span><span>→</span></a>
-  <button id="mobSoundBtn" type="button"><span>♪ Activar / Silenciar Audio</span><span>Audio</span></button>
+  <a href="sectores/"><span>Soluciones por Rubro (16+)</span><span>→</span></a>
+  <a href="ecosistema/"><span>Cómo Funciona (Web + Interna)</span><span>→</span></a>
+  <a href="studio/"><span>Probar Demos en Vivo</span><span>→</span></a>
+  <a href="casos/"><span>Proyectos &amp; Código Real</span><span>→</span></a>
+  <a href="cotizar/"><span>Cotizar mi Proyecto</span><span>→</span></a>
+  <a href="https://wa.me/51982797859?text=Hola%20Zaphyrel%2C%20quiero%20consultar%20por%20un%20sistema%20para%20mi%20negocio." target="_blank" rel="noopener noreferrer"><span>WhatsApp +51 982 797 859</span><span>↗</span></a>
 </div>
 
 <main id="contenido">
-<!-- PORTADA: HERO MARCA ZAPHYREL + EMBLEMA SOVEREIGN WEBGL 3D -->
-<header class="hero" id="top">
+<!-- 00 · HERO LIMPIO Y DIRECTO AL BENEFICIO -->
+<header class="hero hero-clean" id="top">
   <div class="hero-grid">
     <div class="home-hero-copy">
-      <div class="hero-badge home-stagger-1"><i aria-hidden="true"></i>ARQUITECTURA EMPRESARIAL INTEGRAL · EXTERIOR + OPERACIÓN INTERNA</div>
+      <div class="hero-badge home-stagger-1"><i aria-hidden="true"></i>SOFTWARE A MEDIDA · PERÚ Y LATINOAMÉRICA</div>
 
-      <div class="hero-wordmark-wrap home-stagger-1">
-        <div class="hero-brand-cluster">
-          <div class="hero-wordmark">ZAPHYREL</div>
-          <div class="prism-ribbon" aria-hidden="true">
-            <span style="background:#81BDF8"></span>
-            <span style="background:#A9DCFF"></span>
-            <span style="background:#D5BEFF"></span>
-            <span style="background:#FFD5FF"></span>
-            <span style="background:#FF9AFF"></span>
-          </div>
-        </div>
-        <div class="hero-spectrum-dock" aria-label="Paleta de espectro en vivo">
-          <span class="dock-lbl">Espectro</span>
-          <div class="hero-sw-row" id="heroSwRow"></div>
-        </div>
-      </div>
+      <h1 id="heroTitle" class="home-stagger-2">Creamos tu web y el sistema interno que <span class="word-prism">ordena tu negocio.</span></h1>
 
-      <h1 id="heroTitle" class="home-stagger-2">Ingeniería que integra <span class="word-prism">experiencia externa</span> y control operativo.</h1>
-      <p class="lead home-stagger-3">Diseñamos <b>plataformas comerciales, gemelos espaciales WebGL 3D/360° y sistemas internos por rol</b> — integrando captación, validación <b>QR / SUNAT</b>, almacén e inteligencia gerencial en una sola arquitectura.</p>
-
-      <div class="hero-switchboard home-stagger-3" aria-label="Enfoque arquitectónico Zaphyrel">
-        <div class="hs-tabs" role="tablist" aria-label="Capas de solución">
-          <button type="button" class="hs-tab" role="tab" aria-selected="true" data-mode="front"><span class="hs-num">01</span>Canal &amp; 3D</button>
-          <button type="button" class="hs-tab" role="tab" aria-selected="false" data-mode="ops"><span class="hs-num">02</span>Operación Base</button>
-          <button type="button" class="hs-tab" role="tab" aria-selected="false" data-mode="gov"><span class="hs-num">03</span>Dirección &amp; SUNAT</button>
-        </div>
-        <div class="hs-readout" aria-live="polite">
-          <span class="hs-readout-main" id="hsMain">Vitrinas WebGL 3D/360°, catálogos dinámicos y reservas con validación QR instantánea.</span>
-          <span class="hs-readout-tag" id="hsTag">CAPA COMERCIAL · &lt; 40MS</span>
-        </div>
-      </div>
+      <p class="lead home-stagger-3">Conectamos tu <b>página web, ventas, inventario, personal, WhatsApp y facturación SUNAT</b> en una sola plataforma fácil de usar — sin plantillas genéricas ni pagos mensuales atados.</p>
 
       <div class="cta-row home-stagger-4">
-        <a class="cta" href="sectores/"><span>Explorar Cobertura Sectorial</span><span class="cta-arr" aria-hidden="true">→</span></a>
-        <a class="cta ghost" href="studio/"><i class="cta-live-dot" aria-hidden="true"></i><span>Probar Studio OS</span></a>
-        <a class="cta-link-quiet" href="cotizar/">Cotizar alcance ↗</a>
+        <a class="cta cta-wa" href="https://wa.me/51982797859?text=Hola%20Zaphyrel%2C%20visit%C3%A9%20zaphyrel.com%20y%20quiero%20cotizar%20una%20web%20o%20sistema%20para%20mi%20negocio." target="_blank" rel="noopener noreferrer">
+          <span>Hablar por WhatsApp</span><span class="cta-arr" aria-hidden="true">→</span>
+        </a>
+        <a class="cta ghost" href="studio/">
+          <i class="cta-live-dot" aria-hidden="true"></i><span>Probar Demos en Vivo</span>
+        </a>
+        <a class="cta-quiet-link" href="cotizar/">Armar cotización online ↗</a>
       </div>
 
-      <div class="hero-kpis home-stagger-5" aria-label="Capacidades de arquitectura">
-        <div class="hero-kpi">
-          <small>MOTOR ESPACIAL</small>
-          <b>WebGL 3D / 360°</b>
-          <span>Inspección nativa sin plugins</span>
-        </div>
-        <div class="hero-kpi">
-          <small>RESILIENCIA</small>
-          <b>Offline-First</b>
-          <span>Sincronización diferida segura</span>
-        </div>
-        <div class="hero-kpi">
-          <small>NORMATIVA FISCAL</small>
-          <b>QR + SUNAT OSE</b>
-          <span>Validación criptográfica activa</span>
-        </div>
-      </div>
+      <ul class="hero-proof-list home-stagger-5" aria-label="Ventajas principales">
+        <li>Opera incluso sin internet</li>
+        <li>Boletas y facturas SUNAT</li>
+        <li>Pruebas demos antes de pagar</li>
+      </ul>
     </div>
 
-    <!-- VISOR 3D WEBGL PURO DE LA MARCA ZAPHYREL -->
-    <div class="chamber prism-frame" id="chamberBox">
+    <!-- VISOR 3D WEBGL TIPO GALERÍA (LIMPIO) -->
+    <div class="chamber chamber-clean prism-frame" id="chamberBox">
       <div class="ch-bar">
-        <div class="hero-models" id="heroFinishTabs" role="tablist" aria-label="Seleccionar acabado 3D del emblema Zaphyrel">
-          <button type="button" role="tab" aria-selected="true" data-finish3d="prisma">Prisma Cristal</button>
-          <button type="button" role="tab" aria-selected="false" data-finish3d="obsidian">Obsidiana Titanio</button>
-          <button type="button" role="tab" aria-selected="false" data-finish3d="pearl">Porcelana Studio</button>
+        <div class="hero-models" id="heroFinishTabs" role="tablist" aria-label="Estilo del emblema 3D">
+          <button type="button" role="tab" aria-selected="true" data-finish3d="prisma">Prisma</button>
+          <button type="button" role="tab" aria-selected="false" data-finish3d="obsidian">Obsidiana</button>
+          <button type="button" role="tab" aria-selected="false" data-finish3d="pearl">Porcelana</button>
         </div>
-        <div class="ch-zoom" aria-label="Controles de cámara 3D">
-          <button class="hud-chip" id="zoomOutBtn" type="button" aria-label="Alejar vista 3D">−</button>
-          <button class="hud-chip" id="zoomResetBtn" type="button" aria-label="Restaurar escala 100%">100%</button>
-          <button class="hud-chip" id="zoomInBtn" type="button" aria-label="Acercar vista 3D">+</button>
+        <div class="ch-zoom">
           <button class="hud-chip" id="rvExpandBtn" type="button" aria-label="Ampliar visor 3D">⤢ <span class="rv-lbl-long">Ampliar</span></button>
         </div>
       </div>
 
-      <div class="ch-viewport" id="viewport3d" role="region" aria-label="Escultura 3D interactiva del emblema Zaphyrel">
+      <div class="ch-viewport" id="viewport3d" role="region" aria-label="Emblema interactivo 3D de Zaphyrel">
         <canvas id="hero3d" aria-hidden="true"></canvas>
-        <div class="ch-hud">
-          <div class="ch-hud-top">
-            <span class="hud-chip dark" id="heroSceneBadge"><i aria-hidden="true"></i>EMBLEMA SOVEREIGN · PRISMA CRISTAL PBR</span>
-            <button class="hud-chip" id="snapBtn" type="button" aria-label="Descargar imagen PNG">📸 <span class="rv-lbl-long">Capturar </span>PNG</button>
-          </div>
-          <div class="ch-hud-bot">
-            <span class="hud-chip" id="heroDragHint">Arrastra 360° o usa rueda</span>
-            <a class="ch-model-link" href="ecosistema/">Ver Web + Operación Interna →</a>
-          </div>
-        </div>
       </div>
 
-      <div class="ch-controls">
-        <div class="ch-row">
-          <label class="ch-range" for="explodeRange">
-            <span>DESPIECE AXIAL</span>
-            <input id="explodeRange" type="range" min="0" max="100" value="0" aria-label="Despiece tridimensional del emblema">
-            <b id="explodeVal">0%</b>
-          </label>
-          <button class="btn xs pri" id="orbitBtn" type="button" aria-pressed="true">Órbita 360°: Activa</button>
+      <div class="chamber-clean-foot">
+        <span class="chamber-clean-hint">Arrastra 360° o usa la rueda</span>
+        <div class="chamber-clean-btns">
+          <button class="hud-chip" id="explodeToggleBtn" type="button" aria-pressed="false">Despiece 3D</button>
+          <button class="hud-chip" id="orbitBtn" type="button" aria-pressed="true">Órbita: Activa</button>
         </div>
-      </div>
-
-      <div class="ch-pose-bar" aria-label="Vistas rápidas del emblema">
-        <div class="ch-pose-group">
-          <button type="button" class="ch-pose-btn" data-pose="front" aria-pressed="true">Frontal</button>
-          <button type="button" class="ch-pose-btn" data-pose="iso" aria-pressed="false">Iso 35°</button>
-          <button type="button" class="ch-pose-btn" data-pose="explode" aria-pressed="false">Despiece</button>
-          <button type="button" class="ch-pose-btn" data-pose="zstyle" aria-pressed="false">Z Split</button>
-        </div>
-        <span class="ch-hint-txt">ARRASTRA · RUEDA · DOBLE CLICK</span>
       </div>
     </div>
   </div>
 </header>
 
-<div class="marquee" aria-hidden="true">
-  <div class="mq-track">
-    <span class="mq-pill"><i style="background:#81BDF8"></i>RETAIL &amp; CADENAS MULTI-SEDE</span>
-    <span class="mq-pill"><i style="background:#A9DCFF"></i>ACCESO QR ANTIFRAUDE &amp; AFORO</span>
-    <span class="mq-pill"><i style="background:#D5BEFF"></i>BOTS WHATSAPP, OCR &amp; APPS OFFLINE</span>
-    <span class="mq-pill"><i style="background:#FFD5FF"></i>CONSOLAS TÁCTILES POR ROL</span>
-    <span class="mq-pill"><i style="background:#FF9AFF"></i>KARDEX ATÓMICO &amp; LOGÍSTICA</span>
-    <span class="mq-pill"><i style="background:#0B0D14"></i>GASTRONOMÍA KDS, HOTELES &amp; CLÍNICAS</span>
-    <span class="mq-pill"><i style="background:#81BDF8"></i>SHOWROOMS WEBGL 3D / 360°</span>
-    <span class="mq-pill"><i style="background:#D5BEFF"></i>SUNAT OSE, YAPE/PLIN &amp; OFFLINE-FIRST</span>
-    <span class="mq-pill"><i style="background:#81BDF8"></i>RETAIL &amp; CADENAS MULTI-SEDE</span>
-    <span class="mq-pill"><i style="background:#A9DCFF"></i>ACCESO QR ANTIFRAUDE &amp; AFORO</span>
-    <span class="mq-pill"><i style="background:#D5BEFF"></i>BOTS WHATSAPP, OCR &amp; APPS OFFLINE</span>
-    <span class="mq-pill"><i style="background:#FFD5FF"></i>CONSOLAS TÁCTILES POR ROL</span>
-  </div>
-</div>
-
-<!-- BLOQUE 01 · ARQUITECTURA SINCRONIZADA -->
-<section class="zy-reveal" id="arquitectura">
+<!-- 01 · QUÉ CONSTRUIMOS EXACTAMENTE (4 PILARES CLAROS) -->
+<section class="zy-reveal" id="que-hacemos">
   <div class="wrap">
-    <div class="home-sec-head">
-      <div class="home-sec-copy">
-        <p class="home-sec-tag">01 · ARQUITECTURA SINCRONIZADA</p>
-        <h2>Dos planos acoplados bajo un mismo <em>estado en tiempo real.</em></h2>
-        <p class="sub">Supera la brecha entre una vitrina aislada y planillas manuales: cada evento público actualiza disponibilidad, despacho y contabilidad al instante.</p>
-      </div>
-    </div>
+    <p class="eyebrow">01 · Qué construimos</p>
+    <h2>Todo lo que tu empresa necesita, <em>en 4 piezas conectadas.</em></h2>
+    <p class="sub">No vendemos páginas sueltas que nadie actualiza. Unimos lo que ven tus clientes con lo que usa tu equipo cada día.</p>
 
-    <div class="dual-matrix">
-      <article class="dual-card tilt-card">
-        <div class="dual-card-hd">
-          <div class="dual-tag"><span>PLANO 01 · SUPERFICIE EXTERNA</span><span class="badge">Captación &amp; 3D</span></div>
-          <span class="dual-card-ico" aria-hidden="true">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
-          </span>
-        </div>
-        <h3>Canales Web, Reservas y Entornos 3D</h3>
-        <p>Interfaces comerciales o ciudadanas diseñadas para convertir, consultar y validar con disponibilidad real sin intermediarios.</p>
-        <div class="dual-pills">
-          <div class="dual-pill"><b>Comercio &amp; Catálogo Vivo</b><span>Stock por sede sincronizado, checkout directo y seguimiento.</span></div>
-          <div class="dual-pill"><b>Citas, Mesas &amp; Órdenes QR</b><span>Agenda inteligente sin cruces, tickets de atención y pases QR verificables.</span></div>
-          <div class="dual-pill"><b>Showrooms WebGL 3D / 360°</b><span>Recorridos arquitectónicos, suites y configuradores interactivos.</span></div>
-          <div class="dual-pill"><b>Validación Pública Instantánea</b><span>Consulta de expedientes, comprobantes XML y boletos auténticos.</span></div>
-        </div>
+    <div class="pillars-4">
+      <article class="pillar-card">
+        <span class="pillar-ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
+        <h3>Web Comercial y 3D</h3>
+        <p>Tiendas online, reservas, catálogos y recorridos 3D/360° conectados al stock real de tu local.</p>
       </article>
 
-      <article class="dual-card inside tilt-card">
-        <div class="dual-card-hd">
-          <div class="dual-tag"><span>PLANO 02 · NÚCLEO OPERATIVO</span><span class="badge ok">Control &amp; Auditoría</span></div>
-          <span class="dual-card-ico" aria-hidden="true">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><path d="M17 13v8M13 17h8"/></svg>
-          </span>
-        </div>
-        <h3>Consolas por Puesto y Dirección Central</h3>
-        <p>Herramientas táctiles de baja fricción para piso, caja y campo acopladas a motores tributarios, logística y dirección.</p>
-        <div class="dual-pills">
-          <div class="dual-pill"><b>Terminales Especializadas</b><span>Flujos dedicados para salón, barra, puerta, almacén, taller y ruta.</span></div>
-          <div class="dual-pill"><b>Trazabilidad &amp; Antifraude</b><span>Código de barras, QR irrepetible, padrón RUC/DNI y Yape/Plin.</span></div>
-          <div class="dual-pill"><b>Kardex &amp; Producción Atómica</b><span>Descuento automático por venta o receta y alertas de reposición.</span></div>
-          <div class="dual-pill"><b>Tablero Multi-Sede Offline-First</b><span>Continuidad sin internet y consolidado financiero en tiempo real.</span></div>
-        </div>
+      <article class="pillar-card">
+        <span class="pillar-ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
+        <h3>Sistema Interno &amp; POS</h3>
+        <p>Caja rápida, turnos, almacén, recetas y permisos por puesto para que tu equipo trabaje sin errores.</p>
+      </article>
+
+      <article class="pillar-card">
+        <span class="pillar-ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
+        <h3>WhatsApp + IA (OCR)</h3>
+        <p>Bots que confirman citas, envían tracking QR a clientes, leen facturas por foto y te alertan fugas.</p>
+      </article>
+
+      <article class="pillar-card">
+        <span class="pillar-ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v7M14 20h3"/></svg></span>
+        <h3>QR, Hardware &amp; SUNAT</h3>
+        <p>Boletas y facturas electrónicas, lectores de barras, ticketeras térmicas 80mm y accesos QR offline.</p>
       </article>
     </div>
 
-    <!-- Simulador interactivo de propagación entre ambos planos -->
-    <div class="home-flow-panel" id="homeFlowPanel">
-      <div class="hf-top">
-        <div class="hf-title-group">
-          <small>SIMULACIÓN EN VIVO · PROPAGACIÓN DE EVENTOS</small>
-          <b>Observa cómo un clic externo impacta el núcleo interno sin digitación manual</b>
-        </div>
-        <div class="hf-triggers" role="group" aria-label="Escenarios de flujo operativo">
-          <button type="button" class="hf-trig" data-flow="venta" aria-pressed="true">Compra &amp; Kardex</button>
-          <button type="button" class="hf-trig" data-flow="qr" aria-pressed="false">Validación QR</button>
-          <button type="button" class="hf-trig" data-flow="sunat" aria-pressed="false">Despacho SUNAT</button>
-          <button type="button" class="hf-trig" data-flow="offline" aria-pressed="false">Contingencia Offline</button>
-        </div>
-      </div>
-
-      <div class="hf-pipeline" id="hfPipeline">
-        <div class="snode" id="hfN1">
-          <small>01 · SUPERFICIE EXTERNA</small>
-          <b>Pedido confirmado online</b>
-          <span>Pago validado · carrito cerrado</span>
-        </div>
-        <div class="slink" aria-hidden="true">
-          <svg viewBox="0 0 34 10"><path class="pulse-line" d="M1 5H33" stroke="var(--c-sky)" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
-        </div>
-        <div class="snode" id="hfN2">
-          <small>02 · NÚCLEO TRANSACCIONAL</small>
-          <b>Descuento atómico de kardex</b>
-          <span>Stock multi-almacén + orden pickup</span>
-        </div>
-        <div class="slink" aria-hidden="true">
-          <svg viewBox="0 0 34 10"><path class="pulse-line" d="M1 5H33" stroke="var(--c-orc)" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
-        </div>
-        <div class="snode" id="hfN3">
-          <small>03 · DIRECCIÓN &amp; AUDITORÍA</small>
-          <b>Margen e ingreso consolidados</b>
-          <span>Asiento automático en tablero ejecutivo</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="cta-row" style="margin-top:24px">
-      <a class="cta" href="ecosistema/"><span>Simular entrelazamiento completo</span><span class="cta-arr" aria-hidden="true">→</span></a>
-      <a class="cta ghost" href="cotizar/">Configurar módulos para mi operación</a>
+    <div class="cta-row" style="margin-top:28px">
+      <a class="cta ghost" href="ecosistema/">Ver cómo se conectan las áreas en vivo →</a>
     </div>
   </div>
 </section>
 
-<!-- BLOQUE 02 · VERTICALES DE IMPLEMENTACIÓN -->
-<section class="zy-reveal" id="cobertura" style="border-top:1px solid var(--line);background:color-mix(in srgb,var(--surface-2) 38%,var(--pearl))">
+<!-- 02 · RUBROS DESTACADOS (CON ENLACE AL CATÁLOGO DE 16+) -->
+<section class="zy-reveal" id="cobertura" style="border-top:1px solid var(--line);background:color-mix(in srgb,var(--surface-2) 34%,var(--pearl))">
   <div class="wrap">
     <div class="home-sec-head">
       <div class="home-sec-copy">
-        <p class="home-sec-tag">02 · 16+ RUBROS Y 6 PLATAFORMAS</p>
-        <h2>Arquitectura para 16+ industrias, <em>desplegada en 6 plataformas.</em></h2>
-        <p class="sub">Web + 3D, Escritorio Local-First, Apps Móviles Offline, Bots WhatsApp + OCR/IA, Hardware QR/Balanzas y Núcleo Fiscal. Explora 8 núcleos o <a href="sectores/">abre el Atlas completo con 64 capacidades únicas →</a></p>
+        <p class="eyebrow">02 · Soluciones por rubro</p>
+        <h2>Hecho para <em>cómo trabaja tu negocio.</em></h2>
+        <p class="sub">Explora 8 rubros principales o abre el catálogo completo con 16+ industrias y funciones diseñadas para ahorrar tiempo y evitar pérdidas.</p>
       </div>
-      <div class="sector-filter-bar" id="sectorFilterBar" role="group" aria-label="Filtrar sectores por categoría">
-        <button type="button" class="sf-btn" data-filter="all" aria-pressed="true">Destacados (8)</button>
-        <button type="button" class="sf-btn" data-filter="comercio" aria-pressed="false">Comercio &amp; Logística</button>
-        <button type="button" class="sf-btn" data-filter="hospitalidad" aria-pressed="false">Hospitalidad &amp; Salud</button>
-        <button type="button" class="sf-btn" data-filter="institucional" aria-pressed="false">Técnico, Edu &amp; 3D</button>
+      <div class="sector-filter-bar" id="sectorFilterBar" role="group" aria-label="Filtrar rubros por categoría">
+        <button type="button" class="sf-btn" data-filter="all" aria-pressed="true">Todos (8)</button>
+        <button type="button" class="sf-btn" data-filter="comercio" aria-pressed="false">Comercio</button>
+        <button type="button" class="sf-btn" data-filter="hospitalidad" aria-pressed="false">Hospitalidad y Salud</button>
+        <button type="button" class="sf-btn" data-filter="institucional" aria-pressed="false">Servicios y 3D</button>
       </div>
     </div>
 
     <div class="quick-nav-grid">
-      <a class="qnav-card tilt-card" href="sectores/#tiendas" data-group="comercio">
-        <div class="qnav-top">
-          <span class="qnav-ico" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></span>
-          <span class="qnav-stack">POS · KARDEX · OSE</span>
-        </div>
-        <span class="q-tag">01 · COMERCIO &amp; RETAIL</span>
-        <h3>Tiendas &amp; Cadenas</h3>
-        <p>E-commerce acoplado a caja física, lectura de barras de alta velocidad, emisión OSE y consolidación multi-sede.</p>
-        <div class="qnav-foot"><span>Ver arquitectura</span><span class="qnav-arr">→</span></div>
+      <a class="qnav-card" href="sectores/#tiendas" data-group="comercio">
+        <span class="q-tag">Comercio</span>
+        <h3>Tiendas y Retail</h3>
+        <p>Tienda online con stock real, caja rápida con pistola de barras, SUNAT y control multi-sucursal.</p>
+        <div class="q-foot"><span>Ver solución</span><span>→</span></div>
       </a>
 
-      <a class="qnav-card tilt-card" href="sectores/#discotecas" data-group="hospitalidad">
-        <div class="qnav-top">
-          <span class="qnav-ico" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span>
-          <span class="qnav-stack">QR · AFORO · BARRA</span>
-        </div>
-        <span class="q-tag">02 · OCIO &amp; EVENTOS</span>
-        <h3>Discotecas &amp; Bares</h3>
-        <p>Preventa VIP web, control de acceso QR irrepetible en puerta, pedidos de salón e inventario blindado por turno.</p>
-        <div class="qnav-foot"><span>Ver arquitectura</span><span class="qnav-arr">→</span></div>
+      <a class="qnav-card" href="sectores/#restaurantes" data-group="hospitalidad">
+        <span class="q-tag">Gastronomía</span>
+        <h3>Restaurantes y Cafés</h3>
+        <p>Carta QR propia sin comisiones, comandas a cocina y barra, cuenta dividida y descuento de insumos.</p>
+        <div class="q-foot"><span>Ver solución</span><span>→</span></div>
       </a>
 
-      <a class="qnav-card tilt-card" href="sectores/#talleres" data-group="institucional">
-        <div class="qnav-top">
-          <span class="qnav-ico" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M4 18h16M6 18V9M10 18V9M14 18V9M18 18V9M2 9l10-6 10 6z"/></svg></span>
-          <span class="qnav-stack">OT · WHATSAPP · EVIDENCIA 360°</span>
-        </div>
-        <span class="q-tag">03 · SERVICIO TÉCNICO &amp; FLOTAS</span>
-        <h3>Talleres, Flotas &amp; Servicio</h3>
-        <p>Recepción con acta fotográfica, tablero de bahías, seguimiento QR en vivo por WhatsApp y garantía por repuesto.</p>
-        <div class="qnav-foot"><span>Ver arquitectura</span><span class="qnav-arr">→</span></div>
+      <a class="qnav-card" href="sectores/#discotecas" data-group="hospitalidad">
+        <span class="q-tag">Eventos</span>
+        <h3>Discotecas y Bares</h3>
+        <p>Preventa con entradas QR antifraude sin internet, boxes VIP y control exacto de botellas por turno.</p>
+        <div class="q-foot"><span>Ver solución</span><span>→</span></div>
       </a>
 
-      <a class="qnav-card tilt-card" href="sectores/#restaurantes" data-group="comercio hospitalidad">
-        <div class="qnav-top">
-          <span class="qnav-ico" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg></span>
-          <span class="qnav-stack">KDS · RECETA · 80MM</span>
-        </div>
-        <span class="q-tag">04 · GASTRONOMÍA</span>
-        <h3>Restaurantes &amp; Franquicias</h3>
-        <p>Carta dinámica, comandas hacia pantallas KDS, impresión térmica 80mm, abono Yape/Plin y escandallo de insumos.</p>
-        <div class="qnav-foot"><span>Ver arquitectura</span><span class="qnav-arr">→</span></div>
+      <a class="qnav-card" href="sectores/#talleres" data-group="institucional">
+        <span class="q-tag">Servicio Técnico</span>
+        <h3>Talleres y Flotas</h3>
+        <p>Recepción con fotos, tablero de trabajos, seguimiento QR por WhatsApp y control de repuestos.</p>
+        <div class="q-foot"><span>Ver solución</span><span>→</span></div>
       </a>
 
-      <a class="qnav-card tilt-card" href="sectores/#hoteles" data-group="hospitalidad institucional">
-        <div class="qnav-top">
-          <span class="qnav-ico" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20V6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v14"/><path d="M2 14h20"/><path d="M7 10h.01M12 10h.01M17 10h.01"/></svg></span>
-          <span class="qnav-stack">PMS · 360° · LLAVE QR</span>
-        </div>
-        <span class="q-tag">05 · HOSPITALIDAD</span>
-        <h3>Hoteles &amp; Resorts 360°</h3>
-        <p>Reservas directas sin comisiones OTA, recorrido inmersivo por suite, PMS de recepción y coordinación housekeeping.</p>
-        <div class="qnav-foot"><span>Ver arquitectura</span><span class="qnav-arr">→</span></div>
+      <a class="qnav-card" href="sectores/#clinicas" data-group="hospitalidad">
+        <span class="q-tag">Salud</span>
+        <h3>Clínicas y Boticas</h3>
+        <p>Citas con recordatorio por WhatsApp, historia clínica, control de lotes/vencimientos y honorarios.</p>
+        <div class="q-foot"><span>Ver solución</span><span>→</span></div>
       </a>
 
-      <a class="qnav-card tilt-card" href="sectores/#clinicas" data-group="hospitalidad">
-        <div class="qnav-top">
-          <span class="qnav-ico" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/></svg></span>
-          <span class="qnav-stack">HCE · FARMA · CITAS</span>
-        </div>
-        <span class="q-tag">06 · SALUD &amp; CITAS</span>
-        <h3>Clínicas &amp; Consultorios</h3>
-        <p>Agendamiento automatizado, historia clínica electrónica, receta verificable, lotes de farmacia y honorarios médicos.</p>
-        <div class="qnav-foot"><span>Ver arquitectura</span><span class="qnav-arr">→</span></div>
+      <a class="qnav-card" href="sectores/#hoteles" data-group="hospitalidad">
+        <span class="q-tag">Turismo</span>
+        <h3>Hoteles y Resorts 360°</h3>
+        <p>Reservas directas sin comisiones de portales, recorrido 360° por habitación y limpieza coordinada.</p>
+        <div class="q-foot"><span>Ver solución</span><span>→</span></div>
       </a>
 
-      <a class="qnav-card tilt-card" href="sectores/#almacenes" data-group="comercio">
-        <div class="qnav-top">
-          <span class="qnav-ico" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg></span>
-          <span class="qnav-stack">GRE · PICKING · RUTA</span>
-        </div>
-        <span class="q-tag">07 · OPERACIÓN &amp; LOGÍSTICA</span>
-        <h3>Almacenes &amp; Logística</h3>
-        <p>Picking guiado, guías de remisión electrónicas, conformidad de entrega firmada en ruta y balance entre bodegas.</p>
-        <div class="qnav-foot"><span>Ver arquitectura</span><span class="qnav-arr">→</span></div>
+      <a class="qnav-card" href="sectores/#almacenes" data-group="comercio">
+        <span class="q-tag">Logística</span>
+        <h3>Almacenes y Reparto</h3>
+        <p>Pedidos B2B, picking con lector de barras, guías de remisión SUNAT y entrega con foto en ruta.</p>
+        <div class="q-foot"><span>Ver solución</span><span>→</span></div>
       </a>
 
-      <a class="qnav-card tilt-card" href="sectores/#inmobiliaria3d" data-group="institucional">
-        <div class="qnav-top">
-          <span class="qnav-ico" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"/><line x1="12" y1="22" x2="12" y2="15.5"/><polyline points="22 8.5 12 15.5 2 8.5"/></svg></span>
-          <span class="qnav-stack">WEBGL · BIM · QR PASS</span>
-        </div>
-        <span class="q-tag">08 · WEBGL 3D &amp; EDUCACIÓN</span>
-        <h3>Inmobiliaria 3D &amp; Centros</h3>
-        <p>Maquetas WebGL seccionables por nivel, configuradores interactivos de producto y membresías QR para clubes e institutos.</p>
-        <div class="qnav-foot"><span>Ver arquitectura</span><span class="qnav-arr">→</span></div>
+      <a class="qnav-card" href="sectores/#inmobiliaria3d" data-group="institucional">
+        <span class="q-tag">WebGL 3D</span>
+        <h3>Inmobiliaria y 3D</h3>
+        <p>Maquetas 3D interactivas por pisos desde el celular conectadas a disponibilidad y reservas reales.</p>
+        <div class="q-foot"><span>Ver solución</span><span>→</span></div>
       </a>
+    </div>
+
+    <div class="cta-row" style="margin-top:28px">
+      <a class="cta" href="sectores/"><span>Ver los 16+ rubros y 64 soluciones</span><span class="cta-arr" aria-hidden="true">→</span></a>
+      <a class="cta ghost" href="studio/">Probar 12 módulos en vivo</a>
     </div>
   </div>
 </section>
 
-<!-- BLOQUE 03 · EVALUACIÓN Y DESPLIEGUE -->
-<section class="zy-reveal" id="despliegue">
+<!-- 03 · CÓMO EMPEZAMOS (PROCESO CLARO EN 4 PASOS) -->
+<section class="zy-reveal" id="como-empezamos" style="border-top:1px solid var(--line)">
   <div class="wrap">
-    <div class="cta-banner prism-frame">
-      <div style="max-width:650px">
-        <p class="home-sec-tag" style="margin-bottom:10px">03 · EVALUACIÓN Y DESPLIEGUE</p>
-        <h2 style="font-family:var(--display);font-weight:500;font-size:clamp(28px,3.2vw,40px);line-height:1.1">Valida los 12 módulos en acción antes de comprometer tu inversión.</h2>
-        <p class="sub" style="margin-top:10px">Interactúa directamente con nuestra suite en <b>Studio OS</b> desde tu navegador o dimensiona una arquitectura modular por sedes, roles y volumen documental.</p>
-        <div class="cta-assurances" aria-label="Garantías de arquitectura">
-          <span class="cta-assurance-pill"><i aria-hidden="true"></i>Implementación por fases</span>
-          <span class="cta-assurance-pill"><i aria-hidden="true"></i>Cero dependencia técnica oculta</span>
-          <span class="cta-assurance-pill"><i aria-hidden="true"></i>Soporte &amp; SLA empresarial</span>
+    <p class="eyebrow">03 · Cómo trabajamos</p>
+    <h2>De tu idea al sistema operando, <em>en 4 pasos simples.</em></h2>
+    <p class="sub">Sin procesos confusos ni sorpresas. Sabes exactamente qué recibes en cada etapa desde el primer mensaje.</p>
+
+    <div class="steps-4">
+      <div class="step-card">
+        <span class="step-num">PASO 01</span>
+        <h3>Conversamos 15 min</h3>
+        <p>Nos escribes por WhatsApp y nos cuentas tu rubro y qué parte de tu negocio quieres ordenar o vender mejor.</p>
+      </div>
+      <div class="step-card">
+        <span class="step-num">PASO 02</span>
+        <h3>Ves una demo clara</h3>
+        <p>Antes de invertir, pruebas pantallas reales y acordamos un alcance, plazo y presupuesto cerrados sin letra chica.</p>
+      </div>
+      <div class="step-card">
+        <span class="step-num">PASO 03</span>
+        <h3>Avances cada semana</h3>
+        <p>Construimos tu web o sistema con tu logo, colores y reglas reales para que valides cada avance paso a paso.</p>
+      </div>
+      <div class="step-card">
+        <span class="step-num">PASO 04</span>
+        <h3>Puesta en marcha</h3>
+        <p>Instalamos en tu dominio, capacitamos a tu personal y te damos acompañamiento técnico directo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 · 3 MODALIDADES CLARAS DE ENTRADA -->
+<section class="zy-reveal" id="modalidades" style="border-top:1px solid var(--line);background:color-mix(in srgb,var(--surface-2) 34%,var(--pearl))">
+  <div class="wrap">
+    <p class="eyebrow">04 · Por dónde empezar</p>
+    <h2>Elige el alcance que <em>necesitas hoy.</em></h2>
+    <p class="sub">Puedes arrancar con una fase concreta y sumar módulos después sin rehacer nada.</p>
+
+    <div class="plans-3">
+      <article class="plan-card">
+        <div>
+          <span class="plan-eta">1 a 2 semanas</span>
+          <h3>Web Comercial + Captación</h3>
+          <p class="plan-desc">Ideal si buscas una presencia impecable que convierta visitas en consultas reales por WhatsApp.</p>
+          <ul class="plan-list">
+            <li>Diseño a medida rápido en celular y PC</li>
+            <li>Catálogo, servicios o reservas en vivo</li>
+            <li>Dominio propio, HTTPS y correo corporativo</li>
+            <li>Integración directa a tu WhatsApp</li>
+          </ul>
+        </div>
+        <a class="cta ghost" href="cotizar/" style="justify-content:center">Cotizar Web Comercial →</a>
+      </article>
+
+      <article class="plan-card featured">
+        <div>
+          <span class="plan-eta">Más solicitado · 2 a 4 semanas</span>
+          <h3>Sistema Operativo por Rubro</h3>
+          <p class="plan-desc">Para negocios que quieren conectar su web con caja, personal, inventario y facturación sin Excel.</p>
+          <ul class="plan-list">
+            <li>Web externa + panel interno por puestos</li>
+            <li>Caja rápida, inventario y arqueo de turno</li>
+            <li>Facturación electrónica SUNAT + QR</li>
+            <li>Modo Offline-First si se corta el internet</li>
+          </ul>
+        </div>
+        <a class="cta" href="cotizar/" style="justify-content:center">Configurar mi Sistema →</a>
+      </article>
+
+      <article class="plan-card">
+        <div>
+          <span class="plan-eta">6 a 10 semanas</span>
+          <h3>Multi-Sede, 3D &amp; Automatización IA</h3>
+          <p class="plan-desc">Arquitectura a medida para cadenas, inmobiliarias, flotas o empresas con procesos especializados.</p>
+          <ul class="plan-list">
+            <li>Showrooms interactivos WebGL 3D / 360°</li>
+            <li>Bots WhatsApp, lectura OCR de facturas y alertas</li>
+            <li>Apps móviles offline para técnicos o reparto</li>
+            <li>Consolidado gerencial multi-sucursal</li>
+          </ul>
+        </div>
+        <a class="cta ghost" href="cotizar/?mod=show3d" style="justify-content:center">Solicitar Ingeniería a Medida →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 05 · PREGUNTAS FRECUENTES + CIERRE HUMANO -->
+<section class="zy-reveal" id="preguntas" style="border-top:1px solid var(--line)">
+  <div class="wrap">
+    <div class="home-faq-grid">
+      <div>
+        <p class="eyebrow">05 · Preguntas clave</p>
+        <h2>Respuestas directas, <em>sin tecnicismos.</em></h2>
+        <p class="sub">Si tienes otra duda sobre tu rubro, escríbenos directo al WhatsApp y te respondemos en minutos.</p>
+        <div class="cta-row" style="margin-top:24px">
+          <a class="cta cta-wa" href="https://wa.me/51982797859?text=Hola%20Zaphyrel%2C%20tengo%20una%20consulta%20sobre%20un%20proyecto%20para%20mi%20negocio." target="_blank" rel="noopener noreferrer">Escribir al +51 982 797 859 →</a>
         </div>
       </div>
-      <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center">
-        <a class="cta" href="studio/"><span>Abrir Studio OS (12 Núcleos)</span><span class="cta-arr" aria-hidden="true">→</span></a>
-        <a class="cta ghost" href="cotizar/">Solicitar diagnóstico modular</a>
+
+      <div class="home-faq-list" id="faqList">
+        <div class="faq" aria-expanded="true">
+          <button type="button">¿Necesito saber de tecnología para usar el sistema?<span>+</span></button>
+          <div class="ans">No. Diseñamos pantallas simples pensadas para cada puesto (cajero, mozo, recepcionista, técnico o dueño) y capacitamos a tu equipo para que lo domine desde el primer día.</div>
+        </div>
+        <div class="faq" aria-expanded="false">
+          <button type="button">¿Qué pasa si se corta el internet en mi local?<span>+</span></button>
+          <div class="ans">Tu operación no se detiene. Los módulos clave funcionan en modo Offline-First: guardan ventas, lecturas QR o pedidos en el equipo y se sincronizan automáticamente al volver la señal.</div>
+        </div>
+        <div class="faq" aria-expanded="false">
+          <button type="button">¿Puedo empezar con algo puntual y ampliarlo después?<span>+</span></button>
+          <div class="ans">Sí. Todo está diseñado por módulos. Puedes empezar con tu web o tu caja/inventario hoy, y luego agregar WhatsApp automatizado, sucursales nuevas o showrooms 3D sobre la misma base.</div>
+        </div>
+        <div class="faq" aria-expanded="false">
+          <button type="button">¿Puedo ver trabajos reales antes de decidir?<span>+</span></button>
+          <div class="ans">Por supuesto. En nuestra sección de <a href="studio/" style="text-decoration:underline">Demos en Vivo</a> puedes probar 12 módulos reales en tu navegador, y en <a href="casos/" style="text-decoration:underline">Proyectos</a> puedes revisar repositorios públicos de código real.</div>
+        </div>
       </div>
     </div>
   </div>
@@ -497,46 +433,44 @@
   <div class="ft-grid">
     <div>
       <div class="ft-brand">ZAPHYREL</div>
-      <p class="ft-slogan">Ingeniería web, gemelos espaciales WebGL 3D/360° y sistemas operativos integrales para organizaciones en Perú y Latinoamérica.</p>
+      <p class="ft-slogan">Páginas web, showrooms 3D y sistemas internos a medida para negocios en Perú y Latinoamérica.</p>
       <div class="ft-palette" aria-hidden="true">
         <i style="background:#81BDF8"></i><i style="background:#A9DCFF"></i><i style="background:#D5BEFF"></i><i style="background:#FFD5FF"></i><i style="background:#FF9AFF"></i><i style="background:#0B0D14;border:1px solid var(--line-strong)"></i>
       </div>
     </div>
     <div class="ft-col">
-      <h4>Arquitectura Web</h4>
-      <a href="sectores/">Rubros y Cobertura Total</a>
-      <a href="ecosistema/">Web + Operación Interna</a>
-      <a href="studio/">Plataforma Studio OS</a>
-      <a href="casos/">Proyectos &amp; Demos</a>
-      <a href="marca/">Identidad de Marca (Kit &amp; 3D)</a>
+      <h4>Explorar</h4>
+      <a href="sectores/">Soluciones por Rubro (16+)</a>
+      <a href="ecosistema/">Cómo Funciona (Web + Interna)</a>
+      <a href="studio/">Demos en Vivo (Studio OS)</a>
+      <a href="casos/">Proyectos &amp; Código Real</a>
+      <a href="marca/">Identidad de Marca</a>
     </div>
     <div class="ft-col">
-      <h4>Especialidades Verticales</h4>
+      <h4>Rubros Destacados</h4>
       <a href="soluciones/tiendas/">Tiendas &amp; Retail</a>
+      <a href="soluciones/restaurantes/">Restaurantes POS</a>
       <a href="soluciones/discotecas/">Discotecas &amp; Eventos QR</a>
-      <a href="studio/?mod=taller">Talleres, Flotas &amp; Órdenes</a>
-      <a href="soluciones/restaurantes/">Restaurantes POS Perú</a>
-    </div>
-    <div class="ft-col">
-      <h4>Contacto &amp; Showrooms</h4>
       <a href="soluciones/hoteles/">Hoteles &amp; Turismo 360°</a>
       <a href="soluciones/3d-web/">Showrooms WebGL 3D</a>
-      <a href="cotizar/">Configurar Proyecto</a>
-      <a href="cotizar/#panel">hola@zaphyrel.com</a>
+    </div>
+    <div class="ft-col">
+      <h4>Contacto Directo</h4>
+      <a href="https://wa.me/51982797859?text=Hola%20Zaphyrel%2C%20quiero%20consultar%20por%20un%20proyecto." target="_blank" rel="noopener noreferrer">WhatsApp: +51 982 797 859</a>
+      <a href="tel:+51982797859">Llamar: +51 982 797 859</a>
+      <a href="mailto:hola@zaphyrel.com">hola@zaphyrel.com</a>
+      <a href="cotizar/">Cotizar Proyecto Online</a>
     </div>
   </div>
   <div class="ft-bottom">
     <span>© 2026 ZAPHYREL · TU EMPRESA, EN SU VERSIÓN MÁS LÚCIDA</span>
-    <span>PERÚ · LATINOAMÉRICA</span>
+    <span>ZAPHYREL.COM · PERÚ &amp; LATAM</span>
   </div>
 </footer>
 
 <div class="cmd" id="cmd" role="dialog" aria-modal="true" aria-label="Buscador global de páginas y módulos">
-  <div class="cmd-box"><input id="cmdIn" placeholder="Ir a 16+ Rubros, Talleres, Discotecas, Studio OS, Proyectos o Cotizar…" autocomplete="off" aria-label="Buscar página o módulo"><ul id="cmdList"></ul></div>
+  <div class="cmd-box"><input id="cmdIn" placeholder="Ir a Soluciones, Demos, Proyectos o Cotizar…" autocomplete="off" aria-label="Buscar página o módulo"><ul id="cmdList"></ul></div>
 </div>
-
-<audio id="sig" src="assets/zaphyrel-signature.wav" preload="none"></audio>
-<audio id="chime" src="assets/zaphyrel-chime.wav" preload="none"></audio>
 
 <script src="assets/zaphyrel-shell.js"></script>
 <script src="assets/zaphyrel-home.js" defer></script>
@@ -545,55 +479,41 @@ import { initHeroEmblem3D } from './assets/zaphyrel-3d.js';
 
 const $ = (s, ctx = document) => ctx.querySelector(s);
 const $$ = (s, ctx = document) => [...ctx.querySelectorAll(s)];
-const ping = v => window.__zaphyrelShell?.ping?.(v);
 
 const heroVp = $('#viewport3d'), heroCanvas = $('#hero3d');
-const heroFinishNames = {
-  prisma: 'EMBLEMA SOVEREIGN · PRISMA CRISTAL PBR',
-  obsidian: 'EMBLEMA SOVEREIGN · OBSIDIANA TITANIO PBR',
-  pearl: 'EMBLEMA SOVEREIGN · PORCELANA STUDIO PBR'
-};
-const hero3d = initHeroEmblem3D(heroCanvas, heroVp, {
-  onZoom(pct) { $('#zoomResetBtn').textContent = pct + '%'; }
-});
+const hero3d = initHeroEmblem3D(heroCanvas, heroVp, {});
 if (hero3d) {
   window.__zaphyrelHero3D = hero3d;
   let heroOrbitOn = true;
-  $('#heroFinishTabs').addEventListener('click', e => {
+  let exploded = false;
+
+  $('#heroFinishTabs')?.addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
     const mode = b.dataset.finish3d;
     $$('#heroFinishTabs button').forEach(x => x.setAttribute('aria-selected', x === b));
-    $('#heroSceneBadge').innerHTML = `<i aria-hidden="true"></i>${heroFinishNames[mode]}`;
     hero3d.setFinish(mode);
-    ping(.09);
   });
-  $('#zoomInBtn').addEventListener('click', () => { $('#zoomResetBtn').textContent = hero3d.zoomBy(0.84) + '%'; ping(.08); });
-  $('#zoomOutBtn').addEventListener('click', () => { $('#zoomResetBtn').textContent = hero3d.zoomBy(1.18) + '%'; ping(.08); });
-  $('#zoomResetBtn').addEventListener('click', () => { $('#zoomResetBtn').textContent = hero3d.resetView() + '%'; ping(.1); });
-  $('#explodeRange').addEventListener('input', e => {
-    const v = +e.target.value;
-    $('#explodeVal').textContent = v + '%';
-    hero3d.setExplode(v);
+
+  $('#explodeToggleBtn')?.addEventListener('click', e => {
+    exploded = !exploded;
+    e.currentTarget.setAttribute('aria-pressed', exploded);
+    e.currentTarget.textContent = exploded ? 'Armar 3D' : 'Despiece 3D';
+    hero3d.setExplode(exploded ? 68 : 0);
   });
-  $('#orbitBtn').addEventListener('click', e => {
+
+  $('#orbitBtn')?.addEventListener('click', e => {
     heroOrbitOn = !heroOrbitOn;
     e.currentTarget.setAttribute('aria-pressed', heroOrbitOn);
-    e.currentTarget.textContent = heroOrbitOn ? 'Órbita 360°: Activa' : 'Órbita 360°: Pausa';
+    e.currentTarget.textContent = heroOrbitOn ? 'Órbita: Activa' : 'Órbita: Pausa';
     hero3d.setOrbit(heroOrbitOn);
-    ping(.08);
   });
-  $('#snapBtn').addEventListener('click', () => {
-    const a = document.createElement('a');
-    a.download = 'zaphyrel-emblema-3d.png';
-    a.href = hero3d.capturePng();
-    a.click();
-  });
-  $('#rvExpandBtn').addEventListener('click', () => {
+
+  $('#rvExpandBtn')?.addEventListener('click', () => {
     const full = $('#chamberBox').classList.toggle('rv-full');
     $('#rvExpandBtn').textContent = full ? '✕ Cerrar' : '⤢ Ampliar';
     hero3d.resize();
-    ping(.1);
   });
+
   window.addEventListener('zaphyrel:theme', e => hero3d.setTheme(Boolean(e.detail?.night)));
 }
 </script>

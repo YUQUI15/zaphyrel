@@ -80,7 +80,7 @@ body.page-ecosistema .page-hero .lead {
 }
 
 .eco-stat small {
-  font: 600 9.5px/1.1 var(--mono);
+  font: 600 12px/1.1 var(--mono);
   letter-spacing: 0.13em;
   text-transform: uppercase;
   color: var(--ink-soft);
@@ -92,7 +92,7 @@ body.page-ecosistema .page-hero .lead {
 }
 
 .eco-stat span {
-  font: 400 11.5px/1.35 var(--ui);
+  font: 400 12.5px/1.35 var(--ui);
   color: var(--ink-soft);
 }
 
@@ -109,7 +109,7 @@ body.page-ecosistema .page-hero .lead {
   backdrop-filter: blur(10px);
   border-radius: 99px;
   padding: 7px 14px;
-  font: 500 11.5px/1 var(--mono);
+  font: 500 12.5px/1 var(--mono);
   color: var(--ink-soft);
   transition: transform 0.22s var(--ease), border-color 0.22s, color 0.22s, background-color 0.22s;
 }
@@ -196,7 +196,7 @@ body.page-ecosistema .page-hero .lead {
   border: none;
   background: transparent;
   color: var(--ink-soft);
-  font: 500 11.5px/1 var(--mono);
+  font: 500 12.5px/1 var(--mono);
   padding: 7px 11px;
   border-radius: 99px;
   transition: background-color 0.2s, color 0.2s;
@@ -230,7 +230,7 @@ body.page-ecosistema .page-hero .lead {
 }
 
 .eco-queue-pill {
-  font: 600 10.5px/1 var(--mono);
+  font: 600 12.5px/1 var(--mono);
   padding: 7px 11px;
   border-radius: 99px;
   border: 1px solid var(--line-strong);
@@ -300,14 +300,14 @@ body.page-ecosistema .page-hero .lead {
 }
 
 .eco-fn-top small {
-  font: 600 8.8px/1.25 var(--mono);
+  font: 600 12px/1.25 var(--mono);
   letter-spacing: 0.09em;
   color: var(--ink-soft);
   text-transform: uppercase;
 }
 
 .eco-fn-lat {
-  font: 600 9px/1 var(--mono);
+  font: 600 12px/1 var(--mono);
   padding: 3px 7px;
   border-radius: 99px;
   background: var(--paper);
@@ -331,7 +331,7 @@ body.page-ecosistema .page-hero .lead {
 }
 
 .eco-fnode span {
-  font-size: 11.8px;
+  font-size: 12.5px;
   line-height: 1.38;
   color: var(--ink-soft);
 }
@@ -343,7 +343,7 @@ body.page-ecosistema .page-hero .lead {
   display: flex;
   align-items: center;
   gap: 6px;
-  font: 500 9.5px/1 var(--mono);
+  font: 500 12px/1 var(--mono);
   color: var(--ink-soft);
 }
 
@@ -426,14 +426,14 @@ body.page-ecosistema .page-hero .lead {
 }
 
 .eco-pane-hd span {
-  font: 600 9.5px/1 var(--mono);
+  font: 600 12px/1 var(--mono);
   letter-spacing: 0.13em;
   text-transform: uppercase;
   color: var(--ink-soft);
 }
 
 .eco-lat-badge {
-  font: 600 10px/1 var(--mono);
+  font: 600 12px/1 var(--mono);
   padding: 4px 9px;
   border-radius: 99px;
   background: var(--ok-bg);
@@ -457,13 +457,13 @@ body.page-ecosistema .page-hero .lead {
   grid-template-columns: 56px minmax(0, 1fr);
   gap: 8px;
   align-items: start;
-  font-size: 12.2px;
+  font-size: 14px;
   line-height: 1.4;
   animation: ecoFadeSlide 0.25s var(--ease);
 }
 
 .eco-trace-item time {
-  font: 600 10.5px/1.3 var(--mono);
+  font: 600 12.5px/1.3 var(--mono);
   color: var(--c-sky);
 }
 
@@ -493,7 +493,7 @@ body.page-ecosistema .page-hero .lead {
   color: var(--ink-soft);
   border-radius: 99px;
   padding: 4px 10px;
-  font: 500 10.5px/1 var(--mono);
+  font: 500 12.5px/1 var(--mono);
 }
 
 .eco-insp-tab[aria-selected="true"] {
@@ -504,7 +504,7 @@ body.page-ecosistema .page-hero .lead {
 }
 
 .eco-inspector-body {
-  font-size: 12.6px;
+  font-size: 14px;
   line-height: 1.5;
   color: var(--ink-soft);
 }
@@ -524,7 +524,7 @@ body.page-ecosistema .page-hero .lead {
 
 .eco-insp-box small {
   display: block;
-  font: 600 9px/1 var(--mono);
+  font: 600 12px/1 var(--mono);
   letter-spacing: 0.11em;
   text-transform: uppercase;
   color: var(--ink-soft);
@@ -533,7 +533,7 @@ body.page-ecosistema .page-hero .lead {
 
 .eco-insp-box b,
 .eco-insp-box span {
-  font-size: 12.2px;
+  font-size: 14px;
   color: var(--ink);
   font-weight: 500;
 }
@@ -544,7 +544,7 @@ body.page-ecosistema .page-hero .lead {
   padding: 11px 13px;
   background: #080B13;
   color: #D5E8FF;
-  font: 400 11.3px/1.55 var(--mono);
+  font: 400 12.5px/1.55 var(--mono);
   overflow-x: auto;
   margin: 0;
   white-space: pre-wrap;
@@ -599,12 +599,12 @@ body.page-ecosistema .page-hero .lead {
 
 .eco-rbac-btn strong {
   display: block;
-  font: 600 13.2px/1.2 var(--ui);
+  font: 600 14px/1.2 var(--ui);
 }
 
 .eco-rbac-btn small {
   display: block;
-  font: 500 10px/1.2 var(--mono);
+  font: 500 12px/1.2 var(--mono);
   opacity: 0.78;
   margin-top: 2px;
 }
@@ -643,7 +643,7 @@ body.page-ecosistema .page-hero .lead {
 
 .rbac-stage-hd p {
   margin-top: 5px;
-  font-size: 13.6px;
+  font-size: 14px;
   color: var(--ink-soft);
   max-width: 60ch;
 }
@@ -665,7 +665,7 @@ body.page-ecosistema .page-hero .lead {
 }
 
 .rbac-card h4 {
-  font: 600 9.5px/1.1 var(--mono);
+  font: 600 12px/1.1 var(--mono);
   letter-spacing: 0.13em;
   text-transform: uppercase;
   color: var(--ink-soft);
@@ -675,7 +675,7 @@ body.page-ecosistema .page-hero .lead {
   list-style: none;
   display: grid;
   gap: 6px;
-  font-size: 12.6px;
+  font-size: 14px;
   line-height: 1.4;
   color: var(--ink);
 }
@@ -707,7 +707,7 @@ body.page-ecosistema .page-hero .lead {
 .rbac-test-result {
   border-radius: 10px;
   padding: 9px 12px;
-  font: 500 12px/1.45 var(--mono);
+  font: 500 14px/1.45 var(--mono);
   border: 1px solid var(--line);
   background: var(--paper);
   color: var(--ink-soft);
@@ -763,7 +763,7 @@ body.page-ecosistema .pillar-h {
 }
 
 .bp-proto-pill {
-  font: 500 10px/1 var(--mono);
+  font: 500 12px/1 var(--mono);
   padding: 4px 8px;
   border-radius: 7px;
   border: 1px solid var(--line-strong);
@@ -779,7 +779,7 @@ body.page-ecosistema .pillar-h {
 }
 
 .eco-sync-stat {
-  font: 600 10.5px/1 var(--mono);
+  font: 600 12.5px/1 var(--mono);
   padding: 5px 9px;
   border-radius: 8px;
   background: var(--surface-2);
@@ -828,7 +828,7 @@ body.page-ecosistema .pillar-h {
 }
 
 .ba-panel small {
-  font: 600 9.5px/1 var(--mono);
+  font: 600 12px/1 var(--mono);
   letter-spacing: 0.13em;
   text-transform: uppercase;
   color: var(--ink-soft);
@@ -842,7 +842,7 @@ body.page-ecosistema .pillar-h {
 }
 
 .ba-panel p {
-  font-size: 13.4px;
+  font-size: 14px;
   line-height: 1.5;
   color: var(--ink-soft);
 }
@@ -851,7 +851,7 @@ body.page-ecosistema .pillar-h {
   margin-top: 4px;
   padding-top: 8px;
   border-top: 1px dashed var(--line-strong);
-  font: 600 11.5px/1.3 var(--mono);
+  font: 600 12.5px/1.3 var(--mono);
   color: var(--ink);
 }
 
@@ -871,13 +871,13 @@ body.page-ecosistema .pillar-h {
 
 .eco-phase small {
   display: block;
-  font: 600 8.5px/1 var(--mono);
+  font: 600 12px/1 var(--mono);
   color: var(--ink-soft);
 }
 
 .eco-phase b {
   display: block;
-  font: 500 11px/1.25 var(--ui);
+  font: 500 12.5px/1.25 var(--ui);
   margin-top: 2px;
   color: var(--ink);
 }
@@ -969,7 +969,7 @@ body.page-ecosistema .pillar-h {
     flex: 1;
     text-align: center;
     padding: 7px 6px;
-    font-size: 10.5px;
+    font-size: 12.5px;
   }
 }
 

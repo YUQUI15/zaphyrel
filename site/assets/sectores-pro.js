@@ -618,7 +618,7 @@
   let activeLayerIdx = 0;
   let activeCat = 'all';
   let searchTerm = '';
-  let viewMode = 'bento';
+  let viewMode = 'atlas';
   let autoPlayTimer = null;
   const cardInnoIdx = {};
 
@@ -913,19 +913,32 @@
       card.classList.toggle('is-hidden', !matchIds.has(card.id));
     });
 
+    // Sincronizar también el panel del Explorador (Atlas) con el filtro y búsqueda
+    $$('#atlasRail .atlas-nav-btn').forEach(btn => {
+      btn.style.display = matchIds.has(btn.dataset.atlasId) ? '' : 'none';
+    });
+    if (matched.length > 0 && !matchIds.has(activeSectorId)) {
+      selectSector(matched[0].id, false);
+    }
+
     renderMatrixTable(matched);
 
     const badge = $('#secMatchBadge');
     if (badge) badge.textContent = `${matched.length} de ${SECTORS.length} rubros`;
 
-    const empty = $('#secEmptyState');
-    if (empty) empty.classList.toggle('show', matched.length === 0 && viewMode === 'bento');
-
+    const atlasEl = $('#verticalAtlas');
+    const catalogWrap = $('#sectorCatalogWrap');
     const gridEl = $('#sectorGrid');
     const matrixEl = $('#sectorMatrixWrap');
+    const empty = $('#secEmptyState');
+
+    const isAtlas = viewMode === 'atlas';
+    if (atlasEl) atlasEl.style.display = (isAtlas && matched.length > 0) ? '' : 'none';
+    if (catalogWrap) catalogWrap.style.display = (!isAtlas || matched.length === 0) ? '' : 'none';
+    if (empty) empty.classList.toggle('show', matched.length === 0);
     if (gridEl && matrixEl) {
-      gridEl.style.display = viewMode === 'bento' ? 'grid' : 'none';
-      matrixEl.classList.toggle('show', viewMode === 'matrix');
+      gridEl.style.display = (viewMode === 'bento' && matched.length > 0) ? 'grid' : 'none';
+      matrixEl.classList.toggle('show', viewMode === 'matrix' && matched.length > 0);
     }
   }
 
@@ -1068,6 +1081,9 @@
       const insp = e.target.closest('[data-inspect-id]');
       if (insp) {
         stopAutoPlay();
+        viewMode = 'atlas';
+        $$('#secModeSwitch .sec-mode-btn').forEach(x => x.setAttribute('aria-pressed', x.dataset.mode === 'atlas' ? 'true' : 'false'));
+        applyFilters();
         selectSector(insp.dataset.inspectId, true);
         renderHierContent(insp.dataset.inspectId);
         ping(0.065);
@@ -1079,6 +1095,9 @@
       const insp = e.target.closest('[data-inspect-id]');
       if (!insp) return;
       stopAutoPlay();
+      viewMode = 'atlas';
+      $$('#secModeSwitch .sec-mode-btn').forEach(x => x.setAttribute('aria-pressed', x.dataset.mode === 'atlas' ? 'true' : 'false'));
+      applyFilters();
       selectSector(insp.dataset.inspectId, true);
       renderHierContent(insp.dataset.inspectId);
       ping(0.065);
