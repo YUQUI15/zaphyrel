@@ -1,7 +1,7 @@
 # Kit de Redes Sociales, Medidas Exactas, Handles y Biografías — ZAPHYREL
 
 > **Carpeta local de archivos:** `brand-kit/05-redes-sociales/`  
-> **Visor web directo + descargas:** `https://zaphyrel-site.vercel.app/marca/`  
+> **Visor web directo + descargas:** `https://zaphyrel.com/marca/`  
 > Incluye archivos `.png` (sin pérdida) y `.jpg` (ligeros) en dimensiones exactas anti-recorte, más renders 3D PBR (`07-emblema-3d-sovereign-pbr/`) listos para usar como avatar o portada.
 
 ---
@@ -22,7 +22,7 @@
 ZAPHYREL · Tu Empresa, en su Versión Más Lúcida
 Web pública + automatización interna: empleados, caja, stock, verificación y gerencia en un solo eje.
 📲 Cotiza tu sistema 👇
-zaphyrel-site.vercel.app
+zaphyrel.com
 ```
 
 ### WhatsApp Business *(Descripción + Saludo)*
@@ -47,7 +47,7 @@ Diseñamos e implementamos plataformas tecnológicas a medida para empresas, com
 • Inventarios sincronizados, facturación electrónica SUNAT y flujos offline/online
 • Visualización 3D/360° bajo demanda para catálogos, espacios y capacitación
 
-Explora nuestro sistema y catálogo de marca en: https://zaphyrel-site.vercel.app
+Explora nuestro sistema y catálogo de marca en: https://zaphyrel.com
 ```
 
 ### Facebook & YouTube

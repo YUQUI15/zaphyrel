@@ -2,7 +2,7 @@
 
 > **Eslogan Oficial Principal (Verificado Sin Saturación):** `TU EMPRESA, EN SU VERSIÓN MÁS LÚCIDA`  
 > **Dónde Explorar y Elegir Todo Visualmente:**  
-> - **En tu web online:** `https://zaphyrel-site.vercel.app/marca/` *(con visor 3D WebGL 360° interactivo en vivo + descargas)*  
+> - **En tu web online:** `https://zaphyrel.com/marca/` *(con visor 3D WebGL 360° interactivo en vivo + descargas)*  
 > - **En tu PC (local):** `brand-kit/CATALOGO_MARCA.html` *(doble clic para abrir en Chrome o Edge)*
 
 ---

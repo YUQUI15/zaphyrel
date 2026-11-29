@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="night">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Página no encontrada (404) — ZAPHYREL</title>
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#08090C">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script>
+(()=>{try{const s=localStorage.getItem('zy-theme');const t=(s==='day'||s==='night')?s:'night';document.documentElement.dataset.theme=t;}catch(e){}})();
+</script>
+<style>
+  :root {
+    --bg: #08090C;
+    --panel: #111319;
+    --ink: #F4F5F8;
+    --soft: #B4BAC7;
+    --line: rgba(236, 207, 166, 0.22);
+    --gold: #ECCFA6;
+    --prism: linear-gradient(90deg, #81BDF8, #A9DCFF 24%, #D5BEFF 50%, #FFD5FF 76%, #FF9AFF);
+  }
+  [data-theme="day"] {
+    --bg: #FAFBFD;
+    --panel: #FFFFFF;
+    --ink: #0B0D14;
+    --soft: #4F566B;
+    --line: rgba(11, 13, 20, 0.12);
+    --gold: #4F6EDB;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+    background:
+      radial-gradient(620px circle at 18% 12%, rgba(129, 189, 248, 0.14), transparent 60%),
+      radial-gradient(560px circle at 84% 88%, rgba(236, 207, 166, 0.12), transparent 60%),
+      var(--bg);
+    color: var(--ink);
+    font-family: 'Outfit', system-ui, -apple-system, sans-serif;
+    line-height: 1.6;
+  }
+  .card {
+    width: min(620px, 100%);
+    padding: clamp(28px, 5vw, 48px);
+    border-radius: 26px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    box-shadow: 0 32px 72px -28px rgba(0, 0, 0, 0.65);
+    text-align: center;
+  }
+  .mark {
+    width: 64px;
+    height: 64px;
+    margin: 0 auto 18px;
+    display: block;
+  }
+  .code {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 5px 14px;
+    border-radius: 99px;
+    border: 1px solid var(--line);
+    font: 500 11px/1 'JetBrains Mono', monospace;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 16px;
+  }
+  h1 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-weight: 500;
+    font-size: clamp(32px, 5vw, 46px);
+    line-height: 1.08;
+    margin-bottom: 12px;
+  }
+  h1 em {
+    font-style: italic;
+    background: var(--prism);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  p {
+    color: var(--soft);
+    font-size: 15px;
+    max-width: 480px;
+    margin: 0 auto 26px;
+  }
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 11px 20px;
+    border-radius: 99px;
+    font: 500 13.5px/1 'Outfit', sans-serif;
+    text-decoration: none;
+    border: 1px solid var(--line);
+    color: var(--ink);
+    background: transparent;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+  }
+  .btn:hover { transform: translateY(-2px); border-color: #A9DCFF; }
+  .btn.pri {
+    background: var(--prism);
+    color: #06070B;
+    border-color: transparent;
+    font-weight: 600;
+  }
+  .foot {
+    margin-top: 26px;
+    font: 400 11px 'JetBrains Mono', monospace;
+    letter-spacing: 0.14em;
+    color: var(--soft);
+    opacity: 0.78;
+  }
+</style>
+</head>
+<body>
+  <main class="card">
+    <img class="mark" src="/assets/favicon.svg" alt="Zaphyrel" width="64" height="64">
+    <div class="code">ERROR 404 · RUTA NO ENCONTRADA</div>
+    <h1>Esta ruta cambió o <em>ya no existe</em></h1>
+    <p>El enlace que abriste no corresponde a una página activa en <b>zaphyrel.com</b>. Vuelve a la portada o explora directamente nuestros rubros y demos en vivo.</p>
+    <div class="actions">
+      <a class="btn pri" href="/">Ir al Inicio →</a>
+      <a class="btn" href="/sectores/">16+ Rubros y Cobertura</a>
+      <a class="btn" href="/studio/">Probar Studio OS</a>
+      <a class="btn" href="/cotizar/">Cotizar Proyecto</a>
+    </div>
+    <div class="foot">ZAPHYREL.COM · PERÚ &amp; LATINOAMÉRICA</div>
+  </main>
+</body>
+</html>

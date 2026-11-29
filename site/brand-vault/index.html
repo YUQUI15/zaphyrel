@@ -1004,7 +1004,7 @@
           <div style="margin-top:8px">
             <label class="ed-field">
               <span>Firma Web / Handle Redes Sociales</span>
-              <input type="text" id="inpHandle" class="ed-input" value="@zaphyrel · zaphyrel-site.vercel.app" oninput="onMasterEdit()" />
+              <input type="text" id="inpHandle" class="ed-input" value="@zaphyrel · zaphyrel.com" oninput="onMasterEdit()" />
             </label>
           </div>
           <div class="chip-row" id="sloganPresets" style="margin-top:8px">
@@ -1571,7 +1571,7 @@ const STATE = {
   slogan: "TU EMPRESA, EN SU VERSIÓN MÁS LÚCIDA",
   subtitle: "ECOSISTEMAS DIGITALES · AUTOMATIZACIÓN · SOFTWARE A MEDIDA",
   city: "Arequipa, Perú · Cobertura Nacional & LatAm",
-  handle: "@zaphyrel · zaphyrel-site.vercel.app",
+  handle: "@zaphyrel · zaphyrel.com",
   showSlogan: true,
   fontIdx: 0,
   wordSize: 100,
@@ -2221,7 +2221,7 @@ function buildSocialSvg(item, withBg, uid) {
   const brand = getBrandText();
   const slogan = getSloganText(false);
   const subtitle = getSubtitleText();
-  const handle = xmlEsc(STATE.handle || "@zaphyrel · zaphyrel-site.vercel.app");
+  const handle = xmlEsc(STATE.handle || "@zaphyrel · zaphyrel.com");
 
   const w = item.w, h = item.h;
   const effTone = resolveTone(item.tone);
@@ -3490,7 +3490,7 @@ function drawBizCard(transparentMode = false) {
     }
 
     drawFittedCanvasText(ctx, STATE.subtitle || "ECOSISTEMAS DIGITALES · AUTOMATIZACIÓN · SOFTWARE A MEDIDA", 405, 368, maxW, "'Plus Jakarta Sans', sans-serif", 500, 15.5, 10, "#94A8C6");
-    drawFittedCanvasText(ctx, "🌐 " + (STATE.handle || "@zaphyrel · zaphyrel-site.vercel.app"), 405, 420, maxW, "'JetBrains Mono', monospace", 500, 15.5, 10, "#E2E8F0");
+    drawFittedCanvasText(ctx, "🌐 " + (STATE.handle || "@zaphyrel · zaphyrel.com"), 405, 420, maxW, "'JetBrains Mono', monospace", 500, 15.5, 10, "#E2E8F0");
     drawFittedCanvasText(ctx, "📍 " + (STATE.city || "Arequipa, Perú · Cobertura Nacional & LatAm"), 405, 456, maxW, "'JetBrains Mono', monospace", 500, 15.5, 10, "#E2E8F0");
   };
 
@@ -3849,7 +3849,7 @@ function renderBadgeSimulator() {
   const simGrad = isLight
     ? "linear-gradient(110deg,#090E1C 0%,#090E1C 28%,#2563EB 45%,#7C3AED 54%,#C026D3 63%,#090E1C 78%,#090E1C 100%)"
     : "linear-gradient(110deg,#F8FAFF 0%,#F8FAFF 28%,#81BDF8 45%,#D5BEFF 54%,#FF9AFF 63%,#F8FAFF 78%,#F8FAFF 100%)";
-  mount.innerHTML = `<style>@keyframes zySimShim{0%,100%{background-position:100% 0}50%{background-position:0% 0}}</style><a href="https://zaphyrel-site.vercel.app" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:7px;height:${h};padding:2px 11px 2px 5px;border-radius:${radius};background:${bg};border:${bd};box-shadow:${sh};backdrop-filter:blur(14px);text-decoration:none;user-select:none;">
+  mount.innerHTML = `<style>@keyframes zySimShim{0%,100%{background-position:100% 0}50%{background-position:0% 0}}</style><a href="https://zaphyrel.com" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:7px;height:${h};padding:2px 11px 2px 5px;border-radius:${radius};background:${bg};border:${bd};box-shadow:${sh};backdrop-filter:blur(14px);text-decoration:none;user-select:none;">
     ${imgTag}
     <span style="display:inline-flex;align-items:baseline;gap:5px;line-height:1;white-space:nowrap;">
       <span style="font:500 8.5px/1 'Outfit',sans-serif;letter-spacing:0.11em;text-transform:uppercase;color:${isLight ? '#475569' : 'rgba(203,213,225,0.82)'};">${preTxt}</span>
@@ -3860,7 +3860,7 @@ function renderBadgeSimulator() {
   if (code) {
     const extraPre = BADGE_SIM.prefix !== "by" ? ` data-prefix="${BADGE_SIM.prefix}"` : "";
     const extraVar = BADGE_SIM.variant !== "glass" ? ` data-variant="${BADGE_SIM.variant}"` : "";
-    code.textContent = `<script src="https://zaphyrel-site.vercel.app/assets/zaphyrel-badge.js"${extraPre}${extraVar} defer><` + `/script>`;
+    code.textContent = `<script src="https://zaphyrel.com/assets/zaphyrel-badge.js"${extraPre}${extraVar} defer><` + `/script>`;
   }
 }
 
@@ -3883,7 +3883,7 @@ function setBadgeSimPrefix(pre, btn) {
 }
 
 function copyUniversalBadgeScript() {
-  const code = document.getElementById("badgeCodePreview")?.textContent || `<script src="https://zaphyrel-site.vercel.app/assets/zaphyrel-badge.js" defer><` + `/script>`;
+  const code = document.getElementById("badgeCodePreview")?.textContent || `<script src="https://zaphyrel.com/assets/zaphyrel-badge.js" defer><` + `/script>`;
   copyText(code, "Script Universal 1 Línea (Modo Claro + Oscuro Auto)");
 }
 
@@ -3950,7 +3950,7 @@ function copyHtmlBadge(idx) {
   const item = PROJECT_STAMP_ITEMS[idx];
   const [c1, c2] = getActiveColors();
   const kicker = STATE.customKicker || item.kicker;
-  const snippet = `<a href="https://zaphyrel-site.vercel.app" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:10px;padding:8px 18px;border-radius:999px;background:#070D1D;border:1px solid ${c2};color:#F8FAFC;font-family:${FONTS[STATE.fontIdx].family};text-decoration:none;font-size:12px;letter-spacing:0.16em;font-weight:700;"><span>${kicker}: <strong>${getBrandText()}</strong>${STATE.showSlogan && STATE.slogan ? ' · ' + STATE.slogan : ''}</span></a>`;
+  const snippet = `<a href="https://zaphyrel.com" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:10px;padding:8px 18px;border-radius:999px;background:#070D1D;border:1px solid ${c2};color:#F8FAFC;font-family:${FONTS[STATE.fontIdx].family};text-decoration:none;font-size:12px;letter-spacing:0.16em;font-weight:700;"><span>${kicker}: <strong>${getBrandText()}</strong>${STATE.showSlogan && STATE.slogan ? ' · ' + STATE.slogan : ''}</span></a>`;
   copyText(snippet, "Sello HTML para Footer de Proyectos");
 }
 
@@ -4457,7 +4457,7 @@ function resetMasterDefaults() {
   document.getElementById("inpSlogan").value = "TU EMPRESA, EN SU VERSIÓN MÁS LÚCIDA";
   if (document.getElementById("inpSubtitle")) document.getElementById("inpSubtitle").value = "ECOSISTEMAS DIGITALES · AUTOMATIZACIÓN · SOFTWARE A MEDIDA";
   if (document.getElementById("inpCity")) document.getElementById("inpCity").value = "Arequipa, Perú · Cobertura Nacional & LatAm";
-  if (document.getElementById("inpHandle")) document.getElementById("inpHandle").value = "@zaphyrel · zaphyrel-site.vercel.app";
+  if (document.getElementById("inpHandle")) document.getElementById("inpHandle").value = "@zaphyrel · zaphyrel.com";
   STATE.showSlogan = true;
   STATE.atomRings = true;
   STATE.pbrRings = true;
