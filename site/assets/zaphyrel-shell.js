@@ -88,12 +88,19 @@
     });
   });
 
+  const MOON_ICO = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
+  const SUN_ICO = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>';
+  const MENU_ICO = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>';
+
+  if (mobBtn) mobBtn.innerHTML = MENU_ICO;
+
   function syncThemeBtn() {
     const n = document.documentElement.dataset.theme === 'night';
     const b = $('#night');
     if (b) {
-      b.setAttribute('aria-pressed', n);
-      b.textContent = n ? '☀ Día' : '☾ Noche';
+      b.setAttribute('aria-pressed', String(n));
+      b.setAttribute('aria-label', n ? 'Cambiar a modo claro' : 'Cambiar a modo oscuro');
+      b.innerHTML = n ? `${SUN_ICO}<span>Día</span>` : `${MOON_ICO}<span>Noche</span>`;
     }
     const meta = $('#metaTheme');
     if (meta) meta.content = n ? '#08090C' : '#FFFFFF';
@@ -407,32 +414,71 @@
     }
   }, { passive: true });
 
-  /* FAQs */
-  $$('.faq button').forEach(b => b.addEventListener('click', () => {
-    const f = b.parentElement, open = f.getAttribute('aria-expanded') === 'true';
-    f.setAttribute('aria-expanded', !open);
-    ping(0.08);
-  }));
+  /* FAQs accesibles (aria-expanded + aria-controls en botón y contenedor) */
+  $$('.faq').forEach((f, idx) => {
+    const b = $('button', f);
+    const ans = $('.ans', f);
+    if (!b) return;
+    if (ans) {
+      if (!ans.id) ans.id = `zyFaqAns-${idx + 1}`;
+      b.setAttribute('aria-controls', ans.id);
+    }
+    const initOpen = f.getAttribute('aria-expanded') === 'true' || b.getAttribute('aria-expanded') === 'true';
+    f.setAttribute('aria-expanded', String(initOpen));
+    b.setAttribute('aria-expanded', String(initOpen));
+    const plus = $('span', b);
+    if (plus) plus.setAttribute('aria-hidden', 'true');
+    b.addEventListener('click', () => {
+      const open = b.getAttribute('aria-expanded') === 'true';
+      f.setAttribute('aria-expanded', String(!open));
+      b.setAttribute('aria-expanded', String(!open));
+      ping(0.08);
+    });
+  });
+
+  /* Navegación por teclado en tablists (Flechas, Inicio, Fin) */
+  document.addEventListener('keydown', e => {
+    const tab = e.target?.closest?.('[role="tab"]');
+    if (!tab) return;
+    const list = tab.closest('[role="tablist"]');
+    if (!list) return;
+    const tabs = $$('[role="tab"]', list).filter(t => t.offsetParent !== null);
+    if (tabs.length < 2) return;
+    const i = tabs.indexOf(tab);
+    if (i < 0) return;
+    let next = -1;
+    if (e.key === 'ArrowRight' || e.key === 'ArrowDown') next = (i + 1) % tabs.length;
+    else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') next = (i - 1 + tabs.length) % tabs.length;
+    else if (e.key === 'Home') next = 0;
+    else if (e.key === 'End') next = tabs.length - 1;
+    if (next >= 0) {
+      e.preventDefault();
+      tabs[next].focus();
+      tabs[next].click();
+    }
+  });
 
   /* Paleta de Comandos Global Ctrl+K (Navegación multi-página real + demos Studio OS) */
   const cmd = $('#cmd'), cin = $('#cmdIn'), cl = $('#cmdList');
   if (cmd && cin && cl) {
     const navGo = rel => { location.href = root + rel; };
     const acts = [
-      ['Inicio · Portada Zaphyrel & Emblema 3D', () => navGo('')],
-      ['Rubros y Cobertura Total (16+ Industrias, Apps, Web & Escritorio)', () => navGo('sectores/')],
-      ['Web + Operación Interna (Entrelazamiento entre áreas & Bots)', () => navGo('ecosistema/')],
-      ['Studio OS · Probar Tienda, POS & Códigos de Barra', () => navGo('studio/?mod=retail')],
-      ['Studio OS · Probar Discoteca, Puerta QR & Barra', () => navGo('studio/?mod=club')],
-      ['Studio OS · Probar Talleres, Órdenes QR & Flotas', () => navGo('studio/?mod=taller')],
-      ['Studio OS · Probar Restaurante POS + SUNAT + Cocina KDS', () => navGo('studio/?mod=table')],
-      ['Studio OS · Probar Showroom WebGL 3D / 360° (Inmueble & POS)', () => navGo('studio/?mod=show3d')],
-      ['Studio OS · Probar Hotel PMS & Tour 360°', () => navGo('studio/?mod=stay')],
-      ['Studio OS · Inventario Kardex & Cuentas Globales', () => navGo('studio/?mod=stock')],
-      ['Proyectos & Demos Reales (Código + Blueprints)', () => navGo('casos/')],
-      ['Cotizar Proyecto y Configurar Alcance por Áreas', () => navGo('cotizar/')],
-      ['Marca · Emblema 3D PBR, Catálogo, Kit Social e INDECOPI', () => navGo('marca/')],
-      ['Alternar modo Claro / Oscuro Obsidian', () => $('#night')?.click()]
+      ['Inicio · Portada Zaphyrel & Visor 3D', () => navGo('')],
+      ['Soluciones por Rubro (16 Rubros y 64 Capacidades)', () => navGo('sectores/')],
+      ['Web + Operación Interna (Simulador de Flujos y Roles)', () => navGo('ecosistema/')],
+      ['Demos en Vivo · Tiendas, Caja y Lector de Barras', () => navGo('studio/?mod=retail')],
+      ['Demos en Vivo · Discotecas, Puerta QR y Barra', () => navGo('studio/?mod=club')],
+      ['Demos en Vivo · Talleres, Órdenes QR y Flotas', () => navGo('studio/?mod=taller')],
+      ['Demos en Vivo · Restaurante POS, SUNAT y Cocina KDS', () => navGo('studio/?mod=table')],
+      ['Demos en Vivo · Showroom WebGL 3D / 360°', () => navGo('studio/?mod=show3d')],
+      ['Demos en Vivo · Hotel PMS y Recorrido 360°', () => navGo('studio/?mod=stay')],
+      ['Demos en Vivo · Inventario Kardex y Cuentas', () => navGo('studio/?mod=stock')],
+      ['Prototipos y Blueprints Operativos', () => navGo('casos/')],
+      ['Cotizar Proyecto y Configurar Alcance', () => navGo('cotizar/')],
+      ['Política de Privacidad (Ley N.º 29733)', () => navGo('privacidad/')],
+      ['Términos de Uso y Garantía', () => navGo('terminos/')],
+      ['Kit de Marca (Prensa y Socios)', () => navGo('marca/')],
+      ['Alternar modo Claro / Oscuro', () => $('#night')?.click()]
     ];
     let sel = 0, shown = acts;
     function drawCmd() {

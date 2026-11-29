@@ -71,8 +71,15 @@
   });
 
   $('#bizName')?.addEventListener('input', e => {
-    const v = e.target.value.trim() || 'Tu negocio';
-    $$('.biz').forEach(el => { el.textContent = v; });
+    const v = e.target.value.trim();
+    $$('.biz').forEach(el => {
+      el.textContent = v || el.dataset.defaultBiz || 'Demo Zaphyrel';
+    });
+  });
+
+  $('#studioResetBtn')?.addEventListener('click', () => {
+    const q = new URLSearchParams({ mod: activeMod });
+    location.href = location.pathname + '?' + q.toString();
   });
 
   $$('[data-fin]').forEach(btn => btn.addEventListener('click', () => {
@@ -83,8 +90,12 @@
 
   /* Simulador Offline-First + Ledger Global */
   function updateOfflineUI() {
-    $('#offlineSimBtn')?.setAttribute('aria-pressed', simOffline);
-    if ($('#netStatusDot')) $('#netStatusDot').textContent = simOffline ? '🟠 Sin Wi-Fi (Offline)' : '🟢 Red Local: Online';
+    $('#offlineSimBtn')?.setAttribute('aria-pressed', String(simOffline));
+    if ($('#netStatusDot')) {
+      $('#netStatusDot').innerHTML = simOffline
+        ? '<span class="net-dot off" aria-hidden="true"></span>Sin Wi-Fi (Offline)'
+        : '<span class="net-dot" aria-hidden="true"></span>Red Local: En línea';
+    }
     if ($('#offlineQCount')) $('#offlineQCount').textContent = `${offlineQueue.length} en cola`;
   }
   $('#offlineSimBtn')?.addEventListener('click', () => {
@@ -463,7 +474,7 @@
         if (free) {
           free.s = 'occ'; free.t = 'Ocupada'; drawRooms();
           const totH = free.r * nch;
-          $('#keyOut').innerHTML = `<div class="boleta"><b>LLAVE DIGITAL ${code}</b><br>Huésped: ${esc(g)} · Hab. ${free.id} (${nch} noches · S/ ${totH})</div>`;
+          $('#keyOut').innerHTML = `<div class="boleta"><b>LLAVE DIGITAL ${code}</b><br>Huésped: ${esc(g)} · Hab. ${free.id} (${nch} ${nch === 1 ? 'noche' : 'noches'} · S/ ${totH})</div>`;
           pushCrossLedger(`Hotel · Hab. ${free.id}`, totH);
         } else toast('No hay habitaciones libres');
         stayBusy = false;

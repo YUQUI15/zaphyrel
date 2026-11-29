@@ -3,6 +3,27 @@
   "cleanUrls": false,
   "redirects": [
     {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "zaphyrel-site.vercel.app"
+        }
+      ],
+      "destination": "https://zaphyrel.com/$1",
+      "permanent": true
+    },
+    {
+      "source": "/brand-vault",
+      "destination": "/marca/",
+      "permanent": true
+    },
+    {
+      "source": "/brand-vault/",
+      "destination": "/marca/",
+      "permanent": true
+    },
+    {
       "source": "/soluciones/municipalidades",
       "destination": "/sectores/",
       "permanent": true
@@ -36,6 +57,15 @@
         {
           "key": "Permissions-Policy",
           "value": "camera=(), microphone=(), geolocation=()"
+        }
+      ]
+    },
+    {
+      "source": "/marca/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, follow"
         }
       ]
     },

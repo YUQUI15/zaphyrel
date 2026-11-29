@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Proyectos Reales, Repositorios &amp; Blueprints — ZAPHYREL | Sin Casos Falsos</title>
-<meta name="description" content="Transparencia absoluta: código real verificable, demos interactivas de Studio OS, motores WebGL 3D y blueprints operativos listos para implementar sin clientes inventados.">
+<title>Prototipos, Código y Blueprints — ZAPHYREL</title>
+<meta name="description" content="Inspecciona nuestras demos en vivo, código público auditable y blueprints operativos listos para adaptar a tu negocio, sin clientes inventados.">
 <meta name="theme-color" id="metaTheme" content="#FFFFFF">
 <link rel="canonical" href="https://zaphyrel.com/casos/">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
@@ -12,21 +12,31 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ZAPHYREL">
 <meta property="og:locale" content="es_PE">
-<meta property="og:title" content="Proyectos Reales, Repositorios &amp; Blueprints — ZAPHYREL | Sin Casos Falsos">
-<meta property="og:description" content="Transparencia absoluta: código real verificable, demos interactivas de Studio OS, motores WebGL 3D y blueprints operativos listos para implementar sin clientes inventados.">
+<meta property="og:title" content="Prototipos, Código y Blueprints — ZAPHYREL">
+<meta property="og:description" content="Inspecciona nuestras demos en vivo, código público auditable y blueprints operativos listos para adaptar a tu negocio, sin clientes inventados.">
 <meta property="og:url" content="https://zaphyrel.com/casos/">
 <meta property="og:image" content="https://zaphyrel.com/assets/og-zaphyrel.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="ZAPHYREL — Software a Medida, Motores WebGL 3D/360° y Automatización Interna">
+<meta property="og:image:alt" content="Prototipos, Código y Blueprints — ZAPHYREL">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Proyectos Reales, Repositorios &amp; Blueprints — ZAPHYREL | Sin Casos Falsos">
-<meta name="twitter:description" content="Transparencia absoluta: código real verificable, demos interactivas de Studio OS, motores WebGL 3D y blueprints operativos listos para implementar sin clientes inventados.">
+<meta name="twitter:title" content="Prototipos, Código y Blueprints — ZAPHYREL">
+<meta name="twitter:description" content="Inspecciona demos funcionales, código público auditable y blueprints por rubro sin testimonios ni clientes inventados.">
 <meta name="twitter:image" content="https://zaphyrel.com/assets/og-zaphyrel.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://zaphyrel.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Prototipos y Blueprints", "item": "https://zaphyrel.com/casos/" }
+  ]
+}
+</script>
 <script>
 (()=>{try{const p=new URLSearchParams(location.search).get('theme');const s=localStorage.getItem('zy-theme');const t=(p==='day'||p==='night')?p:(s||(matchMedia('(prefers-color-scheme: dark)').matches?'night':'day'));document.documentElement.dataset.theme=t;document.documentElement.classList.add('skip-veil');}catch(e){}})();
 </script>
@@ -36,8 +46,6 @@
 <a class="skip-link" href="#contenido">Ir al contenido principal</a>
 <div class="prism-top-strip" aria-hidden="true"></div>
 <div class="progress" id="progress" aria-hidden="true"></div>
-<div class="cur-dot" id="dot" aria-hidden="true"></div>
-<div class="cur-ring" id="ring" aria-hidden="true"></div>
 
 <div class="aura" aria-hidden="true"><i></i><i></i><i></i></div>
 <div class="horizon-grid" aria-hidden="true"></div>
@@ -70,242 +78,273 @@
     </svg>
     <div>
       <span>ZAPHYREL</span>
-      <span class="brand-tag">TU EMPRESA, EN SU VERSIÓN MÁS LÚCIDA</span>
+      <span class="brand-tag">SOFTWARE A MEDIDA · 3D · AUTOMATIZACIÓN</span>
     </div>
   </a>
 
   <div class="nav-links" id="mainNavLinks">
     <a href="../" data-nav="inicio">Inicio</a>
     <a href="../sectores/" data-nav="sectores">Soluciones</a>
-    <a href="../ecosistema/" data-nav="ecosistema">Cómo Funciona</a>
+    <a href="../ecosistema/" data-nav="ecosistema">Web + Interna</a>
     <a href="../studio/" data-nav="studio">Demos en Vivo</a>
-    <a href="../casos/" data-nav="casos">Proyectos</a>
+    <a href="../casos/" data-nav="casos">Prototipos</a>
   </div>
 
   <div class="tools">
-    <button class="pill" id="night" type="button" aria-pressed="false" aria-label="Cambiar entre modo claro y oscuro">☾ Noche</button>
-    <button class="pill mob-menu-btn" id="mobMenuBtn" type="button" aria-expanded="false" aria-controls="mobDrawer" aria-label="Abrir menú de navegación">☰</button>
+    <button class="pill" id="night" type="button" aria-pressed="false" aria-label="Cambiar a modo oscuro">Noche</button>
+    <button class="pill mob-menu-btn" id="mobMenuBtn" type="button" aria-expanded="false" aria-controls="mobDrawer" aria-label="Abrir menú de navegación">Menú</button>
     <a class="pill cta-nav pill-prism" href="../cotizar/">Cotizar proyecto</a>
   </div>
 </nav>
 
 <div class="mob-drawer" id="mobDrawer" aria-hidden="true">
-  <a href="../"><span>Inicio</span><span>→</span></a>
-  <a href="../sectores/"><span>Soluciones por Rubro (16+)</span><span>→</span></a>
-  <a href="../ecosistema/"><span>Cómo Funciona (Web + Interna)</span><span>→</span></a>
-  <a href="../studio/"><span>Probar Demos en Vivo</span><span>→</span></a>
-  <a href="../casos/"><span>Proyectos &amp; Código Real</span><span>→</span></a>
-  <a href="../cotizar/"><span>Cotizar mi Proyecto</span><span>→</span></a>
-  <a href="https://wa.me/51982797859?text=Hola%20Zaphyrel%2C%20quiero%20consultar%20por%20un%20sistema%20para%20mi%20negocio." target="_blank" rel="noopener noreferrer"><span>WhatsApp +51 982 797 859</span><span>↗</span></a>
+  <a href="../"><span>Inicio</span><span aria-hidden="true">→</span></a>
+  <a href="../sectores/"><span>Soluciones (16 Rubros)</span><span aria-hidden="true">→</span></a>
+  <a href="../ecosistema/"><span>Web + Operación Interna</span><span aria-hidden="true">→</span></a>
+  <a href="../studio/"><span>Demos en Vivo (12 Módulos)</span><span aria-hidden="true">→</span></a>
+  <a href="../casos/"><span>Prototipos y Blueprints</span><span aria-hidden="true">→</span></a>
+  <a href="../cotizar/"><span>Cotizar mi Proyecto</span><span aria-hidden="true">→</span></a>
+  <a href="https://wa.me/51982797859?text=Hola%20Zaphyrel%2C%20quiero%20consultar%20por%20un%20sistema%20para%20mi%20negocio." target="_blank" rel="noopener noreferrer"><span>WhatsApp +51 982 797 859</span><span aria-hidden="true">↗</span></a>
 </div>
 
 <main id="contenido">
 <header class="page-hero">
   <div class="wrap">
     <nav class="crumbs" aria-label="Ruta de navegación">
-      <a href="../">Inicio</a><span>/</span><span>Proyectos &amp; Demos</span>
+      <a href="../">Inicio</a><span>/</span><span>Prototipos y Blueprints</span>
     </nav>
-    <p class="eyebrow">Transparencia Radical · Ingeniería Demostrable</p>
-    <h1>Proyectos reales en código y <em>blueprints listos para operar</em></h1>
-    <p class="lead">En Zaphyrel no fabricamos clientes imaginarios ni cifras inventadas. Aquí puedes inspeccionar nuestro software real en vivo, repositorios publicados y los mapas técnicos exactos que desplegamos por rubro.</p>
+    <p class="eyebrow">Transparencia · Prototipos Propios y Blueprints Técnicos</p>
+    <h1>Software funcional propio y <em>blueprints listos para adaptar</em></h1>
+    <p class="lead">En Zaphyrel no publicamos testimonios inventados ni presentamos prototipos como contratos cerrados. Aquí puedes probar nuestras demos interactivas propias, revisar código técnico abierto y conocer la arquitectura que implementamos por rubro.</p>
   </div>
 </header>
 
 <section>
   <div class="wrap">
-    <p class="eyebrow">01 · Software Verificable y Demos En Vivo</p>
-    <h2 style="font-size:clamp(24px,2.8vw,34px);margin-top:4px">Pruebas tangibles construidas por <em>nuestra ingeniería</em></h2>
+    <p class="eyebrow">01 · Prototipos y Demos Propias Verificables</p>
+    <h2 style="font-size:clamp(24px,2.8vw,34px);margin-top:4px">Herramientas construidas por <em>nuestro laboratorio interno</em></h2>
+    <p class="sub" style="margin-top:8px">Todos los ejemplos de esta sección son desarrollos y demostradores propios creados para validar interfaces, seguridad y flujos operativos antes de adaptarlos a cada cliente.</p>
 
     <div class="cases-grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr))">
       <article class="case-card tilt-card">
         <div>
           <div class="case-head">
-            <div><div class="case-brand">Zaphyrel Studio OS</div><div class="case-loc">Laboratorio Vivo · Multi-Rubro Offline</div></div>
-            <span class="badge ok">Demo En Vivo</span>
+            <div><div class="case-brand">Zaphyrel Studio OS</div><div class="case-loc">Demostrador Propio · 12 Módulos</div></div>
+            <span class="badge ok">Demo en Vivo</span>
           </div>
-          <p class="sec-sub" style="margin-top:10px">Simulador interactivo funcional con POS por códigos de barras, puerta QR antifraude, salones KDS, taller/órdenes, biblioteca híbrida, PMS 360° y ledger global sincronizado.</p>
+          <p class="sec-sub" style="margin-top:10px">Laboratorio interactivo sin registro con caja POS por lector de barras, control QR de puerta, pantallas de cocina (KDS), órdenes de taller, hotel PMS 360° y cuentas globales conectadas.</p>
           <div class="case-metrics" style="margin-top:12px">
-            <div class="case-stat"><b>12 Núcleos</b><span>operando en vivo en navegador</span></div>
-            <div class="case-stat"><b>OfflineSync</b><span>cola local IndexedDB + Ledger</span></div>
+            <div class="case-stat"><b>12 Módulos</b><span>operativos directo en navegador</span></div>
+            <div class="case-stat"><b>Modo Offline</b><span>simulador de corte y cola local</span></div>
           </div>
         </div>
         <div class="case-links">
           <a class="btn sm pri" href="../studio/">Abrir Studio OS →</a>
-          <a class="btn sm" href="../ecosistema/">Ver Flujo Interno</a>
+          <a class="btn sm" href="../ecosistema/">Ver 4 Capas</a>
         </div>
       </article>
 
       <article class="case-card tilt-card">
         <div>
           <div class="case-head">
-            <div><div class="case-brand">Biblioteca Híbrida IESTP</div><div class="case-loc">Código Real · PHP 8 + TiDB Cloud SSL</div></div>
-            <span class="badge ok">Repo Público</span>
+            <div><div class="case-brand">Motor WebGL 3D y 360°</div><div class="case-loc">Demostrador Propio · Visor Espacial</div></div>
+            <span class="badge ok">WebGL Nativo</span>
           </div>
-          <p class="sec-sub" style="margin-top:10px">Sistema web serverless desplegado en Vercel con inventario físico catalogado vía Excel + QR separado de metadatos académicos OpenAlex Open Access, PDO y Bcrypt.</p>
+          <p class="sec-sub" style="margin-top:10px">Maqueta 3D interactiva sin instalar apps: orbitación táctil, corte por pisos, cambio de acabados, pausa automática de GPU fuera de pantalla y vínculo a reserva en vivo.</p>
           <div class="case-metrics" style="margin-top:12px">
-            <div class="case-stat"><b>TLS + PDO</b><span>TiDB Cloud con rate limiting real</span></div>
-            <div class="case-stat"><b>QR + Excel</b><span>catálogo físico y repositorio</span></div>
+            <div class="case-stat"><b>3D en Web</b><span>navegable en escritorio y móvil</span></div>
+            <div class="case-stat"><b>Stock Vivo</b><span>unidad 3D enlazada a reserva</span></div>
           </div>
         </div>
         <div class="case-links">
-          <a class="btn sm pri" href="https://github.com/YUQUI15/biblioteca-iestp" target="_blank" rel="noopener">Ver Repositorio ↗</a>
-          <a class="btn sm" href="../sectores/#educacion">Rubro Educación</a>
-        </div>
-      </article>
-
-      <article class="case-card tilt-card">
-        <div>
-          <div class="case-head">
-            <div><div class="case-brand">Plataforma Operativa SB y JT</div><div class="case-loc">Código Real · Vite 5 + Hardening Web</div></div>
-            <span class="badge ok">Repo Público</span>
-          </div>
-          <p class="sec-sub" style="margin-top:10px">Arquitectura web modular pensada para operaciones e infraestructura en campamentos mineros (Toquepala), endurecida con CSP, HSTS, sanitización XSS y anti-bots.</p>
-          <div class="case-metrics" style="margin-top:12px">
-            <div class="case-stat"><b>CSP + HSTS</b><span>cabeceras y defensa XSS activa</span></div>
-            <div class="case-stat"><b>ES Modules</b><span>rendimiento limpio sin plantillas</span></div>
-          </div>
-        </div>
-        <div class="case-links">
-          <a class="btn sm pri" href="https://github.com/YUQUI15/sbyjt" target="_blank" rel="noopener">Ver Repositorio ↗</a>
-          <a class="btn sm" href="../sectores/#almacenes">Rubro Flotas &amp; WMS</a>
-        </div>
-      </article>
-
-      <article class="case-card tilt-card">
-        <div>
-          <div class="case-head">
-            <div><div class="case-brand">Motor WebGL 3D &amp; 360°</div><div class="case-loc">Arquitectura Propia · Visor Espacial</div></div>
-            <span class="badge">WebGL Nativo</span>
-          </div>
-          <p class="sec-sub" style="margin-top:10px">Maqueta 3D interactiva sin descargas ni apps externas: orbitación táctil, niveles por piso, cambio de iluminación/acabados y conexión al inventario en tiempo real.</p>
-          <div class="case-metrics" style="margin-top:12px">
-            <div class="case-stat"><b>60 FPS</b><span>render directo en PC y celular</span></div>
-            <div class="case-stat"><b>Stock Live</b><span>unidad 3D enlazada a caja/CRM</span></div>
-          </div>
-        </div>
-        <div class="case-links">
-          <a class="btn sm pri" href="../studio/?mod=show3d">Navegar Demo 3D →</a>
+          <a class="btn sm pri" href="../studio/?mod=show3d">Probar Demo 3D →</a>
           <a class="btn sm" href="../soluciones/3d-web/">Ficha WebGL 3D</a>
+        </div>
+      </article>
+
+      <article class="case-card tilt-card">
+        <div>
+          <div class="case-head">
+            <div><div class="case-brand">Simulador Web + Interna</div><div class="case-loc">Demostrador Propio · 8 Flujos + RBAC</div></div>
+            <span class="badge">Interactivo</span>
+          </div>
+          <p class="sec-sub" style="margin-top:10px">Laboratorio arquitectónico para inspeccionar cómo un evento web o de caja actualiza almacén, comprobantes SUNAT vía OSE y reportes respetando permisos por cargo.</p>
+          <div class="case-metrics" style="margin-top:12px">
+            <div class="case-stat"><b>8 Flujos</b><span>con vista operativa, JSON y SQL</span></div>
+            <div class="case-stat"><b>RBAC + PIN</b><span>permisos estrictos por puesto</span></div>
+          </div>
+        </div>
+        <div class="case-links">
+          <a class="btn sm pri" href="../ecosistema/">Abrir Simulador →</a>
+          <a class="btn sm" href="../cotizar/">Configurar Alcance</a>
+        </div>
+      </article>
+
+      <article class="case-card tilt-card">
+        <div>
+          <div class="case-head">
+            <div><div class="case-brand">Prototipo Biblioteca Híbrida</div><div class="case-loc">Código Abierto Propio · PHP 8 + SQL</div></div>
+            <span class="badge">GitHub Público</span>
+          </div>
+          <p class="sec-sub" style="margin-top:10px">Prototipo académico propio con código fuente público auditable: catálogo físico con carga Excel y QR, consultas preparadas PDO, cifrado Bcrypt y variables de entorno seguras.</p>
+          <div class="case-metrics" style="margin-top:12px">
+            <div class="case-stat"><b>PDO + TLS</b><span>sin credenciales en repositorio</span></div>
+            <div class="case-stat"><b>QR + Excel</b><span>prototipo abierto auditable</span></div>
+          </div>
+        </div>
+        <div class="case-links">
+          <a class="btn sm pri" href="https://github.com/YUQUI15/biblioteca-iestp" target="_blank" rel="noopener noreferrer">Revisar Código ↗</a>
+          <a class="btn sm" href="../sectores/#educacion">Rubro Educación</a>
         </div>
       </article>
     </div>
 
     <div style="margin-top:46px">
-      <p class="eyebrow">02 · Blueprints Operativos Implementables (Sin Falsas Promesas)</p>
-      <h2 style="font-size:clamp(24px,2.8vw,34px);margin-top:4px">Arquitecturas listas para desplegar <em>en tu negocio</em></h2>
-      <p class="sub" style="margin-top:8px">Cada blueprint describe exactamente qué módulos, apps móviles, bots o hardware entregamos funcionando según el rubro.</p>
+      <p class="eyebrow">02 · Blueprints Operativos por Rubro</p>
+      <h2 style="font-size:clamp(24px,2.8vw,34px);margin-top:4px">Arquitecturas listas para adaptar <em>a tu negocio</em></h2>
+      <p class="sub" style="margin-top:8px">Cada blueprint detalla los módulos, pantallas por puesto, integraciones y periféricos que configuramos según tu actividad.</p>
 
       <div class="cases-grid">
         <article class="case-card tilt-card">
           <div>
             <div class="case-head">
-              <div><div class="case-brand">Omnicanalidad Retail + OCR</div><div class="case-loc">Blueprint · Tiendas, Boticas &amp; Moda</div></div>
-              <span class="badge ok">Implementable</span>
+              <div><div class="case-brand">Retail Omnicanal + OCR</div><div class="case-loc">Blueprint · Tiendas, Boticas y Moda</div></div>
+              <span class="badge ok">Adaptable</span>
             </div>
-            <p class="sec-sub" style="margin-top:10px">Tienda web con stock por sede, POS teclado/pistola con cola offline, balanzas integradas y carga de facturas de proveedor por foto OCR + detector de mermas.</p>
+            <p class="sec-sub" style="margin-top:10px">Tienda web con stock por sede, caja POS con lector de código de barras y cola offline, balanzas compatibles y lectura OCR de facturas de proveedor para acelerar el Kardex.</p>
           </div>
           <div class="case-links">
             <a class="btn sm pri" href="../studio/?mod=retail">Probar Retail</a>
-            <a class="btn sm" href="../soluciones/tiendas/">Ver Blueprint</a>
+            <a class="btn sm" href="../soluciones/tiendas/">Ver Ficha</a>
           </div>
         </article>
 
         <article class="case-card tilt-card">
           <div>
             <div class="case-head">
-              <div><div class="case-brand">Salón + KDS + Split-Pay QR</div><div class="case-loc">Blueprint · Restaurantes &amp; Bares</div></div>
-              <span class="badge">Implementable</span>
+              <div><div class="case-brand">Salón + Cocina KDS + Pago QR</div><div class="case-loc">Blueprint · Restaurantes y Cafés</div></div>
+              <span class="badge">Adaptable</span>
             </div>
-            <p class="sec-sub" style="margin-top:10px">Carta QR propia sin comisiones del 28%, comanderas divididas entre barra y parrilla, escandallo automático por gramos de receta y pago dividido en mesa.</p>
+            <p class="sec-sub" style="margin-top:10px">Carta QR propia sin comisiones por pedido de apps de terceros, comandas separadas entre barra y cocina, descarga por receta y división rápida de cuenta en mesa.</p>
           </div>
           <div class="case-links">
             <a class="btn sm pri" href="../studio/?mod=table">Probar KDS</a>
-            <a class="btn sm" href="../soluciones/restaurantes/">Ver Blueprint</a>
+            <a class="btn sm" href="../soluciones/restaurantes/">Ver Ficha</a>
           </div>
         </article>
 
         <article class="case-card tilt-card">
           <div>
             <div class="case-head">
-              <div><div class="case-brand">Puerta QR + Boxes VIP + Barra</div><div class="case-loc">Blueprint · Discotecas &amp; Clubes</div></div>
-              <span class="badge">Implementable</span>
+              <div><div class="case-brand">Puerta QR + Boxes VIP + Barra</div><div class="case-loc">Blueprint · Discotecas y Eventos</div></div>
+              <span class="badge">Adaptable</span>
             </div>
-            <p class="sec-sub" style="margin-top:10px">Preventa con QR cifrado anti-clonación validable en sótanos sin señal, consumo cashless, enlaces medibles por promotor y auditoría nocturna de botellas por peso.</p>
+            <p class="sec-sub" style="margin-top:10px">Preventa con QR único anti-duplicado validable sin cobertura celular, comandas de box VIP, seguimiento por promotor y control de botellas por turno.</p>
           </div>
           <div class="case-links">
             <a class="btn sm pri" href="../studio/?mod=club">Probar Club QR</a>
-            <a class="btn sm" href="../soluciones/discotecas/">Ver Blueprint</a>
+            <a class="btn sm" href="../soluciones/discotecas/">Ver Ficha</a>
           </div>
         </article>
 
         <article class="case-card tilt-card">
           <div>
             <div class="case-head">
-              <div><div class="case-brand">Taller 360° + Flota Offline</div><div class="case-loc">Blueprint · Talleres &amp; Logística POD</div></div>
-              <span class="badge ok">Implementable</span>
+              <div><div class="case-brand">Taller 360° + Flota Offline</div><div class="case-loc">Blueprint · Talleres y Logística</div></div>
+              <span class="badge ok">Adaptable</span>
             </div>
-            <p class="sec-sub" style="margin-top:10px">Checklist móvil de recepción con fotos inviolables, seguimiento en vivo para el cliente, aprobación de presupuestos por WhatsApp y choferes con firma GPS offline.</p>
+            <p class="sec-sub" style="margin-top:10px">Checklist fotográfico de recepción, enlace de seguimiento para el cliente, aprobación de presupuestos por WhatsApp y registro de entrega con foto offline.</p>
           </div>
           <div class="case-links">
             <a class="btn sm pri" href="../studio/?mod=taller">Probar Taller</a>
-            <a class="btn sm" href="../sectores/#talleres">Ver en Rubros</a>
+            <a class="btn sm" href="../sectores/#talleres">Ver en Soluciones</a>
           </div>
         </article>
 
         <article class="case-card tilt-card">
           <div>
             <div class="case-head">
-              <div><div class="case-brand">Clínicas + Veterinarias + Bots</div><div class="case-loc">Blueprint · Salud &amp; Pet Care</div></div>
-              <span class="badge">Implementable</span>
+              <div><div class="case-brand">Clínicas + Veterinarias + Bots</div><div class="case-loc">Blueprint · Salud y Mascotas</div></div>
+              <span class="badge">Adaptable</span>
             </div>
-            <p class="sec-sub" style="margin-top:10px">Agenda online con relleno automático de huecos por WhatsApp, HCE cifrada por rol, derivación directa a laboratorio/farmacia y recordatorios automáticos de vacunas o control.</p>
+            <p class="sec-sub" style="margin-top:10px">Agenda online con recordatorios por WhatsApp, historia clínica digital con acceso por rol, control de lotes/vencimientos y liquidación por especialista.</p>
           </div>
           <div class="case-links">
             <a class="btn sm pri" href="../studio/?mod=care">Probar Clínica</a>
-            <a class="btn sm" href="../sectores/#clinicas">Ver en Rubros</a>
+            <a class="btn sm" href="../sectores/#clinicas">Ver en Soluciones</a>
           </div>
         </article>
 
         <article class="case-card tilt-card">
           <div>
             <div class="case-head">
-              <div><div class="case-brand">Hotelería 360° + Check-In QR</div><div class="case-loc">Blueprint · Resorts &amp; Alojamientos</div></div>
-              <span class="badge ok">Implementable</span>
+              <div><div class="case-brand">Hotelería 360° + Check-In QR</div><div class="case-loc">Blueprint · Hoteles y Alojamientos</div></div>
+              <span class="badge ok">Adaptable</span>
             </div>
-            <p class="sec-sub" style="margin-top:10px">Motor directo con recorrido 360° por habitación, llave QR temporal enviada tras check-in digital, app móvil para housekeeping y folio unificada con room-service.</p>
+            <p class="sec-sub" style="margin-top:10px">Motor de reserva directa con recorrido 360° por habitación, llave digital QR, app móvil para limpieza (housekeeping) y cuenta unificada con facturación SUNAT vía OSE.</p>
           </div>
           <div class="case-links">
             <a class="btn sm pri" href="../studio/?mod=stay">Probar PMS</a>
-            <a class="btn sm" href="../soluciones/hoteles/">Ver Blueprint</a>
+            <a class="btn sm" href="../soluciones/hoteles/">Ver Ficha</a>
           </div>
         </article>
       </div>
     </div>
 
-    <!-- TABLA ANTES VS DESPUÉS -->
+    <!-- TABLA SEMÁNTICA ACCESIBLE ANTES VS DESPUÉS -->
     <div style="margin-top:44px">
-      <p class="eyebrow">Comparativa de Impacto</p>
-      <h2>Operación aislada vs <em>ecosistema entrelazado</em></h2>
-      <div class="ba-table">
-        <div class="ba-row hd"><span>Proceso Crítico</span><span>Modelo Tradicional Aislado</span><span>Ecosistema Zaphyrel Entrelazado</span></div>
-        <div class="ba-row"><b>Venta / Atención Externa vs Stock</b><span>La web ofrece productos o habitaciones que ya se vendieron en físico.</span><span>Bloqueo instantáneo entre tienda online, puerta, recepción y almacén.</span></div>
-        <div class="ba-row"><b>Personal en Piso, Cocina o Ruta</b><span>Mensajes por WhatsApp, libretas perdidas y errores de transcripción.</span><span>App por puesto: lector barras, QR en puerta, KDS cocina o técnico/chofer offline.</span></div>
-        <div class="ba-row"><b>Verificación &amp; Comprobantes</b><span>Digitación doble para boletas SUNAT o validación manual de transferencias.</span><span>Emisión OSE en 1 clic, QR único anti-reventa y conciliación Yape/Plin/POS.</span></div>
-        <div class="ba-row"><b>Cortes de Internet en Local</b><span>La cola de clientes se detiene por completo esperando conexión.</span><span>Arquitectura Offline-First: opera local sin red y sincroniza al reconectar.</span></div>
-        <div class="ba-row"><b>Visibilidad de Gerencia / Dirección</b><span>Esperar a fin de semana o fin de mes a que consoliden excels.</span><span>Margen neto, cierre de turnos, SLA y alertas críticas en tiempo real.</span></div>
+      <p class="eyebrow">Comparativa Operativa</p>
+      <h2>Operación aislada vs <em>web y operación conectadas</em></h2>
+      <div class="ba-table-wrap" role="region" aria-label="Comparativa entre operación aislada y plataforma conectada Zaphyrel">
+        <table class="ba-table-native">
+          <thead>
+            <tr>
+              <th scope="col">Proceso Crítico</th>
+              <th scope="col">Modelo Tradicional Aislado</th>
+              <th scope="col">Plataforma Conectada Zaphyrel</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Web pública vs inventario</th>
+              <td>La web ofrece productos o habitaciones que ya se vendieron en físico.</td>
+              <td>Una sola base de datos actualiza tienda online, caja y almacén al confirmarse la venta.</td>
+            </tr>
+            <tr>
+              <th scope="row">Equipo en piso, cocina o ruta</th>
+              <td>Mensajes sueltos en chats, comandas en papel y errores de transcripción.</td>
+              <td>Pantallas por puesto: lector de barras en caja, QR en puerta, cocina KDS o app de ruta.</td>
+            </tr>
+            <tr>
+              <th scope="row">Comprobantes y cobros</th>
+              <td>Digitación doble para emitir boletas SUNAT o sumar cierres de Yape/POS a mano.</td>
+              <td>Emisión UBL 2.1 integrada vía proveedor OSE y desglose por método de pago en el cierre.</td>
+            </tr>
+            <tr>
+              <th scope="row">Cortes de internet en local</th>
+              <td>La atención en caja o puerta se detiene por completo al perder señal.</td>
+              <td>Modo Offline-First: guarda operaciones localmente y las sincroniza al volver la conexión.</td>
+            </tr>
+            <tr>
+              <th scope="row">Visibilidad de dirección</th>
+              <td>Esperar al cierre de semana o fin de mes para consolidar archivos Excel.</td>
+              <td>Arqueos ciegos por turno, rotación de productos y márgenes disponibles al día.</td>
+            </tr>
+          </tbody>
+        </table>
       </div>
     </div>
 
     <!-- FICHAS VERTICALES ESPECIALIZADAS -->
     <div style="margin-top:42px">
-      <p class="eyebrow">Fichas Especializadas por Sector</p>
+      <p class="eyebrow">Fichas Especializadas</p>
       <div class="seo-routes">
-        <a class="seo-route" href="../soluciones/tiendas/"><div><b>Tiendas &amp; Cadenas Retail</b><span>POS, barras, Kardex multi-sede y e-commerce</span></div><span>→</span></a>
-        <a class="seo-route" href="../soluciones/discotecas/"><div><b>Discotecas, Bares &amp; Eventos</b><span>Puerta QR offline, boxes VIP y barra anti-merma</span></div><span>→</span></a>
-        <a class="seo-route" href="../studio/?mod=taller"><div><b>Talleres, Servicio Técnico &amp; Flotas</b><span>Fotos 360°, tablero bahías y seguimiento QR</span></div><span>→</span></a>
-        <a class="seo-route" href="../soluciones/restaurantes/"><div><b>Restaurantes &amp; Franquicias</b><span>Salón tablet, KDS cocina, 80mm y SUNAT</span></div><span>→</span></a>
-        <a class="seo-route" href="../soluciones/hoteles/"><div><b>Hoteles &amp; Resorts 360°</b><span>Motor directo 360°, PMS y app housekeeping</span></div><span>→</span></a>
-        <a class="seo-route" href="../soluciones/3d-web/"><div><b>Showrooms WebGL 3D &amp; Inmobiliaria</b><span>Maquetas interactivas PBR 60 FPS en navegador</span></div><span>→</span></a>
+        <a class="seo-route" href="../soluciones/tiendas/"><div><b>Tiendas y Cadenas Retail</b><span>POS, lector de barras, Kardex multi-sede y web</span></div><span aria-hidden="true">→</span></a>
+        <a class="seo-route" href="../soluciones/discotecas/"><div><b>Discotecas, Bares y Eventos</b><span>Puerta QR offline, boxes VIP y control de barra</span></div><span aria-hidden="true">→</span></a>
+        <a class="seo-route" href="../studio/?mod=taller"><div><b>Talleres, Servicio Técnico y Flotas</b><span>Fotos de ingreso, tablero de bahías y tracking QR</span></div><span aria-hidden="true">→</span></a>
+        <a class="seo-route" href="../soluciones/restaurantes/"><div><b>Restaurantes y Cafés</b><span>Salón tablet, cocina KDS, 80mm y SUNAT vía OSE</span></div><span aria-hidden="true">→</span></a>
+        <a class="seo-route" href="../soluciones/hoteles/"><div><b>Hoteles y Resorts 360°</b><span>Motor directo 360°, PMS y app de limpieza</span></div><span aria-hidden="true">→</span></a>
+        <a class="seo-route" href="../soluciones/3d-web/"><div><b>Showrooms WebGL 3D e Inmobiliaria</b><span>Maquetas interactivas en navegador sin apps</span></div><span aria-hidden="true">→</span></a>
       </div>
     </div>
   </div>
@@ -316,46 +355,48 @@
   <div class="ft-grid">
     <div>
       <div class="ft-brand">ZAPHYREL</div>
-      <p class="ft-slogan">Web externa, automatización interna por áreas y entornos WebGL 3D/360° para empresas e instituciones en Perú y Latinoamérica.</p>
+      <p class="ft-slogan">Páginas web, showrooms 3D y sistemas internos a medida para negocios en Perú y Latinoamérica. Tu empresa, en su versión más lúcida.</p>
       <div class="ft-palette" aria-hidden="true">
         <i style="background:#81BDF8"></i><i style="background:#A9DCFF"></i><i style="background:#D5BEFF"></i><i style="background:#FFD5FF"></i><i style="background:#FF9AFF"></i><i style="background:#0B0D14;border:1px solid var(--line-strong)"></i>
       </div>
     </div>
     <div class="ft-col">
-      <h4>Arquitectura Web</h4>
-      <a href="../sectores/">Rubros y Cobertura Total</a>
+      <h4>Navegación</h4>
+      <a href="../sectores/">Soluciones (16 Rubros)</a>
       <a href="../ecosistema/">Web + Operación Interna</a>
-      <a href="../studio/">Plataforma Studio OS</a>
-      <a href="../casos/">Proyectos &amp; Demos</a>
-      <a href="../marca/">Identidad de Marca (Kit &amp; 3D)</a>
-    </div>
-    <div class="ft-col">
-      <h4>Especialidades Verticales</h4>
-      <a href="../soluciones/tiendas/">Tiendas &amp; Retail</a>
-      <a href="../soluciones/discotecas/">Discotecas &amp; Eventos QR</a>
-      <a href="../studio/?mod=taller">Talleres, Flotas &amp; Órdenes</a>
-      <a href="../soluciones/restaurantes/">Restaurantes POS Perú</a>
-    </div>
-    <div class="ft-col">
-      <h4>Contacto &amp; Showrooms</h4>
-      <a href="../soluciones/hoteles/">Hoteles &amp; Turismo 360°</a>
-      <a href="../soluciones/3d-web/">Showrooms WebGL 3D</a>
+      <a href="../studio/">Demos en Vivo (12 Módulos)</a>
+      <a href="../casos/">Prototipos y Blueprints</a>
       <a href="../cotizar/">Configurar Proyecto</a>
-      <a href="../cotizar/#panel">hola@zaphyrel.com</a>
+    </div>
+    <div class="ft-col">
+      <h4>Fichas por Rubro</h4>
+      <a href="../soluciones/tiendas/">Tiendas y Retail</a>
+      <a href="../soluciones/restaurantes/">Restaurantes POS</a>
+      <a href="../soluciones/discotecas/">Discotecas y Eventos QR</a>
+      <a href="../soluciones/hoteles/">Hoteles y Turismo 360°</a>
+      <a href="../soluciones/3d-web/">Showrooms WebGL 3D</a>
+    </div>
+    <div class="ft-col">
+      <h4>Contacto Directo</h4>
+      <a href="https://wa.me/51982797859?text=Hola%20Zaphyrel%2C%20vi%20sus%20prototipos%20y%20blueprints%20y%20quiero%20conversar." target="_blank" rel="noopener noreferrer">WhatsApp: +51 982 797 859</a>
+      <a href="tel:+51982797859">Teléfono: +51 982 797 859</a>
+      <a href="mailto:hola@zaphyrel.com">hola@zaphyrel.com</a>
+      <span style="display:block;font-size:13.5px;color:var(--ink-soft);padding:5px 0">Lun–Sáb · 9:00–19:00 (Perú)</span>
     </div>
   </div>
   <div class="ft-bottom">
-    <span>© 2026 ZAPHYREL · TU EMPRESA, EN SU VERSIÓN MÁS LÚCIDA</span>
-    <span>PERÚ · LATINOAMÉRICA</span>
+    <span>© 2026 ZAPHYREL · PERÚ Y LATINOAMÉRICA</span>
+    <div class="ft-legal">
+      <a href="../privacidad/">Privacidad (Ley 29733)</a>
+      <a href="../terminos/">Términos y Garantía</a>
+      <a href="../marca/">Kit de Marca</a>
+    </div>
   </div>
 </footer>
 
 <div class="cmd" id="cmd" role="dialog" aria-modal="true" aria-label="Buscador global de páginas y módulos">
-  <div class="cmd-box"><input id="cmdIn" placeholder="Ir a Tiendas, Farmacias, Talleres, Discotecas, Studio OS o Cotizar…" autocomplete="off" aria-label="Buscar página o módulo"><ul id="cmdList"></ul></div>
+  <div class="cmd-box"><input id="cmdIn" placeholder="Ir a Soluciones, Demos, Prototipos o Cotizar…" autocomplete="off" aria-label="Buscar página o módulo"><ul id="cmdList"></ul></div>
 </div>
-
-<audio id="sig" src="../assets/zaphyrel-signature.wav" preload="none"></audio>
-<audio id="chime" src="../assets/zaphyrel-chime.wav" preload="none"></audio>
 
 <script src="../assets/zaphyrel-shell.js"></script>
 </body>

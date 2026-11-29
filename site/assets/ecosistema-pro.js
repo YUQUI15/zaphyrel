@@ -289,62 +289,62 @@
     {
       id: 'stock',
       tab: 'Stock Online vs Tienda',
-      legacyTitle: 'Catálogo web desfasado y ventas fantasma',
+      legacyTitle: 'Catálogo web desfasado y ventas sin stock',
       legacyDesc: 'El e-commerce muestra unidades ya vendidas en tienda física. El equipo descubre el quiebre al día siguiente y debe cancelar pedidos por WhatsApp.',
-      legacyStat: '⚠ Error frecuente: 8% a 14% de pedidos con cruce manual',
-      zaphyTitle: 'Inventario único bloqueado atómicamente',
-      zaphyDesc: 'Cada compra web o cobro en POS bloquea el SKU en < 180 ms y actualiza simultáneamente tienda física, bodega y vitrina pública.',
-      zaphyStat: '✓ Garantía operativa: 0% sobreventa entre web y caja física'
+      legacyStat: 'Problema común: sobreventas y cancelaciones manuales',
+      zaphyTitle: 'Inventario único con reserva inmediata',
+      zaphyDesc: 'Cada compra web o cobro en caja bloquea el SKU en una sola base de datos y actualiza tienda física, bodega y vitrina pública al mismo tiempo.',
+      zaphyStat: 'Resultado: una sola verdad de stock entre web y local'
     },
     {
       id: 'caja',
       tab: 'Cierre de Caja & Fugas',
       legacyTitle: 'Cuadres manuales en Excel al final del turno',
       legacyDesc: 'El cajero conoce de antemano cuánto debería haber vendido y ajusta faltantes o anulaciones verbales sin registro de quién autorizó.',
-      legacyStat: '⚠ Fuga invisible: +45 min diarios por turno cuadrando tickets',
+      legacyStat: 'Problema común: cuadres lentos y anulaciones sin registro',
       zaphyTitle: 'Arqueo Ciego + Bitácora por PIN',
-      zaphyDesc: 'Cajero declara lo contado por medio de pago (Efectivo/Yape/POS) sin ver el teórico; toda anulación o descuento requiere PIN supervisor auditado.',
-      zaphyStat: '✓ Cierre en 3 min · 100% de excepciones auditadas'
+      zaphyDesc: 'El cajero declara lo contado por medio de pago (Efectivo/Yape/POS) sin ver el teórico; toda anulación o descuento requiere PIN de supervisor auditado.',
+      zaphyStat: 'Resultado: cierre ágil y trazabilidad completa de excepciones'
     },
     {
       id: 'cocina',
       tab: 'Cocina / Barra & Insumos',
-      legacyTitle: 'Comandas perdidas y merma de licor o carne sin explicar',
-      legacyDesc: 'Pedidos cantados a gritos o papelitos en cocina; al fin de mes faltan botellas o insumos clave pero nadie sabe qué estación falló.',
-      legacyStat: '⚠ Desperdicio no rastreado: 6% a 11% sobre costo real',
-      zaphyTitle: 'KDS por Estación + Descarga Automática por Receta',
-      zaphyDesc: 'Cada plato o trago se rutea con cronómetro a su estación (Caliente/Fríos/Barra) y descuenta gramos o mililitros exactos del economato al cobrarse.',
-      zaphyStat: '✓ Trazabilidad exacta receta vs consumo físico'
+      legacyTitle: 'Comandas perdidas y merma sin explicar',
+      legacyDesc: 'Pedidos cantados a voz o papelitos en cocina; al cierre del mes faltan botellas o insumos clave pero nadie sabe qué estación falló.',
+      legacyStat: 'Problema común: desperdicio y diferencias sin rastro',
+      zaphyTitle: 'Pantalla de Cocina (KDS) + Descarga por Receta',
+      zaphyDesc: 'Cada plato o bebida se envía con cronómetro a su estación (Caliente, Fríos o Barra) y descuenta gramos o mililitros de la receta al cobrarse.',
+      zaphyStat: 'Resultado: comparación clara entre receta y consumo físico'
     },
     {
       id: 'auditoria',
       tab: 'Fiscal, Ruta & Offline',
       legacyTitle: 'Digitación doble SUNAT, entregas sin prueba y caídas de red',
       legacyDesc: 'Boletas pasadas a mano al portal al cierre del día, choferes enviando fotos sueltas al WhatsApp personal y ventas detenidas si cae la fibra.',
-      legacyStat: '⚠ Demora tributaria, reclamos sin sustento y colas congeladas',
-      zaphyTitle: 'SUNAT UBL 2.1 nativo + POD GPS + Cola Offline IndexedDB',
-      zaphyDesc: 'Comprobantes XML y Guías Electrónicas firmadas al instante, app de reparto con foto/firma geolocalizada y operación local ininterrumpida ante cortes.',
-      zaphyStat: '✓ Continuidad 100% ante cortes · Evidencia GPS & XML'
+      legacyStat: 'Problema común: retrabajo tributario y colas detenidas',
+      zaphyTitle: 'SUNAT UBL 2.1 vía OSE + Evidencia GPS + Modo Offline',
+      zaphyDesc: 'Comprobantes XML y Guías Electrónicas emitidos mediante proveedor OSE autorizado, app de reparto con foto/firma y operación local ante cortes.',
+      zaphyStat: 'Resultado: continuidad sin internet y respaldo fotográfico'
     },
     {
       id: 'bots',
       tab: 'Bots WhatsApp, n8n & OCR',
-      legacyTitle: 'Horas digitando facturas en Excel y cobros olvidados a mano',
-      legacyDesc: 'Asistentes tipeando factura por factura del mayorista, pacientes plantando citas médicas y renovaciones vencidas porque nadie escribió a tiempo.',
-      legacyStat: '⚠ Horas operativas perdidas y fuga silenciosa de clientes',
-      zaphyTitle: 'Lectura OCR de Facturas + Flujos n8n & WhatsApp 24/7',
-      zaphyDesc: 'Foto de factura convierte ítems directo a borrador de Kardex; bots recuerdan citas, vacunas, mantenimientos o cuotas y rellenan huecos vacíos.',
-      zaphyStat: '✓ Sistema autónomo trabajando 24/7 con alertas al dueño'
+      legacyTitle: 'Horas digitando facturas en Excel y cobros olvidados',
+      legacyDesc: 'Asistentes tipeando factura por factura del mayorista, pacientes olvidando citas médicas y renovaciones vencidas porque nadie escribió a tiempo.',
+      legacyStat: 'Problema común: horas manuales perdidas y citas vacías',
+      zaphyTitle: 'Lectura OCR de Facturas + Flujos WhatsApp',
+      zaphyDesc: 'Una foto de la factura del proveedor genera un borrador de ingreso al Kardex (control valorizado); los recordatorios de citas o cuotas se envían automáticamente.',
+      zaphyStat: 'Resultado: menos digitación repetitiva y seguimiento constante'
     },
     {
       id: 'acceso',
-      tab: 'Torniquetes, Taller & Clientes 24/7',
-      legacyTitle: 'Socios debiendo en molinete o clientes llamando por estado',
-      legacyDesc: 'Recepción frenando manualmente socios en mora, clientes llamando cada 2 horas al taller o estudio contable pidiendo estados de cuenta por chat.',
-      legacyStat: '⚠ Fricción en recepción y saturación de llamadas urgentes',
-      zaphyTitle: 'Validación QR Instantánea + Portal Auto-Servicio en Vivo',
-      zaphyDesc: 'El torniquete valida vigencia en 120 ms, y clientes ven su vehículo en taller, sus PDT/boletas o su entrega en ruta por un enlace QR seguro.',
-      zaphyStat: '✓ Cero colas repetitivas · Confianza en tiempo real'
+      tab: 'Torniquetes, Taller & Clientes',
+      legacyTitle: 'Accesos manuales y llamadas constantes por estado',
+      legacyDesc: 'Recepción validando socios vencidos a mano o clientes llamando cada pocas horas al taller para preguntar cómo va su equipo o vehículo.',
+      legacyStat: 'Problema común: saturación en recepción y llamadas repetidas',
+      zaphyTitle: 'Validación QR Local + Seguimiento Online para el Cliente',
+      zaphyDesc: 'El lector QR valida vigencia en puerta al instante, y tus clientes consultan el avance de su orden de taller o entrega desde un enlace seguro.',
+      zaphyStat: 'Resultado: menos filas en puerta y mayor claridad para el cliente'
     }
   ];
 

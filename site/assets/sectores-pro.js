@@ -53,7 +53,7 @@
       tags: ['POS Touch / Teclado', 'Impresión Directa ESC/POS', 'IndexedDB / SQLite Offline', 'Multi-Caja por Sede'],
       bullets: [
         ['Continuidad total ante caídas de red', 'Si se corta el internet en hora pico, sigues emitiendo tickets, guardando comandas y escaneando códigos; todo sincroniza en orden cronológico al volver la señal.'],
-        ['Lectores de barras y balanzas sin retardos', 'Soporte nativo para pistolas USB/Bluetooth, cajones RJ11, visores de cliente duales y básculas digitales en tiempo real.'],
+        ['Lectores de barras y balanzas sin retardos', 'Soporte nativo para escáneres USB/Bluetooth, cajones RJ11, visores de cliente duales y básculas digitales en tiempo real.'],
         ['Arqueo ciego de caja anti-descuadre', 'El cajero declara su conteo físico antes de ver el teórico del sistema; la diferencia exacta por método de pago sube a gerencia.']
       ]
     },
@@ -256,7 +256,7 @@
       innovations: [
         { tag: 'COMENSAL · SPLIT PAY', title: 'Escanea el QR de la mesa y divide la cuenta sin llamar al cajero', detail: 'En mesas grandes, cada persona marca desde su celular lo que consumió (o parte iguales), paga por Yape/tarjeta y descarga su boleta/RUC solo.' },
         { tag: 'COCINA · ESCANDALLO VIVO', title: 'Oculta platos en la web/mozos si falta un insumo crítico', detail: 'Si el almacén se queda sin salmón o lomo fino para 2 platos más, el sistema bloquea automáticamente ese plato en la carta antes de prometerlo.' },
-        { tag: 'MOTORIZADO · RUTA PROPIA', title: 'Panel de despacho propio para olvidarte del 28% de apps', detail: 'Envía link en tiempo real al cliente para ver por dónde viene su pedido con tu repartidor propio y recompra con cupón directo WhatsApp.' },
+        { tag: 'MOTORIZADO · RUTA PROPIA', title: 'Panel de despacho propio sin comisiones de apps de terceros', detail: 'Envía link en tiempo real al cliente para ver por dónde viene su pedido con tu repartidor propio y recompra con cupón directo WhatsApp.' },
         { tag: 'ANTI-MERMA · COCINA', title: 'Comparativo teórico vs físico por ingrediente clave', detail: 'Contrasta exactamente cuántas botellas o kilos debieron consumirse según tickets emitidos vs el conteo nocturno de barra y cámara fría.' }
       ],
       hier: {
@@ -277,7 +277,7 @@
       platforms: ['Ticketera QR Dinámico', 'App Puerta Offline', 'Barra Dosificadora', 'Panel Promotores'],
       thesis: 'Preventas web con QR dinámico anti-clonación que se validan sin cobertura en puerta, boxes VIP con mozos en piso y control exacto de licores hasta el amanecer.',
       kpis: [{ k: 'VALIDACIÓN QR', v: '< 0.25 s' }, { k: 'DOBLE INGRESO', v: '0% Clonado' }, { k: 'CIERRE MADRUGADA', v: '< 5 min' }],
-      hardware: ['Pistolas 2D / Cámaras Móviles', 'Lectores Brazalete NFC/QR', 'Ticketeras Alta Velocidad', 'Dosificadores / Balanza Licores'],
+      hardware: ['Escáneres 2D / Cámaras Móviles', 'Lectores Brazalete NFC/QR', 'Ticketeras Alta Velocidad', 'Dosificadores / Balanza Licores'],
       layers: [
         { short: '01 Web', tag: '01 · PREVENTA, LISTAS & MAPA DE BOXES 3D', title: 'Compra de Entradas, Reserva Box & Enlace Promotor', desc: 'El asistente elige su box o mesa en plano interactivo, paga online y recibe su entrada QR criptográfica con enlace asignado al promotor.', devices: 'Ticketera Web Mobile + Enlaces Afiliados', protocols: 'Token QR rotativo/cifrado · Liquidación automática promotor', roles: 'Asistente · Promotor · Relaciones Públicas' },
         { short: '02 Puerta', tag: '02 · CONTROL DE INGRESO Y LISTAS SIN INTERNET', title: 'Escáner Ultra-Rápido + Brazaletes Cashless', desc: 'Lista local pre-sincronizada en smartphones/tablets de anfitriones: si intentan pasar dos veces el mismo QR o una captura de WhatsApp, bloquea en rojo.', devices: 'App Puerta Offline + Impresora Manillas', protocols: 'Sync delta multi-puerta · Aforo exacto en vivo', roles: 'Seguridad Puerta · Anfitriona · Taquilla' },
@@ -876,15 +876,15 @@
     if (!body) return;
     body.innerHTML = list.map(s => `
       <tr data-matrix-id="${s.id}">
-        <td><strong>${s.num} · ${esc(s.name)}</strong><small>${esc((s.platforms || []).join(' · '))}</small></td>
+        <th scope="row"><strong>${s.num} · ${esc(s.name)}</strong><small>${esc((s.platforms || []).join(' · '))}</small></th>
         <td>${esc(s.layers[0].title)}<small>${esc(s.layers[0].devices)}</small></td>
         <td>${esc(s.layers[1].title)}<small>${esc(s.layers[1].devices)}</small></td>
-        <td>${esc(s.innovations[0].title)}<small>+3 automaciones exclusivas</small></td>
+        <td>${esc(s.innovations[0].title)}<small>+3 automaciones clave</small></td>
         <td>${esc(s.kpis[0].v)} · ${esc(s.kpis[1].v)}</td>
         <td>
           <div style="display:flex;gap:6px;flex-wrap:wrap">
-            <button type="button" class="btn xs" data-inspect-id="${s.id}">Atlas ↑</button>
-            <a class="btn xs pri" href="../studio/?mod=${encodeURIComponent(s.mod)}">Studio</a>
+            <button type="button" class="btn xs" data-inspect-id="${s.id}">Ver detalle ↑</button>
+            <a class="btn xs pri" href="../studio/?mod=${encodeURIComponent(s.mod)}">Demo</a>
           </div>
         </td>
       </tr>
@@ -935,7 +935,10 @@
     const isAtlas = viewMode === 'atlas';
     if (atlasEl) atlasEl.style.display = (isAtlas && matched.length > 0) ? '' : 'none';
     if (catalogWrap) catalogWrap.style.display = (!isAtlas || matched.length === 0) ? '' : 'none';
-    if (empty) empty.classList.toggle('show', matched.length === 0);
+    if (empty) {
+      empty.hidden = matched.length > 0;
+      empty.classList.toggle('show', matched.length === 0);
+    }
     if (gridEl && matrixEl) {
       gridEl.style.display = (viewMode === 'bento' && matched.length > 0) ? 'grid' : 'none';
       matrixEl.classList.toggle('show', viewMode === 'matrix' && matched.length > 0);
@@ -949,13 +952,17 @@
     const container = $('#hierTabs');
     if (!container) return;
     container.innerHTML = SECTORS.map((s, idx) => `
-      <button class="chip ${idx === 0 ? 'on' : ''}" type="button" data-hier="${s.id}">${esc(s.shortName)}</button>
+      <button class="chip ${idx === 0 ? 'on' : ''}" type="button" role="tab" aria-selected="${idx === 0 ? 'true' : 'false'}" data-hier="${s.id}">${esc(s.shortName)}</button>
     `).join('');
   }
 
   function renderHierContent(id) {
     const s = SECTORS.find(x => x.id === id) || SECTORS[0];
-    $$('#hierTabs button').forEach(b => b.classList.toggle('on', b.dataset.hier === s.id));
+    $$('#hierTabs button').forEach(b => {
+      const on = b.dataset.hier === s.id;
+      b.classList.toggle('on', on);
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
     if ($('#hierTitle')) $('#hierTitle').textContent = s.name;
     if ($('#hierLead')) $('#hierLead').textContent = s.thesis;
     if ($('#hierOutcome')) $('#hierOutcome').textContent = s.hier.out;

@@ -203,13 +203,15 @@ export function initHeroEmblem3D(canvas, viewport, opts = {}) {
   const camera = new THREE.PerspectiveCamera(34, 1, 0.1, 60);
   camera.position.set(0, 0.08, 7.6);
 
+  const reduceMotion = Boolean(window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches);
   const controls = new OrbitControls(camera, canvas);
   controls.enableDamping = true;
   controls.dampingFactor = 0.06;
   controls.enablePan = false;
+  controls.enableZoom = false;
   controls.minDistance = 5.2;
   controls.maxDistance = 13.8;
-  controls.autoRotate = Boolean(opts.autoRotate);
+  controls.autoRotate = Boolean(opts.autoRotate) && !reduceMotion;
   controls.autoRotateSpeed = 1.45;
 
   // Studio Three-Point + Pastel Rim Lights
@@ -780,13 +782,14 @@ export function initShowroom3D(canvas, viewport, callbacks = {}) {
   const camera = new THREE.PerspectiveCamera(38, 1, 0.1, 120);
   camera.position.set(14.5, 9.2, 15.2);
 
+  const reduceMotion = Boolean(window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches);
   const controls = new OrbitControls(camera, canvas);
   controls.enableDamping = true;
   controls.dampingFactor = 0.06;
   controls.minDistance = 4.2;
   controls.maxDistance = 28;
   controls.maxPolarAngle = Math.PI * 0.485;
-  controls.autoRotate = true;
+  controls.autoRotate = !reduceMotion;
   controls.autoRotateSpeed = 0.65;
   controls.target.set(0, 1.8, 0);
 
