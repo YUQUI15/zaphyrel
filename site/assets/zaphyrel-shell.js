@@ -477,6 +477,7 @@
       ['Cotizar Proyecto y Configurar Alcance', () => navGo('cotizar/')],
       ['Política de Privacidad (Ley N.º 29733)', () => navGo('privacidad/')],
       ['Términos de Uso y Garantía', () => navGo('terminos/')],
+      ['Libro de Reclamaciones Virtual (INDECOPI)', () => navGo('libro-de-reclamaciones/')],
       ['Kit de Marca (Prensa y Socios)', () => navGo('marca/')],
       ['Alternar modo Claro / Oscuro', () => $('#night')?.click()]
     ];
@@ -668,6 +669,24 @@
       contactCol.appendChild(aWa);
     }
   }
+
+  /* Pestañas reutilizables de Requisitos / Modos / Equipos (.req-shell) */
+  $$('.req-shell').forEach(shell => {
+    const tabs = $$('[data-req-tab]', shell);
+    const panels = $$('[data-req-panel]', shell);
+    tabs.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const key = btn.dataset.reqTab;
+        tabs.forEach(t => {
+          const on = t === btn;
+          t.classList.toggle('on', on);
+          t.setAttribute('aria-selected', String(on));
+        });
+        panels.forEach(p => p.classList.toggle('on', p.dataset.reqPanel === key));
+        ping(0.06);
+      });
+    });
+  });
 
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', mountContactDock);
