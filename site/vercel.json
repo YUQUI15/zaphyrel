@@ -32,6 +32,16 @@
       "source": "/soluciones/municipalidades/",
       "destination": "/sectores/",
       "permanent": true
+    },
+    {
+      "source": "/casos",
+      "destination": "/studio/",
+      "permanent": true
+    },
+    {
+      "source": "/casos/",
+      "destination": "/studio/",
+      "permanent": true
     }
   ],
   "headers": [

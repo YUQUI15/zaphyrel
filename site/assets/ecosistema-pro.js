@@ -110,22 +110,22 @@
       offlineMsg: 'Contingencia en sede: Enfermería y Farmacia continúan registrando atenciones y lotes localmente sin interrumpir consulta médica.'
     },
     edu: {
-      label: 'Educación & Bib QR',
-      txId: 'EVT-EDU-3310',
+      label: 'Equipos B2B & Stock',
+      txId: 'EVT-B2B-3310',
       nodes: [
-        { k: '01 · PORTAL FAMILIA', t: 'Matrícula & Pensión', s: 'Pago web + aviso WhatsApp', lat: '+00 ms', screen: 'Portal Alumno / Apoderado + Checkout', lock: 'Conciliación instantánea sin enviar captura manual', db: 'INSERT INTO pensiones_pagadas (alumno_id, cuota) VALUES (408, "MAY-2026")' },
-        { k: '02 · CARNÉ QR PUERTA', t: 'Check-In + Aviso Padre', s: 'Torno libera y notifica WA', lat: '+40 ms', screen: 'Molinete Campus QR + Webhook WhatsApp', lock: 'Anti-passback y alerta instantánea de asistencia', db: 'INSERT INTO asistencias_qr (alumno_id, hora) VALUES (408, NOW())' },
-        { k: '03 · BIBLIOTECA HÍBRIDA', t: 'Préstamo + OpenAlex', s: 'Físico QR + Repo Digital', lat: '+89 ms', screen: 'Módulo Biblioteca Excel/QR + Metadatos OpenAlex', lock: 'Separación de estante físico y fuentes abiertas seguras', db: 'UPDATE libros SET prestados = prestados + 1 WHERE qr_lomo="LIB-042"' },
-        { k: '04 · CERTIFICACIÓN', t: 'Diploma QR Verificable', s: 'Anti-adulteración en portal', lat: '+135 ms', screen: 'Generador Constancias Hash Público', lock: 'Verificación pública para empleadores en 1 segundo', db: 'INSERT INTO certificados_hash (alumno_id, folio) VALUES (408, "CERT-ZPH-26")' },
-        { k: '05 · PROMOTORÍA', t: 'Deserción & Caja', s: 'Radar mora y egresados', lat: '+175 ms', screen: 'Consola Dirección Académica', lock: 'Alertas tempranas por ausentismo consecutivo', db: 'REFRESH VIEW v_morosidad_ciclo -- Regularidad al día' }
+        { k: '01 · CATÁLOGO TÉCNICO', t: 'Cotización PDF + RUC', s: 'Ficha técnica + solicitud B2B', lat: '+00 ms', screen: 'Portal Catálogo Técnico + Cotizador Multi-Ítem', lock: 'Stock y especificaciones sincronizados con almacén', db: 'INSERT INTO cotizaciones_b2b (ruc, equipo_sku) VALUES ("20601234561", "EQ-BIO-420")' },
+        { k: '02 · ALMACÉN SERIES', t: 'Salida por N.º de Serie', s: 'Descuento Kardex + QR físico', lat: '+42 ms', screen: 'Control Entradas/Salidas + Escáner QR', lock: 'Bloquea despacho si la serie ya fue asignada o reservada', db: 'UPDATE inventario_series SET estado="DESPACHADO", serie="SN-2026-084" WHERE sku="EQ-BIO-420"' },
+        { k: '03 · GUÍA & SUNAT PERÚ', t: 'Factura + GRE vía PSE/OSE', s: 'XML validado y PDF al cliente', lat: '+94 ms', screen: 'Emisor SUNAT Perú (PSE/OSE) + Guía Remisión', lock: 'Solo normativa SUNAT Perú con registro auditable', db: 'INSERT INTO comprobantes_sunat (tipo, serie) VALUES ("FACTURA", "F001-0192")' },
+        { k: '04 · POSTVENTA QR', t: 'Garantía & Calibración', s: 'Cronograma preventivo activo', lat: '+138 ms', screen: 'Módulo Activos, Garantías y Servicio Técnico', lock: 'Alerta automática 15 días antes de calibración programada', db: 'INSERT INTO plan_mantenimiento (serie, prox_fecha) VALUES ("SN-2026-084", "2027-05-15")' },
+        { k: '05 · GERENCIA', t: 'Kardex & Rentabilidad', s: 'Valorización y margen real', lat: '+175 ms', screen: 'Tablero Inventario Valorizado & Contratos', lock: 'Control de equipos en stock, vendidos o en demostración', db: 'REFRESH VIEW v_kardex_valorizado -- Rotación y margen OK' }
       ],
       json: {
-        event_id: 'EVT-EDU-3310',
-        estudiante: 'ALUM-408',
-        puerta_qr: { autorizado: true, aviso_apoderado_wa: 'ENVIADO' },
-        biblioteca: { tipo: 'HIBRIDA_QR_OPENALEX' }
+        event_id: 'EVT-B2B-3310',
+        equipo_serie: 'SN-2026-084',
+        movimiento: { tipo: 'SALIDA_VENTA', kardex_ok: true },
+        garantia_calibracion: { estado: 'ACTIVA', meses: 12 }
       },
-      offlineMsg: 'Campus sin fibra: Lector de puerta y módulo de préstamo bibliotecario validan carné QR desde caché local y envían alertas WhatsApp al reconectar.'
+      offlineMsg: 'Bodega o campo sin señal: El escaneo de entradas/salidas por serie y el acta técnica con foto se guardan localmente y sincronizan al reconectar.'
     },
     logistica: {
       label: 'Logística & Ruta POD',

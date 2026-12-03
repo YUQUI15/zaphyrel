@@ -57,9 +57,7 @@ body.page-sectores .page-hero .lead {
   border: 1px solid var(--line-strong);
   border-radius: 16px;
   padding: 13px 15px;
-  background: color-mix(in srgb, var(--paper) 84%, transparent);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  background: var(--paper);
   box-shadow: var(--rim-top), var(--depth-1);
   display: grid;
   gap: 3px;
@@ -96,9 +94,7 @@ body.page-sectores .page-hero .lead {
   border: 1px solid var(--line-strong);
   border-radius: 20px;
   padding: 14px 16px;
-  background: color-mix(in srgb, var(--paper) 86%, transparent);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
+  background: var(--paper);
   box-shadow: var(--depth-1), var(--rim-top);
   display: grid;
   gap: 12px;
@@ -259,8 +255,7 @@ body.page-sectores .page-hero .lead {
   border: 1px solid var(--line-strong);
   border-radius: var(--radius);
   padding: 12px;
-  background: color-mix(in srgb, var(--paper) 88%, transparent);
-  backdrop-filter: blur(14px);
+  background: var(--paper);
   box-shadow: var(--depth-1), var(--rim-top);
   display: flex;
   flex-direction: column;
@@ -273,8 +268,8 @@ body.page-sectores .page-hero .lead {
 .atlas-rail::-webkit-scrollbar { width: 6px; }
 .atlas-rail::-webkit-scrollbar-track { background: transparent; }
 .atlas-rail::-webkit-scrollbar-thumb { background: rgba(129, 189, 248, 0.28); border-radius: 99px; }
-[data-theme="night"] body.page-sectores .atlas-rail { scrollbar-color: rgba(236, 207, 166, 0.28) rgba(8, 9, 12, 0.4); }
-[data-theme="night"] body.page-sectores .atlas-rail::-webkit-scrollbar-thumb { background: rgba(236, 207, 166, 0.28); }
+[data-theme="night"] body.page-sectores .atlas-rail { scrollbar-color: rgba(124, 196, 250, 0.28) rgba(8, 9, 12, 0.4); }
+[data-theme="night"] body.page-sectores .atlas-rail::-webkit-scrollbar-thumb { background: rgba(124, 196, 250, 0.28); }
 
 .atlas-rail-hd {
   font: 600 12px/1 var(--mono);
@@ -361,7 +356,6 @@ body.page-sectores .page-hero .lead {
   border-radius: var(--radius);
   padding: clamp(20px, 2.5vw, 28px);
   background: color-mix(in srgb, var(--paper) 90%, transparent);
-  backdrop-filter: blur(18px);
   box-shadow: var(--depth-2), var(--rim-top);
   display: grid;
   gap: 18px;
@@ -649,8 +643,7 @@ body.page-sectores .sector-card {
   border: 1px solid var(--line-strong);
   border-radius: var(--radius);
   padding: 20px 20px 18px;
-  background: color-mix(in srgb, var(--paper) 88%, transparent);
-  backdrop-filter: blur(14px);
+  background: var(--paper);
   box-shadow: var(--depth-1), var(--rim-top);
   display: flex;
   flex-direction: column;
@@ -839,7 +832,6 @@ body.page-sectores .sector-card h3 {
   border: 1px solid var(--line-strong);
   border-radius: var(--radius);
   background: color-mix(in srgb, var(--paper) 92%, transparent);
-  backdrop-filter: blur(14px);
   box-shadow: var(--depth-2), var(--rim-top);
   overflow-x: auto;
 }
@@ -909,7 +901,6 @@ body.page-sectores .sector-card h3 {
   border-radius: var(--radius);
   padding: 22px;
   background: color-mix(in srgb, var(--paper) 90%, transparent);
-  backdrop-filter: blur(14px);
   box-shadow: var(--depth-1), var(--rim-top);
   display: flex;
   flex-direction: column;
@@ -944,7 +935,7 @@ body.page-sectores .sector-card h3 {
 
 .plat-tab-btn {
   border: 1px solid var(--line-strong);
-  background: color-mix(in srgb, var(--paper) 88%, transparent);
+  background: var(--paper);
   color: var(--ink-soft);
   border-radius: 13px;
   padding: 9px 14px;
@@ -981,7 +972,6 @@ body.page-sectores .sector-card h3 {
   border-radius: var(--radius);
   padding: clamp(18px, 2.2vw, 24px);
   background: color-mix(in srgb, var(--paper) 90%, transparent);
-  backdrop-filter: blur(16px);
   box-shadow: var(--depth-1), var(--rim-top);
   display: grid;
   grid-template-columns: 1.05fr 0.95fr;
@@ -1130,7 +1120,7 @@ body.page-sectores .sector-card h3 {
 }
 
 [data-theme="night"] .atlas-inno-card small {
-  color: var(--gold, #ECCFA6);
+  color: var(--gold, #7CC4FA);
 }
 
 .atlas-inno-card b {
@@ -1204,18 +1194,18 @@ body.page-sectores .sector-card h3 {
 [data-theme="night"] body.page-sectores .sector-card,
 [data-theme="night"] body.page-sectores .hier-card-left {
   background: linear-gradient(155deg, rgba(22, 25, 34, 0.90) 0%, rgba(12, 14, 19, 0.96) 100%);
-  border-color: rgba(236, 207, 166, 0.22);
+  border-color: rgba(124, 196, 250, 0.22);
 }
 
 [data-theme="night"] body.page-sectores .plat-badge {
-  background: rgba(236, 207, 166, 0.12);
-  border-color: rgba(236, 207, 166, 0.28);
+  background: rgba(124, 196, 250, 0.12);
+  border-color: rgba(124, 196, 250, 0.28);
   color: #F6ECE0;
 }
 
 [data-theme="night"] body.page-sectores .sc-inno-strip {
-  background: rgba(236, 207, 166, 0.06);
-  border-color: rgba(236, 207, 166, 0.26);
+  background: rgba(124, 196, 250, 0.06);
+  border-color: rgba(124, 196, 250, 0.26);
 }
 
 /* --------------------------------------------------------------------------
@@ -1295,3 +1285,9 @@ body.page-sectores .sector-card h3 {
     animation: none !important;
   }
 }
+
+/* Compact solid dark theme surfaces for Sectores */
+[data-theme=night] .atlas-shell,[data-theme=night] .atlas-stage,[data-theme=night] .sec-bento-card,[data-theme=night] .sec-matrix-wrap{background:#0E1320!important;border-color:rgba(148,174,232,.20)!important}
+[data-theme=night] .atlas-rail{background:#0A0E18!important;border-color:rgba(148,174,232,.16)!important}
+[data-theme=night] .atlas-section,[data-theme=night] .sec-catalog-sec,[data-theme=night] .plat-engine-sec{background:#070910}
+[data-theme=night] .sec-catalog-sec{background:#0B0F1A}

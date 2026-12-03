@@ -26,7 +26,7 @@
 <meta name="twitter:image" content="https://zaphyrel.com/assets/og-zaphyrel.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -116,19 +116,9 @@
 <div class="prism-top-strip" aria-hidden="true"></div>
 <div class="progress" id="progress" aria-hidden="true"></div>
 
-<div class="veil" aria-hidden="true">
-  <svg viewBox="0 0 120 120">
-    <defs><linearGradient id="vg11" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#81BDF8"/><stop offset=".5" stop-color="#D5BEFF"/><stop offset="1" stop-color="#FF9AFF"/></linearGradient></defs>
-    <path class="vd" pathLength="1" d="M 19 51 L 57 13 L 63 13 L 107 57 L 107 63 L 63 107 L 57 107 L 40.5 90.5" fill="none" stroke="url(#vg11)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
-    <path class="vd" pathLength="1" d="M 41 37.5 H 82.8 L 61.7 58.6 H 51.9 L 67.5 43 H 36.2 Z M 79 82.5 H 37.2 L 58.3 61.4 H 68.1 L 52.5 77 H 83.8 Z" fill="none" stroke="var(--ink)" stroke-width="1.6"/>
-  </svg>
-</div>
-
 <div class="aura" aria-hidden="true"><i></i><i></i><i></i></div>
 <div class="horizon-grid" aria-hidden="true"></div>
 <canvas id="prismField" aria-hidden="true"></canvas>
-<div class="tactile-grain" aria-hidden="true"></div>
-
 <nav class="hud-top" aria-label="Navegación principal">
   <a class="brand" href="./" aria-label="Zaphyrel inicio">
     <svg viewBox="0 0 120 120" aria-hidden="true">
@@ -164,7 +154,6 @@
     <a href="sectores/" data-nav="sectores">Soluciones</a>
     <a href="ecosistema/" data-nav="ecosistema">Web + Interna</a>
     <a href="studio/" data-nav="studio">Demos en Vivo</a>
-    <a href="casos/" data-nav="casos">Prototipos</a>
   </div>
 
   <div class="tools">
@@ -176,10 +165,9 @@
 
 <div class="mob-drawer" id="mobDrawer" aria-hidden="true">
   <a href="./"><span>Inicio</span><span aria-hidden="true">→</span></a>
-  <a href="sectores/"><span>Soluciones (8 Tipos · 16 Rubros)</span><span aria-hidden="true">→</span></a>
+  <a href="sectores/"><span>Soluciones (10 Tipos · 16 Rubros)</span><span aria-hidden="true">→</span></a>
   <a href="ecosistema/"><span>Web + Operación Interna</span><span aria-hidden="true">→</span></a>
   <a href="studio/"><span>Demos en Vivo (12 Módulos)</span><span aria-hidden="true">→</span></a>
-  <a href="casos/"><span>Prototipos y Blueprints</span><span aria-hidden="true">→</span></a>
   <a href="cotizar/"><span>Cotizar y Estimar Precio</span><span aria-hidden="true">→</span></a>
   <a href="https://wa.me/51982797859?text=Hola%20Zaphyrel%2C%20quiero%20consultar%20por%20una%20web%20o%20sistema%20para%20mi%20negocio." target="_blank" rel="noopener noreferrer"><span>WhatsApp +51 982 797 859</span><span aria-hidden="true">↗</span></a>
 </div>
@@ -229,6 +217,14 @@
       </div>
 
       <div class="ch-viewport" id="viewport3d" role="region" aria-label="Muestra interactiva 3D en navegador: gira el emblema de Zaphyrel y prueba los acabados">
+        <div id="hero3dPoster" aria-hidden="true" style="position:absolute;inset:0;display:grid;place-items:center;pointer-events:none">
+          <svg width="168" height="168" viewBox="0 0 120 120" style="opacity:.92">
+            <defs><linearGradient id="hpG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#60A5FA"/><stop offset=".5" stop-color="#A78BFA"/><stop offset="1" stop-color="#E879F9"/></linearGradient></defs>
+            <polygon points="19,51 57,13 63,13 107,57 107,63 63,107 57,107 40.5,90.5 49,82 57.5,94.5 94.5,62.5 94.5,57.5 62.5,25.5 57.5,25.5 25.5,57.5" fill="url(#hpG)" opacity=".92"/>
+            <path d="M 41 37.5 H 82.8 L 61.7 58.6 H 51.9 L 67.5 43 H 36.2 Z" fill="#F3F6FD"/>
+            <path d="M 79 82.5 H 37.2 L 58.3 61.4 H 68.1 L 52.5 77 H 83.8 Z" fill="url(#hpG)"/>
+          </svg>
+        </div>
         <canvas id="hero3d" aria-hidden="true"></canvas>
       </div>
 
@@ -243,12 +239,12 @@
   </div>
 </header>
 
-<!-- 01 · 8 TIPOS REALES DE PROYECTOS Y PRECIOS REFERENCIALES -->
-<section class="zy-reveal" id="tipos-proyectos">
+<!-- 01 · TIPOS REALES DE PROYECTOS, INVENTARIOS, TIENDAS ESPECIALIZADAS Y PRECIOS -->
+<section id="tipos-proyectos">
   <div class="wrap">
-    <p class="eyebrow">01 · Qué tipo de proyecto necesitas</p>
-    <h2>8 tipos de soluciones digitales, <em>según tu objetivo real.</em></h2>
-    <p class="sub">No todas las empresas necesitan un sistema de caja. Elige exactamente lo que buscas — desde una web rápida para campañas hasta un SaaS o un sistema end-to-end conectado. Todos los montos son referenciales (<em>Desde S/ ...</em>) y el precio final se cierra según alcance.</p>
+    <p class="eyebrow">01 · Qué tipo de sistema o plataforma necesitas</p>
+    <h2>Soluciones digitales reales, <em>más allá de una sola caja.</em></h2>
+    <p class="sub">No todas las empresas necesitan lo mismo. Desarrollamos desde webs rápidas y tiendas online especializadas hasta <b>control de inventarios (entradas, salidas, stock, lotes y series)</b>, catálogos técnicos B2B, CRM, marketplaces y plataformas SaaS. Todos los montos son referenciales (<em>Desde S/ ...</em>).</p>
 
     <div class="proj-types-grid">
       <article class="ptype-card">
@@ -313,16 +309,46 @@
 
       <article class="ptype-card">
         <div>
+          <div class="ptype-top"><span class="ptype-cat">Catálogo B2B</span><span class="price-pill">Desde S/ 2,900</span></div>
+          <h3>Catálogo Técnico y Cotizador B2B</h3>
+          <p>Para rubros técnicos (equipos biomédicos, hospitalarios, maquinaria industrial, laboratorio o repuestos): fichas técnicas PDF, filtros y cotización con RUC.</p>
+        </div>
+        <div>
+          <div class="ptype-meta">
+            <span><b>Modo:</b> Portal B2B Web · 2 a 4 sem</span>
+            <span><b>Incluye:</b> Fichas PDF, proformas y postventa</span>
+          </div>
+          <div class="ptype-foot"><a href="cotizar/?type=catalogo_b2b">Cotizar catálogo B2B →</a></div>
+        </div>
+      </article>
+
+      <article class="ptype-card">
+        <div>
+          <div class="ptype-top"><span class="ptype-cat">Inventarios</span><span class="price-pill">Desde S/ 3,200</span></div>
+          <h3>Control de Stock, Entradas y Salidas</h3>
+          <p>Kardex valorizado, registro de ingresos y salidas por almacén o área, stock mínimo con alertas, trazabilidad por lote, vencimiento y número de serie.</p>
+        </div>
+        <div>
+          <div class="ptype-meta">
+            <span><b>Modo:</b> Web / Escáner QR · 3 a 5 sem</span>
+            <span><b>Opcional:</b> Lector de barras y etiquetas QR</span>
+          </div>
+          <div class="ptype-foot"><a href="cotizar/?type=inventario">Cotizar inventario →</a></div>
+        </div>
+      </article>
+
+      <article class="ptype-card">
+        <div>
           <div class="ptype-top"><span class="ptype-cat">CRM / Ventas</span><span class="price-pill">Desde S/ 3,800</span></div>
-          <h3>CRM Comercial y Clientes</h3>
-          <p><em>Gestión de relación con clientes:</em> embudo de ventas, historial por cliente, cotizaciones, recordatorios por WhatsApp y seguimiento de asesores.</p>
+          <h3>CRM Comercial, Personal y Activos</h3>
+          <p>Embudo de ventas, seguimiento de clientes, cotizaciones, control de asistencia/turnos del personal, garantías y cronogramas de mantenimiento técnico.</p>
         </div>
         <div>
           <div class="ptype-meta">
             <span><b>Modo:</b> Web en la nube · 3 a 5 sem</span>
             <span><b>Equipo:</b> Cualquier laptop, PC o celular</span>
           </div>
-          <div class="ptype-foot"><a href="cotizar/?type=crm">Cotizar CRM →</a></div>
+          <div class="ptype-foot"><a href="cotizar/?type=crm">Cotizar CRM / Gestión →</a></div>
         </div>
       </article>
 
@@ -360,7 +386,7 @@
         <div>
           <div class="ptype-top"><span class="ptype-cat">SaaS / Escala</span><span class="price-pill">Desde S/ 6,500</span></div>
           <h3>SaaS o Sistema End-to-End</h3>
-          <p><em>Software como Servicio</em> multi-empresa con suscripciones, o plataforma <em>de extremo a extremo</em> (web + apps móviles/PC + bots + 3D + gerencia).</p>
+          <p>Software como Servicio multi-empresa con suscripciones, o plataforma de extremo a extremo (web + apps móviles/PC + almacén + bots + 3D + gerencia).</p>
         </div>
         <div>
           <div class="ptype-meta">
@@ -372,15 +398,52 @@
       </article>
     </div>
 
+    <div style="margin-top:30px">
+      <p class="eyebrow">Especialización en Comercio Electrónico</p>
+      <h3 style="font-size:clamp(21px,2.2vw,26px);font-weight:700;letter-spacing:-.02em">Tiendas online y catálogos adaptados a cada tipo de negocio</h3>
+      <div class="ecom-types-grid">
+        <article class="ecom-card">
+          <small>Consumo y Retail (B2C)</small>
+          <h3>Tienda de Venta Directa</h3>
+          <p>Pensada para moda, calzado, cosmética, electrónica, hogar o minimarkets con compra rápida en pocos clics.</p>
+          <ul>
+            <li>Variantes de talla, color, modelo y stock real por sede</li>
+            <li>Pasarelas Perú (Culqi, Izipay, Niubiz, Mercado Pago, Yape)</li>
+            <li>Cálculo de envío Lima / provincia y recojo en tienda</li>
+          </ul>
+        </article>
+        <article class="ecom-card">
+          <small>Equipos Técnicos y Especializados (B2B)</small>
+          <h3>Catálogo Técnico y Cotizador Formal</h3>
+          <p>Ideal para distribuidores de equipos biomédicos, hospitalarios, maquinaria industrial, laboratorio, seguridad o repuestos.</p>
+          <ul>
+            <li>Filtros técnicos, fichas descargables en PDF y comparador</li>
+            <li>Carrito de cotización multi-ítem con RUC y proforma PDF</li>
+            <li>Control de garantía, número de serie y mantenimientos</li>
+          </ul>
+        </article>
+        <article class="ecom-card">
+          <small>Distribución y Empresas</small>
+          <h3>Portal Mayorista, Repuestos o Suscripciones</h3>
+          <p>Para importadoras, ferreterías mayoristas, distribuidores B2B o servicios con entregas programadas.</p>
+          <ul>
+            <li>Precios escalonados por volumen y acceso por cliente</li>
+            <li>Reposición rápida de pedidos recurrentes y guías de remisión</li>
+            <li>Entradas y salidas sincronizadas con tu almacén central</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+
     <div class="cta-row" style="margin-top:26px">
       <a class="cta" href="cotizar/"><span>Abrir estimador dinámico en Soles</span><span class="cta-arr" aria-hidden="true">→</span></a>
-      <a class="cta ghost" href="ecosistema/">Ver cómo se conectan las 4 capas</a>
+      <a class="cta ghost" href="studio/?mod=inv">Probar demo de Inventario y Series</a>
     </div>
   </div>
 </section>
 
 <!-- 02 · GUÍA PRÁCTICA: REQUISITOS, EQUIPOS, SUNAT PERÚ Y NORMATIVA (SIN DUDAS) -->
-<section class="zy-reveal" id="requisitos-guia" style="border-top:1px solid var(--line);background:color-mix(in srgb,var(--surface-2) 34%,var(--pearl))">
+<section class="alt-band" id="requisitos-guia">
   <div class="wrap">
     <p class="eyebrow">02 · Guía clara antes de contratar</p>
     <h2>Requisitos, equipos y <em>modos de funcionamiento.</em></h2>
@@ -567,14 +630,14 @@
     </div>
 
     <div class="cta-row" style="margin-top:28px">
-      <a class="cta" href="sectores/"><span>Ver 8 tipos de sistema y 16 rubros</span><span class="cta-arr" aria-hidden="true">→</span></a>
+      <a class="cta" href="sectores/"><span>Ver 10 tipos de sistema y 16 rubros</span><span class="cta-arr" aria-hidden="true">→</span></a>
       <a class="cta ghost" href="studio/">Probar 12 módulos en vivo</a>
     </div>
   </div>
 </section>
 
 <!-- 04 · MODALIDADES E INVERSIÓN REFERENCIAL -->
-<section class="zy-reveal" id="modalidades" style="border-top:1px solid var(--line);background:color-mix(in srgb,var(--surface-2) 34%,var(--pearl))">
+<section class="alt-band" id="modalidades">
   <div class="wrap">
     <p class="eyebrow">04 · Precios referenciales y proceso</p>
     <h2>Inversión transparente, <em>sin pagos mensuales atados.</em></h2>
@@ -695,7 +758,7 @@
         </div>
         <div class="faq" aria-expanded="false">
           <button type="button" aria-expanded="false" aria-controls="faq-a7">¿Cómo pruebo la calidad del trabajo antes de contratar?<span aria-hidden="true">+</span></button>
-          <div class="ans" id="faq-a7">En <a href="studio/" style="text-decoration:underline">Demos en Vivo</a> puedes usar 12 módulos reales en tu navegador sin registrarte, y en <a href="casos/" style="text-decoration:underline">Prototipos</a> puedes revisar código público auditable y blueprints operativos.</div>
+          <div class="ans" id="faq-a7">En <a href="studio/" style="text-decoration:underline">Demos en Vivo</a> puedes probar 12 módulos reales en tu navegador sin registrarte (caja POS, inventario por serie, entradas y salidas, catálogo web, showroom 3D y más) para comprobar la calidad y fluidez antes de contratar.</div>
         </div>
       </div>
     </div>
@@ -727,10 +790,9 @@
     </div>
     <div class="ft-col">
       <h4>Navegación</h4>
-      <a href="sectores/">Soluciones (8 Tipos · 16 Rubros)</a>
+      <a href="sectores/">Soluciones (10 Tipos · 16 Rubros)</a>
       <a href="ecosistema/">Web + Operación Interna</a>
       <a href="studio/">Demos en Vivo (12 Módulos)</a>
-      <a href="casos/">Prototipos y Blueprints</a>
       <a href="cotizar/">Cotizar y Estimar Precio</a>
     </div>
     <div class="ft-col">
@@ -778,6 +840,7 @@ async function bootHero3D() {
     const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
     const hero3d = initHeroEmblem3D(heroCanvas, heroVp, { autoRotate: !reduce });
     if (!hero3d) return;
+    $('#hero3dPoster')?.remove();
     window.__zaphyrelHero3D = hero3d;
     let heroOrbitOn = !reduce;
     let exploded = false;
@@ -820,11 +883,7 @@ async function bootHero3D() {
   } catch (e) {}
 }
 
-if ('requestIdleCallback' in window) {
-  requestIdleCallback(() => bootHero3D(), { timeout: 600 });
-} else {
-  setTimeout(bootHero3D, 80);
-}
+requestAnimationFrame(() => bootHero3D());
 </script>
 </body>
 </html>

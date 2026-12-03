@@ -26,7 +26,7 @@
 <meta name="twitter:image" content="https://zaphyrel.com/assets/og-cotizar.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -91,8 +91,6 @@
 <div class="aura" aria-hidden="true"><i></i><i></i><i></i></div>
 <div class="horizon-grid" aria-hidden="true"></div>
 <canvas id="prismField" aria-hidden="true"></canvas>
-<div class="tactile-grain" aria-hidden="true"></div>
-
 <nav class="hud-top" aria-label="Navegación principal">
   <a class="brand" href="../" aria-label="Zaphyrel inicio">
     <svg viewBox="0 0 120 120" aria-hidden="true">
@@ -128,7 +126,6 @@
     <a href="../sectores/" data-nav="sectores">Soluciones</a>
     <a href="../ecosistema/" data-nav="ecosistema">Web + Interna</a>
     <a href="../studio/" data-nav="studio">Demos en Vivo</a>
-    <a href="../casos/" data-nav="casos">Prototipos</a>
   </div>
 
   <div class="tools">
@@ -140,10 +137,9 @@
 
 <div class="mob-drawer" id="mobDrawer" aria-hidden="true">
   <a href="../"><span>Inicio</span><span aria-hidden="true">→</span></a>
-  <a href="../sectores/"><span>Soluciones (8 Tipos · 16 Rubros)</span><span aria-hidden="true">→</span></a>
+  <a href="../sectores/"><span>Soluciones (10 Tipos · 16 Rubros)</span><span aria-hidden="true">→</span></a>
   <a href="../ecosistema/"><span>Web + Operación Interna</span><span aria-hidden="true">→</span></a>
   <a href="../studio/"><span>Demos en Vivo (12 Módulos)</span><span aria-hidden="true">→</span></a>
-  <a href="../casos/"><span>Prototipos y Blueprints</span><span aria-hidden="true">→</span></a>
   <a href="../cotizar/"><span>Cotizar y Estimar Precio</span><span aria-hidden="true">→</span></a>
   <a href="https://wa.me/51982797859?text=Hola%20Zaphyrel%2C%20quiero%20consultar%20por%20un%20proyecto." target="_blank" rel="noopener noreferrer"><span>WhatsApp +51 982 797 859</span><span aria-hidden="true">↗</span></a>
 </div>
@@ -166,13 +162,15 @@
       <!-- PANEL DE SELECCIÓN -->
       <div class="arch-q">
         <div>
-          <h3>01 · Tipo de Proyecto (8 Formatos)</h3>
+          <h3>01 · Tipo de Proyecto (10 Formatos)</h3>
           <div class="chips" id="cfgType" role="group" aria-label="Seleccionar tipo de proyecto">
             <button class="chip on" type="button" data-type="web" aria-pressed="true">Web Informativa · S/ 900</button>
             <button class="chip" type="button" data-type="landing" aria-pressed="false">Landing Publicidad · S/ 900</button>
             <button class="chip" type="button" data-type="interactivo" aria-pressed="false">Interactivo / 3D · S/ 1,800</button>
-            <button class="chip" type="button" data-type="ecommerce" aria-pressed="false">Tienda Online · S/ 2,600</button>
-            <button class="chip" type="button" data-type="crm" aria-pressed="false">CRM Comercial · S/ 3,800</button>
+            <button class="chip" type="button" data-type="ecommerce" aria-pressed="false">Tienda Online B2C · S/ 2,600</button>
+            <button class="chip" type="button" data-type="catalogo_b2b" aria-pressed="false">Catálogo Técnico B2B · S/ 2,900</button>
+            <button class="chip" type="button" data-type="inventario" aria-pressed="false">Inventario y Entradas/Salidas · S/ 3,200</button>
+            <button class="chip" type="button" data-type="crm" aria-pressed="false">CRM / Personal / Activos · S/ 3,800</button>
             <button class="chip" type="button" data-type="pos" aria-pressed="false">Sistema POS / Interno · S/ 3,800</button>
             <button class="chip" type="button" data-type="marketplace" aria-pressed="false">Marketplace · S/ 6,500</button>
             <button class="chip" type="button" data-type="saas" aria-pressed="false">SaaS / End-to-End · S/ 6,500</button>
@@ -183,25 +181,27 @@
           <h3>02 · Rubro o Actividad Principal</h3>
           <div class="chips" id="cfgSector" role="group" aria-label="Seleccionar rubro principal">
             <button class="chip on" type="button" data-sec="servicios" aria-pressed="true">Servicios / Empresa / Estudio</button>
+            <button class="chip" type="button" data-sec="biomedico" aria-pressed="false">Equipos Biomédicos / Maquinaria B2B</button>
             <button class="chip" type="button" data-sec="retail" aria-pressed="false">Tienda / Retail / Ferretería</button>
+            <button class="chip" type="button" data-sec="stock" aria-pressed="false">Almacén / Inventarios / Logística</button>
             <button class="chip" type="button" data-sec="table" aria-pressed="false">Restaurante / Café</button>
             <button class="chip" type="button" data-sec="club" aria-pressed="false">Discoteca / Eventos</button>
-            <button class="chip" type="button" data-sec="taller" aria-pressed="false">Taller / Flotas</button>
+            <button class="chip" type="button" data-sec="taller" aria-pressed="false">Taller / Servicio Técnico</button>
             <button class="chip" type="button" data-sec="stay" aria-pressed="false">Hotel / Turismo 360°</button>
             <button class="chip" type="button" data-sec="care" aria-pressed="false">Clínica / Salud / Botica</button>
-            <button class="chip" type="button" data-sec="edu" aria-pressed="false">Academia / Instituto / Gym</button>
-            <button class="chip" type="button" data-sec="stock" aria-pressed="false">Almacén / Logística / Planta</button>
             <button class="chip" type="button" data-sec="show3d" aria-pressed="false">Inmobiliaria / Catálogo 3D</button>
           </div>
         </div>
 
         <div>
-          <h3>03 · Integraciones, Normativa Perú y Modos (Opcionales)</h3>
+          <h3>03 · Integraciones, Inventario y Normativa Perú (Opcionales)</h3>
           <div class="chips" id="cfgLayers" role="group" aria-label="Seleccionar integraciones y modos">
             <button class="chip on" type="button" data-layer="legal" aria-pressed="true">Libro de Reclamaciones + Privacidad</button>
+            <button class="chip" type="button" data-layer="kardex" aria-pressed="false">Kardex Entradas/Salidas + Lotes/Series</button>
             <button class="chip" type="button" data-layer="pagos" aria-pressed="false">Pasarelas Perú (Culqi/Izipay/Yape)</button>
             <button class="chip" type="button" data-layer="envios" aria-pressed="false">Cálculo de Envíos Lima / Provincia</button>
             <button class="chip" type="button" data-layer="sunat" aria-pressed="false">Facturación SUNAT (Solo Perú · PSE/OSE)</button>
+            <button class="chip" type="button" data-layer="mantenimiento" aria-pressed="false">Control de Activos, Garantías y SAT</button>
             <button class="chip" type="button" data-layer="offline" aria-pressed="false">Modo Offline sin Internet</button>
             <button class="chip" type="button" data-layer="mobile" aria-pressed="false">App Móvil Android / Reparto</button>
             <button class="chip" type="button" data-layer="bots" aria-pressed="false">Bots WhatsApp + Lectura OCR</button>
@@ -299,14 +299,14 @@
             <label>Rubro o Actividad
               <select id="fSector">
                 <option value="servicios">Servicios / Empresa / Estudio</option>
+                <option value="biomedico">Equipos Biomédicos / Maquinaria B2B</option>
                 <option value="retail">Tienda / Retail / Ferretería</option>
+                <option value="stock">Almacén / Inventarios / Logística</option>
                 <option value="table">Restaurante / Cafetería</option>
                 <option value="club">Discoteca / Bar / Eventos QR</option>
                 <option value="taller">Taller / Servicio Técnico / Flotas</option>
                 <option value="stay">Hotel / Turismo 360°</option>
                 <option value="care">Clínica / Salud / Botica</option>
-                <option value="edu">Instituto / Academia / Gimnasio</option>
-                <option value="stock">Almacén / Logística / Planta</option>
                 <option value="show3d">Inmobiliaria / Catálogo 3D</option>
               </select>
             </label>
@@ -348,10 +348,9 @@
     </div>
     <div class="ft-col">
       <h4>Navegación</h4>
-      <a href="../sectores/">Soluciones (8 Tipos · 16 Rubros)</a>
+      <a href="../sectores/">Soluciones (10 Tipos · 16 Rubros)</a>
       <a href="../ecosistema/">Web + Operación Interna</a>
       <a href="../studio/">Demos en Vivo (12 Módulos)</a>
-      <a href="../casos/">Prototipos y Blueprints</a>
       <a href="../cotizar/">Cotizar y Estimar Precio</a>
     </div>
     <div class="ft-col">
@@ -434,6 +433,26 @@
       reqBase: 'Cuenta bancaria en Perú, RUC o DNI para activar pasarela (Culqi, Izipay, Niubiz o Mercado Pago), lista de productos en Excel y dominio.',
       flows: ['Cobro con tarjeta, Yape/Plin, PagoEfectivo o transferencia verificable.', 'Cálculo automático de envío por distrito/provincia o recojo en local.', 'Incluye Libro de Reclamaciones Virtual (INDECOPI) y políticas legales Perú.']
     },
+    catalogo_b2b: {
+      name: 'Catálogo Técnico B2B y Cotizador Especializado',
+      basePrice: 2900,
+      eta: '2 a 4 semanas',
+      desc: 'Diseñado para empresas de equipos biomédicos, hospitalarios, maquinaria industrial, laboratorio o repuestos: fichas PDF, filtros técnicos y cotización formal con RUC.',
+      ext: 'Catálogo PDF', ops: 'Cotizador RUC', ctrl: 'Postventa B2B',
+      defaultLayers: ['legal', 'mantenimiento'],
+      reqBase: 'Lista técnica de equipos/productos en Excel y fichas técnicas PDF. Solo requiere navegador en PC o celular.',
+      flows: ['Búsqueda avanzada por especificaciones técnicas, categoría o código de parte.', 'Carrito de cotización multi-ítem que genera solicitud formal con RUC y PDF.', 'Portal opcional para consultar garantías, calibraciones y manuales por QR.']
+    },
+    inventario: {
+      name: 'Sistema de Inventarios, Entradas, Salidas y Series',
+      basePrice: 3200,
+      eta: '3 a 5 semanas',
+      desc: 'Control exacto de stock multi-almacén, ingresos por compra/importación, salidas por obra/área/cliente, Kardex valorizado y trazabilidad por lote o número de serie.',
+      ext: 'Almacén / Sede', ops: 'Entradas y Salidas', ctrl: 'Kardex + Series',
+      defaultLayers: ['legal', 'kardex'],
+      reqBase: 'Cualquier PC, laptop o tablet con navegador. Periféricos opcionales: lector de código de barras/QR USB o Bluetooth e impresora de etiquetas.',
+      flows: ['Registro auditable de cada entrada, salida, traslado o merma con usuario y hora.', 'Alertas automáticas de stock mínimo, vencimientos (FEFO) y control por número de serie.', 'Exportación a Excel/PDF y conexión opcional con guías de remisión SUNAT (Perú).']
+    },
     crm: {
       name: 'CRM Comercial y Gestión de Clientes',
       basePrice: 3800,
@@ -478,9 +497,11 @@
 
   const layerDefs = {
     legal: { name: 'Libro de Reclamaciones + Privacidad (INDECOPI)', add: 0 },
+    kardex: { name: 'Kardex de Entradas/Salidas + Lotes y N.º de Serie', add: 550 },
     pagos: { name: 'Pasarelas de Pago Perú (Culqi/Izipay/Niubiz/Yape)', add: 450 },
     envios: { name: 'Cálculo de Envíos Lima / Provincia / Recojo', add: 300 },
     sunat: { name: 'Facturación SUNAT Perú vía PSE/OSE (Solo Perú)', add: 650 },
+    mantenimiento: { name: 'Control de Activos, Garantías y Mantenimiento Técnico', add: 550 },
     offline: { name: 'Modo Híbrido Offline-First (Sin Internet)', add: 600 },
     mobile: { name: 'App Móvil Android / Reparto / Campo', add: 1200 },
     bots: { name: 'Bots WhatsApp + Lectura OCR de Facturas', add: 700 },

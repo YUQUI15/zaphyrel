@@ -26,7 +26,7 @@
 <meta name="twitter:image" content="https://zaphyrel.com/assets/og-studio.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -37,7 +37,7 @@
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Web",
       "url": "https://zaphyrel.com/studio/",
-      "description": "Demostrador interactivo sin registro con 12 módulos conectados: restaurante POS, tiendas retail, discotecas QR, taller, showroom 3D, hotel PMS, clínica, gimnasio, biblioteca, almacén Kardex y cuentas globales.",
+      "description": "Demostrador interactivo sin registro con 12 módulos conectados: restaurante POS, tiendas retail, discotecas QR, taller, showroom 3D, hotel PMS, clínica, gimnasio, control de entradas/salidas por serie, almacén Kardex y cuentas globales.",
       "provider": { "@type": "Organization", "name": "Zaphyrel", "url": "https://zaphyrel.com/" }
     },
     {
@@ -71,8 +71,6 @@
 <div class="aura" aria-hidden="true"><i></i><i></i><i></i></div>
 <div class="horizon-grid" aria-hidden="true"></div>
 <canvas id="prismField" aria-hidden="true"></canvas>
-<div class="tactile-grain" aria-hidden="true"></div>
-
 <nav class="hud-top" aria-label="Navegación principal">
   <a class="brand" href="../" aria-label="Zaphyrel inicio">
     <svg viewBox="0 0 120 120" aria-hidden="true">
@@ -108,7 +106,6 @@
     <a href="../sectores/" data-nav="sectores">Soluciones</a>
     <a href="../ecosistema/" data-nav="ecosistema">Web + Interna</a>
     <a href="../studio/" data-nav="studio">Demos en Vivo</a>
-    <a href="../casos/" data-nav="casos">Prototipos</a>
   </div>
 
   <div class="tools">
@@ -123,7 +120,6 @@
   <a href="../sectores/"><span>Soluciones (16 Rubros)</span><span aria-hidden="true">→</span></a>
   <a href="../ecosistema/"><span>Web + Operación Interna</span><span aria-hidden="true">→</span></a>
   <a href="../studio/"><span>Demos en Vivo (12 Módulos)</span><span aria-hidden="true">→</span></a>
-  <a href="../casos/"><span>Prototipos y Blueprints</span><span aria-hidden="true">→</span></a>
   <a href="../cotizar/"><span>Cotizar mi Proyecto</span><span aria-hidden="true">→</span></a>
   <a href="https://wa.me/51982797859?text=Hola%20Zaphyrel%2C%20quiero%20consultar%20por%20un%20sistema%20para%20mi%20negocio." target="_blank" rel="noopener noreferrer"><span>WhatsApp +51 982 797 859</span><span aria-hidden="true">↗</span></a>
 </div>
@@ -227,7 +223,7 @@
             <button class="tab" type="button" role="tab" aria-selected="false" aria-controls="p-stay" data-t="stay"><span><i class="sync-dot" aria-hidden="true"></i>Hotel PMS y 360°</span><span>07</span></button>
             <button class="tab" type="button" role="tab" aria-selected="false" aria-controls="p-care" data-t="care"><span><i class="sync-dot" aria-hidden="true"></i>Clínica y Citas</span><span>08</span></button>
             <button class="tab" type="button" role="tab" aria-selected="false" aria-controls="p-fit" data-t="fit"><span><i class="sync-dot" aria-hidden="true"></i>Gimnasio QR</span><span>09</span></button>
-            <button class="tab" type="button" role="tab" aria-selected="false" aria-controls="p-lib" data-t="lib"><span>Instituto / Libros</span><span>10</span></button>
+            <button class="tab" type="button" role="tab" aria-selected="false" aria-controls="p-inv" data-t="inv"><span>Entradas / Salidas y Series</span><span>10</span></button>
 
             <span class="rail-cat">Gestión Central</span>
             <button class="tab" type="button" role="tab" aria-selected="false" aria-controls="p-stock" data-t="stock"><span>Almacén Kardex</span><span>11</span></button>
@@ -548,22 +544,22 @@
               </div>
             </div>
 
-            <!-- 10. INSTITUTO / BIBLIOTECA -->
-            <div class="panel-demo" id="p-lib" role="tabpanel">
+            <!-- 10. INVENTARIOS, ENTRADAS/SALIDAS Y EQUIPOS POR SERIE -->
+            <div class="panel-demo" id="p-inv" role="tabpanel">
               <div class="app">
-                <div class="app-h"><div class="biz-wrap"><span class="dot" aria-hidden="true"></span><span class="biz" data-default-biz="Biblioteca Demo · Préstamos QR">Biblioteca Demo · Préstamos QR</span></div><span class="pw">PRÉSTAMOS + CONTROL ESTUDIANTIL</span></div>
+                <div class="app-h"><div class="biz-wrap"><span class="dot" aria-hidden="true"></span><span class="biz" data-default-biz="Almacén Técnico · Entradas, Salidas y Series">Almacén Técnico · Entradas, Salidas y Series</span></div><span class="pw">STOCK + ENTRADAS/SALIDAS + SERIES</span></div>
                 <div class="app-b"><div class="cols">
                   <div class="col">
-                    <h4><span>Catálogo Académico</span></h4>
-                    <div style="display:grid;grid-template-columns:1fr 124px;gap:6px;margin-bottom:8px">
-                      <input class="field-in" id="libQ" type="search" placeholder="Buscar título, código o autor…" aria-label="Buscar libro">
-                      <input class="field-in" id="libStu" type="text" placeholder="Alumno #2108" aria-label="Código de alumno">
+                    <h4><span>Equipos y Stock por Serie / Lote</span></h4>
+                    <div style="display:grid;grid-template-columns:1fr 140px;gap:6px;margin-bottom:8px">
+                      <input class="field-in" id="invQ" type="search" placeholder="Buscar equipo, SKU o serie…" aria-label="Buscar equipo o SKU">
+                      <input class="field-in" id="invDest" type="text" placeholder="Área / Cliente B2B" aria-label="Destino o cliente">
                     </div>
-                    <div id="libRes"></div>
+                    <div id="invRes"></div>
                   </div>
                   <div class="col">
-                    <h4><span>Préstamos y Moras</span><span class="badge warn" id="libLateBadge">1 vencido</span></h4>
-                    <ul class="list" id="libLoans"></ul>
+                    <h4><span>Registro de Entradas y Salidas</span><span class="badge warn" id="invLowBadge">1 stock bajo</span></h4>
+                    <ul class="list" id="invMoves"></ul>
                   </div>
                 </div></div>
               </div>
@@ -662,7 +658,6 @@
       <a href="../sectores/">Soluciones (16 Rubros)</a>
       <a href="../ecosistema/">Web + Operación Interna</a>
       <a href="../studio/">Demos en Vivo (12 Módulos)</a>
-      <a href="../casos/">Prototipos y Blueprints</a>
       <a href="../cotizar/">Configurar Proyecto</a>
     </div>
     <div class="ft-col">
@@ -693,7 +688,7 @@
 </footer>
 
 <div class="cmd" id="cmd" role="dialog" aria-modal="true" aria-label="Buscador global de páginas y módulos">
-  <div class="cmd-box"><input id="cmdIn" placeholder="Ir a Soluciones, Demos, Prototipos o Cotizar…" autocomplete="off" aria-label="Buscar página o módulo"><ul id="cmdList"></ul></div>
+  <div class="cmd-box"><input id="cmdIn" placeholder="Ir a Soluciones, Web + Interna, Demos o Cotizar…" autocomplete="off" aria-label="Buscar página o módulo"><ul id="cmdList"></ul></div>
 </div>
 
 <script src="../assets/zaphyrel-shell.js"></script>

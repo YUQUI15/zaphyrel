@@ -63,7 +63,7 @@ body.page-home .hero::before {
 [data-theme=night] body.page-home .hero::before,
 html[data-theme=night] body.page-home .hero::before {
   background:
-    radial-gradient(720px circle at var(--hx) var(--hy), rgba(236, 207, 166, 0.14), rgba(129, 189, 248, 0.11) 42%, rgba(213, 190, 255, 0.05) 62%, transparent 76%);
+    radial-gradient(720px circle at var(--hx) var(--hy), rgba(124, 196, 250, 0.14), rgba(129, 189, 248, 0.11) 42%, rgba(213, 190, 255, 0.05) 62%, transparent 76%);
 }
 
 body.page-home .hero-grid {
@@ -99,9 +99,7 @@ body.page-home .hero-badge {
   padding: 6px 14px;
   border-radius: 99px;
   border: 1px solid var(--line-strong);
-  background: color-mix(in srgb, var(--paper) 78%, transparent);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  background: var(--paper);
   font: 600 12.5px/1 var(--mono);
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -115,7 +113,7 @@ body.page-home .hero-badge i {
   height: 7px;
   border-radius: 50%;
   background: var(--prism);
-  animation: zyPulseRing 2.6s infinite;
+  
   flex: none;
 }
 
@@ -146,7 +144,7 @@ body.page-home .hero-wordmark {
   line-height: 1;
   background: linear-gradient(120deg, var(--c-sky), var(--c-lav), var(--c-rose), var(--c-orc), var(--c-sky));
   background-size: 220% 220%;
-  animation: zyBeamSweep 9s ease infinite;
+  
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -188,7 +186,7 @@ body.page-home .prism-ribbon span {
   padding: 4px 10px;
   border-radius: 99px;
   border: 1px solid var(--line-strong);
-  background: color-mix(in srgb, var(--paper) 82%, transparent);
+  background: var(--paper);
   box-shadow: var(--rim-top);
 }
 
@@ -231,8 +229,8 @@ body.page-home .prism-ribbon span {
 
 body.page-home #heroTitle {
   font-family: var(--display);
-  font-weight: 500;
-  font-size: clamp(31px, 3.25vw, 44px);
+  font-weight: 700;
+  font-size: clamp(32px, 3.25vw, 44px);
   line-height: 1.07;
   letter-spacing: -0.025em;
   color: var(--ink);
@@ -243,11 +241,11 @@ body.page-home #heroTitle {
 body.page-home #heroTitle .word-prism {
   background: linear-gradient(125deg, var(--c-sky) 0%, var(--c-lav) 48%, var(--c-orc) 100%);
   background-size: 200% auto;
-  animation: zyBeamSweep 8s ease infinite;
+  
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  font-style: italic;
+  font-style: normal;
   font-weight: 600;
   padding-right: 0.06em;
 }
@@ -282,9 +280,7 @@ body.page-home .hero .lead b {
   border: 1px solid var(--line-strong);
   border-radius: 18px;
   padding: 10px;
-  background: color-mix(in srgb, var(--paper) 82%, transparent);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
+  background: var(--paper);
   box-shadow: var(--depth-1), var(--rim-top);
   margin-bottom: 15px;
   display: grid;
@@ -299,7 +295,7 @@ body.page-home .hero .lead b {
 
 .hs-tab {
   border: 1px solid transparent;
-  background: color-mix(in srgb, var(--surface-2) 65%, transparent);
+  background: var(--surface-2);
   border-radius: 12px;
   padding: 8px 10px;
   display: flex;
@@ -340,7 +336,7 @@ body.page-home .hero .lead b {
   gap: 12px;
   padding: 8px 12px;
   border-radius: 12px;
-  background: color-mix(in srgb, var(--surface-2) 55%, var(--pearl));
+  background: var(--surface-2);
   border: 1px solid var(--line);
   min-height: 44px;
 }
@@ -424,9 +420,8 @@ body.page-home .cta:hover .cta-arr {
 
 body.page-home .cta.ghost {
   border: 1px solid var(--line-strong);
-  background: color-mix(in srgb, var(--paper) 82%, transparent);
+  background: var(--paper);
   color: var(--ink);
-  backdrop-filter: blur(10px);
   box-shadow: var(--rim-top);
 }
 
@@ -472,8 +467,7 @@ body.page-home .cta.ghost:hover {
   border: 1px solid var(--line-strong);
   border-radius: 15px;
   padding: 11px 13px;
-  background: color-mix(in srgb, var(--paper) 84%, transparent);
-  backdrop-filter: blur(12px);
+  background: var(--paper);
   box-shadow: var(--rim-top);
   display: grid;
   gap: 3px;
@@ -506,9 +500,7 @@ body.page-home .cta.ghost:hover {
    4. Chamber 3D Sovereign Stage Refinements
    -------------------------------------------------------------------------- */
 body.page-home .chamber {
-  background: color-mix(in srgb, var(--paper) 78%, transparent);
-  backdrop-filter: blur(18px);
-  -webkit-backdrop-filter: blur(18px);
+  background: var(--paper);
 }
 
 .ch-pose-bar {
@@ -519,7 +511,7 @@ body.page-home .chamber {
   gap: 8px;
   padding: 8px 14px;
   border-top: 1px solid var(--line);
-  background: color-mix(in srgb, var(--surface-2) 55%, var(--paper));
+  background: var(--surface-2);
 }
 
 .ch-pose-group {
@@ -576,8 +568,7 @@ html[data-theme=night] .ch-pose-btn[aria-pressed="true"] {
 body.page-home .marquee {
   border-top: 1px solid var(--line-strong);
   border-bottom: 1px solid var(--line-strong);
-  background: color-mix(in srgb, var(--paper) 72%, transparent);
-  backdrop-filter: blur(10px);
+  background: var(--paper);
 }
 
 /* --------------------------------------------------------------------------
@@ -622,7 +613,7 @@ body.page-home section {
 
 .home-sec-copy h2 {
   font-family: var(--display);
-  font-weight: 500;
+  font-weight: 700;
   font-size: clamp(28px, 3.2vw, 42px);
   line-height: 1.08;
   letter-spacing: -0.02em;
@@ -637,9 +628,8 @@ body.page-home section {
 }
 
 .zy-reveal {
-  opacity: 0;
-  transform: translateY(20px);
-  transition: opacity 0.65s var(--ease), transform 0.65s var(--ease);
+  opacity: 1;
+  transform: none;
 }
 
 .zy-reveal.in {
@@ -712,7 +702,7 @@ body.page-home .dual-pill:hover {
   border: 1px solid var(--line-strong);
   border-radius: var(--radius);
   padding: 20px 22px;
-  background: color-mix(in srgb, var(--paper) 88%, var(--surface-2));
+  background: var(--paper);
   box-shadow: var(--depth-1), var(--rim-top);
   display: grid;
   gap: 16px;
@@ -801,7 +791,7 @@ body.page-home .dual-pill:hover {
   padding: 5px;
   border-radius: 99px;
   border: 1px solid var(--line-strong);
-  background: color-mix(in srgb, var(--paper) 82%, transparent);
+  background: var(--paper);
   box-shadow: var(--rim-top);
 }
 
@@ -943,7 +933,7 @@ body.page-home .cta-banner {
   padding: 5px 11px;
   border-radius: 99px;
   border: 1px solid var(--line-strong);
-  background: color-mix(in srgb, var(--paper) 80%, transparent);
+  background: var(--paper);
   font: 500 12.5px/1 var(--mono);
   color: var(--ink-soft);
 }
@@ -1173,8 +1163,8 @@ body.page-home .hero-clean .lead {
 }
 
 [data-theme=night] .pillar-card {
-  background: linear-gradient(160deg, rgba(22, 25, 34, 0.92), rgba(14, 16, 22, 0.96));
-  border-color: rgba(236, 207, 166, 0.2);
+  background: #0E1320;
+  border-color: rgba(124, 196, 250, 0.2);
 }
 
 .pillar-card:hover {
@@ -1195,13 +1185,13 @@ body.page-home .hero-clean .lead {
 
 [data-theme=night] .pillar-ico {
   color: var(--gold);
-  border-color: rgba(236, 207, 166, 0.26);
+  border-color: rgba(124, 196, 250, 0.26);
 }
 
 .pillar-card h3 {
   font-family: var(--display);
-  font-size: 24px;
-  font-weight: 500;
+  font-size: 20px;
+  font-weight: 700;
   line-height: 1.15;
 }
 
@@ -1231,8 +1221,8 @@ body.page-home .hero-clean .lead {
 }
 
 [data-theme=night] .step-card {
-  background: linear-gradient(160deg, rgba(20, 23, 31, 0.92), rgba(13, 15, 21, 0.96));
-  border-color: rgba(236, 207, 166, 0.2);
+  background: #0E1320;
+  border-color: rgba(124, 196, 250, 0.2);
 }
 
 .step-num {
@@ -1247,8 +1237,8 @@ body.page-home .hero-clean .lead {
 
 .step-card h3 {
   font-family: var(--display);
-  font-size: 24px;
-  font-weight: 500;
+  font-size: 20px;
+  font-weight: 700;
   line-height: 1.15;
 }
 
@@ -1280,8 +1270,8 @@ body.page-home .hero-clean .lead {
 }
 
 [data-theme=night] .plan-card {
-  background: linear-gradient(160deg, rgba(22, 25, 34, 0.92), rgba(13, 15, 20, 0.98));
-  border-color: rgba(236, 207, 166, 0.22);
+  background: #0E1320;
+  border-color: rgba(124, 196, 250, 0.22);
 }
 
 .plan-card.featured {
@@ -1291,7 +1281,7 @@ body.page-home .hero-clean .lead {
 }
 
 [data-theme=night] .plan-card.featured {
-  border-color: rgba(236, 207, 166, 0.55);
+  border-color: rgba(124, 196, 250, 0.55);
 }
 
 .plan-eta {
@@ -1310,8 +1300,8 @@ body.page-home .hero-clean .lead {
 
 .plan-card h3 {
   font-family: var(--display);
-  font-size: 28px;
-  font-weight: 500;
+  font-size: 23px;
+  font-weight: 700;
   line-height: 1.12;
   margin-top: 12px;
 }

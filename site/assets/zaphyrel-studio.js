@@ -27,7 +27,7 @@
     fit: 'Gimnasio QR',
     stock: 'Inventario Kardex',
     ledger: 'Cuentas Globales',
-    lib: 'Instituto / Biblioteca'
+    inv: 'Entradas, Salidas y Equipos por Serie'
   };
 
   let activeMod = 'table', simOffline = false;
@@ -508,22 +508,63 @@
     $('#rxOut').innerHTML = a.s.startsWith('Atendido') ? `<div class="boleta"><b>RECETA DIGITAL · ${esc(a.sp)}</b><br>Paciente: ${esc(a.p)}<br><input class="field-in" value="Paracetamol 500mg c/8h · Control 7 días" style="margin-top:6px"></div>` : '';
   });
 
-  /* ---------- 6. INSTITUTO / BIBLIOTECA ---------- */
-  const books = [{ cod: 'RED-04', sh: 'Estante A2', t: 'Redes y Cisco CCNA', a: 'A. Tanenbaum', av: 2, tot: 2 }, { cod: 'ARQ-08', sh: 'Estante C4', t: 'Arquitectura Limpia', a: 'R. Martin', av: 0, tot: 1 }, { cod: 'SQL-15', sh: 'Estante A1', t: 'Bases de Datos SQL', a: 'C. Date', av: 3, tot: 3 }];
-  const loans = [{ t: 'Arquitectura Limpia', u: 'Alumno #2041', due: 'vence mañana', late: false }, { t: 'Ingeniería Hidráulica', u: 'Alumno #1984', due: 'atraso 2 días', late: true }];
-  function drawLib() {
-    if (!$('#libRes')) return;
-    const q = ($('#libQ')?.value || '').toLowerCase();
-    const list = books.filter(b => b.t.toLowerCase().includes(q) || b.a.toLowerCase().includes(q) || b.cod.toLowerCase().includes(q));
-    $('#libRes').innerHTML = list.map(b => `<div class="row"><div><b>${esc(b.t)}</b> <small style="font:400 10.5px var(--mono);color:var(--ink-soft)">${b.cod} · ${b.sh}</small><div style="font-size:11.5px;color:var(--ink-soft)">${esc(b.a)} · ${b.av}/${b.tot} disp.</div></div><button class="btn sm ${b.av ? 'pri' : ''}" type="button" data-i="${books.indexOf(b)}" ${b.av ? '' : 'disabled'}>${b.av ? 'Prestar' : 'Agotado'}</button><span class="b">${b.av ? 'Libre' : '0 disp.'}</span></div>`).join('') || '<p class="empty">Sin coincidencias</p>';
-    $('#libLoans').innerHTML = loans.map((l, i) => `<li><span class="li-main"><i class="li-dot ${l.late ? 'warn' : 'ok'}"></i><span><b>${esc(l.t)}</b><div style="font-size:11px;color:var(--ink-soft)">${esc(l.u)} · ${esc(l.due)}</div></span></span><span class="li-acts"><button class="btn xs" type="button" data-ren="${i}">+3d</button><button class="btn xs pri" type="button" data-ret="${i}">Devolver</button></span></li>`).join('') || '<li class="empty">Sin préstamos pendientes</li>';
-    const lates = loans.filter(x => x.late).length;
-    $('#libLateBadge').textContent = `${lates} vencido${lates === 1 ? '' : 's'}`;
+  /* ---------- 6. INVENTARIOS, ENTRADAS/SALIDAS Y EQUIPOS POR SERIE ---------- */
+  const invItems = [
+    { sku: 'BIO-104', loc: 'Bodega A1', n: 'Monitor Multiparámetro LED', cat: 'Equipo Biomédico · Serie SN-408', av: 3, min: 2 },
+    { sku: 'BIO-218', loc: 'Bodega A2', n: 'Bomba de Infusión Digital', cat: 'Equipo Clínico · Lote L26-09', av: 1, min: 2 },
+    { sku: 'IND-305', loc: 'Rack B3', n: 'Compresor Industrial 5HP', cat: 'Maquinaria Técnica · Garantía 12m', av: 4, min: 2 },
+    { sku: 'LAB-092', loc: 'Rack C1', n: 'Kit Sensores Calibrados', cat: 'Insumo Laboratorio · FEFO 2027', av: 6, min: 3 }
+  ];
+  const invLog = [
+    { tipo: 'SALIDA', n: 'Monitor Multiparámetro LED', ref: 'Clínica Sur · SN-407 (Demo)', ts: 'Hoy 10:15', ret: true },
+    { tipo: 'ENTRADA', n: 'Kit Sensores Calibrados', ref: 'Ingreso Importación #88', ts: 'Hoy 09:00', ret: false }
+  ];
+  function drawInv() {
+    if (!$('#invRes')) return;
+    const q = ($('#invQ')?.value || '').toLowerCase();
+    const list = invItems.filter(it => it.n.toLowerCase().includes(q) || it.sku.toLowerCase().includes(q) || it.cat.toLowerCase().includes(q));
+    $('#invRes').innerHTML = list.map(it => {
+      const idx = invItems.indexOf(it);
+      const low = it.av <= it.min;
+      return `<div class="row"><div><b>${esc(it.n)}</b> <small style="font-size:11.5px;color:var(--ink-soft)">${it.sku} · ${it.loc}</small><div style="font-size:12px;color:var(--ink-soft)">${esc(it.cat)} · <b style="color:${low ? 'var(--warn-dot)' : 'var(--ok-dot)'}">${it.av} en stock</b></div></div><span class="li-acts"><button class="btn xs" type="button" data-in="${idx}">+ Entrada</button><button class="btn xs pri" type="button" data-out="${idx}" ${it.av ? '' : 'disabled'}>− Salida</button></span><span class="b">${it.av} und.</span></div>`;
+    }).join('') || '<p class="empty">Sin equipos o insumos coincidentes</p>';
+    $('#invMoves').innerHTML = invLog.slice(0, 8).map((mv, i) => `<li><span class="li-main"><i class="li-dot ${mv.tipo === 'ENTRADA' ? 'ok' : 'warn'}"></i><span><b>${mv.tipo}: ${esc(mv.n)}</b><div style="font-size:11.5px;color:var(--ink-soft)">${esc(mv.ref)} · ${esc(mv.ts)}</div></span></span><span class="li-acts">${mv.ret ? `<button class="btn xs pri" type="button" data-ret="${i}">Reingresar</button>` : '<span class="badge ok">OK</span>'}</span></li>`).join('') || '<li class="empty">Sin movimientos registrados</li>';
+    const lows = invItems.filter(x => x.av <= x.min).length;
+    $('#invLowBadge').textContent = `${lows} stock bajo${lows === 1 ? '' : 's'}`;
   }
-  drawLib();
-  $('#libQ')?.addEventListener('input', drawLib);
-  $('#libRes')?.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; const bk = books[+b.dataset.i], stu = $('#libStu').value.trim() || 'Alumno #2108'; if (bk.av > 0) bk.av--; loans.unshift({ t: bk.t, u: stu, due: 'retornar en 7 días', late: false }); drawLib(); toast(`Préstamo registrado: ${bk.t}`); });
-  $('#libLoans')?.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.ren !== undefined) { const l = loans[+b.dataset.ren]; l.late = false; l.due = 'renovado (+3 días)'; drawLib(); toast('Renovación aplicada'); return; } if (b.dataset.ret !== undefined) { const rm = loans.splice(+b.dataset.ret, 1)[0]; const bk = books.find(x => x.t === rm.t); if (bk && bk.av < bk.tot) bk.av++; drawLib(); toast(`Devolución recibida: ${rm.t}`); } });
+  drawInv();
+  $('#invQ')?.addEventListener('input', drawInv);
+  $('#invRes')?.addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    const dest = $('#invDest').value.trim() || 'Cliente B2B / Despacho';
+    const hora = new Date().toLocaleTimeString('es-PE', { hour: '2-digit', minute: '2-digit' });
+    if (b.dataset.in !== undefined) {
+      const it = invItems[+b.dataset.in];
+      it.av++;
+      invLog.unshift({ tipo: 'ENTRADA', n: it.n, ref: `Ingreso bodega (${dest})`, ts: `Hoy ${hora}`, ret: false });
+      drawInv();
+      toast(`Entrada registrada (+1): ${it.n}`);
+    } else if (b.dataset.out !== undefined) {
+      const it = invItems[+b.dataset.out];
+      if (it.av > 0) {
+        it.av--;
+        invLog.unshift({ tipo: 'SALIDA', n: it.n, ref: `${dest} · Guía/Serie`, ts: `Hoy ${hora}`, ret: true });
+        drawInv();
+        toast(`Salida registrada (−1): ${it.n}`);
+      }
+    }
+  });
+  $('#invMoves')?.addEventListener('click', e => {
+    const b = e.target.closest('button[data-ret]'); if (!b) return;
+    const mv = invLog[+b.dataset.ret];
+    if (!mv) return;
+    mv.ret = false;
+    const it = invItems.find(x => x.n === mv.n);
+    if (it) it.av++;
+    invLog.unshift({ tipo: 'ENTRADA', n: mv.n, ref: `Reingreso verificado (${mv.ref})`, ts: 'Ahora', ret: false });
+    drawInv();
+    toast(`Reingreso a almacén: ${mv.n}`);
+  });
 
   /* ---------- 7. CATÁLOGO WEB ---------- */
   const prods = [{ n: 'Pack Esencial', c: 'Inicio', p: 45, s: 6 }, { n: 'Plan Mensual', c: 'Servicio', p: 89, s: 4 }, { n: 'Kit Profesional', c: 'Completo', p: 140, s: 3 }, { n: 'Asesoría 1:1', c: 'Sesión', p: 60, s: 8 }];

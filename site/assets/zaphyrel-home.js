@@ -268,33 +268,6 @@
     });
   });
 
-  /* 7. Progressive Scroll Choreography with Safe Fallback */
-  const reveals = Array.from(document.querySelectorAll('.zy-reveal'));
-  if (reveals.length) {
-    const showAll = () => reveals.forEach(el => el.classList.add('in'));
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) {
-      showAll();
-    } else {
-      const io = new IntersectionObserver((entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('in');
-            io.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.06, rootMargin: '0px 0px -24px 0px' });
-
-      reveals.forEach((el) => {
-        const rect = el.getBoundingClientRect();
-        if (rect.top < window.innerHeight * 0.96) {
-          el.classList.add('in');
-        } else {
-          io.observe(el);
-        }
-      });
-
-      // Guarantees clean visibility even during instant jump-links or automated captures
-      setTimeout(showAll, 1600);
-    }
-  }
+  /* 7. Visibilidad inmediata en todos los dispositivos (evita secciones en blanco al desplazar) */
+  document.querySelectorAll('.zy-reveal').forEach(el => el.classList.add('in'));
 })();

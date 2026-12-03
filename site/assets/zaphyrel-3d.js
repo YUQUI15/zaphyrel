@@ -168,19 +168,23 @@ function makeShapeFromSvg(pts, scale = 0.044, cx = 60, cy = 60) {
   return s;
 }
 
+const IS_MOBILE_GPU = () => window.innerWidth <= 820 || Boolean(window.matchMedia?.('(pointer: coarse)')?.matches);
+
 function createRenderer(canvas) {
+  const mob = IS_MOBILE_GPU();
   const renderer = new THREE.WebGLRenderer({
     canvas,
-    antialias: true,
+    antialias: !mob,
     alpha: true,
-    powerPreference: 'high-performance'
+    powerPreference: mob ? 'default' : 'high-performance'
   });
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, mob ? 1.15 : 1.5));
   renderer.toneMapping = THREE.ACESFilmicToneMapping;
   renderer.toneMappingExposure = 1.08;
   renderer.outputColorSpace = THREE.SRGBColorSpace;
-  renderer.shadowMap.enabled = true;
-  renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+  renderer.shadowMap.enabled = !mob;
+  if (!mob) renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+  canvas.addEventListener('webglcontextlost', e => e.preventDefault(), false);
   return renderer;
 }
 
@@ -218,11 +222,14 @@ export function initHeroEmblem3D(canvas, viewport, opts = {}) {
   const hemiLight = new THREE.HemisphereLight(0xf6f9ff, 0x161b2e, 0.72);
   scene.add(hemiLight);
 
+  const mob = IS_MOBILE_GPU();
   const keyLight = new THREE.DirectionalLight(0xffffff, 1.85);
   keyLight.position.set(5, 7, 6);
-  keyLight.castShadow = true;
-  keyLight.shadow.mapSize.set(1024, 1024);
-  keyLight.shadow.bias = -0.0004;
+  keyLight.castShadow = !mob;
+  if (!mob) {
+    keyLight.shadow.mapSize.set(512, 512);
+    keyLight.shadow.bias = -0.0004;
+  }
   scene.add(keyLight);
 
   const skyLight = new THREE.PointLight(0x81BDF8, 5.2, 16);
@@ -278,11 +285,11 @@ export function initHeroEmblem3D(canvas, viewport, opts = {}) {
     attenuationDistance: 0.42,
     emissive: new THREE.Color(col),
     emissiveIntensity: 0.28,
-    transmission: 0.34,
-    transparent: true,
-    opacity: 0.96,
+    transmission: mob ? 0 : 0.34,
+    transparent: !mob,
+    opacity: mob ? 1.0 : 0.96,
     roughness: 0.09,
-    metalness: 0.12,
+    metalness: mob ? 0.32 : 0.12,
     ior: 1.56,
     thickness: 0.85,
     clearcoat: 1.0,
@@ -507,14 +514,15 @@ export function initHeroEmblem3D(canvas, viewport, opts = {}) {
   function setFinish(mode) {
     finishMode = mode;
     const fCols = getActiveFacetColors();
+    const effTrans = mob ? 0 : glassTrans;
     if (mode === 'prisma') {
       facetMats.forEach((m, i) => {
         m.color.copy(fCols[i]);
         m.attenuationColor.copy(fCols[i]);
         m.emissive.copy(fCols[i]);
         m.emissiveIntensity = 0.28 * colorBoost;
-        m.transmission = glassTrans;
-        m.metalness = 0.12;
+        m.transmission = effTrans;
+        m.metalness = mob ? 0.32 : 0.12;
         m.roughness = 0.09;
       });
       chassisMat.color.setHex(0xeaf2ff);
@@ -535,7 +543,7 @@ export function initHeroEmblem3D(canvas, viewport, opts = {}) {
         m.attenuationColor.copy(fCols[i]);
         m.emissive.copy(fCols[i]);
         m.emissiveIntensity = 0.24 * colorBoost;
-        m.transmission = Math.min(0.22, glassTrans * 0.65);
+        m.transmission = mob ? 0 : Math.min(0.22, glassTrans * 0.65);
         m.metalness = 0.82;
         m.roughness = 0.14;
       });
@@ -557,7 +565,7 @@ export function initHeroEmblem3D(canvas, viewport, opts = {}) {
         m.attenuationColor.copy(fCols[i]);
         m.emissive.copy(fCols[i]);
         m.emissiveIntensity = 0.22 * colorBoost;
-        m.transmission = Math.min(0.30, glassTrans * 0.85);
+        m.transmission = mob ? 0 : Math.min(0.30, glassTrans * 0.85);
         m.metalness = 0.10;
         m.roughness = 0.20;
       });
@@ -664,9 +672,14 @@ export function initHeroEmblem3D(canvas, viewport, opts = {}) {
   }
 
   let lastTime = performance.now();
+  const minFrameMs = mob ? 33 : 16;
   function loop(now) {
     raf = null;
     if (!vis || document.hidden) return;
+    if (now - lastTime < minFrameMs) {
+      raf = requestAnimationFrame(loop);
+      return;
+    }
     const dt = Math.min(0.05, (now - lastTime) / 1000);
     lastTime = now;
     renderFrame(dt);

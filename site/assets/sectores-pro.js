@@ -91,7 +91,7 @@
       desc: 'Conectamos la capa web y administrativa directamente con puertas de acceso, pantallas industriales en cocina, impresoras remotas por área (bar vs parrilla) y básculas por puerto serial.',
       tags: ['Torniquetes QR / RFID', 'Pantallas KDS Táctiles', 'Impresoras IP por Zona', 'Básculas Serial / USB'],
       bullets: [
-        ['Bloqueo automático en puerta por mora o aforo', 'En clubes, gimnasios o institutos, el torniquete valida membresía vigente o entrada QR cifrada anti-captura de pantalla en 120 ms.'],
+        ['Bloqueo automático en puerta por mora o aforo', 'En clubes, gimnasios o eventos privados, el torniquete valida membresía vigente o entrada QR cifrada anti-captura de pantalla en 120 ms.'],
         ['Enrutamiento inteligente a cocina y barras', 'Los tragos imprimen en barra, entradas en cocina fría y carnes en parrilla con temporizador de demora visible para el chef.'],
         ['Pesaje conectado sin error humano', 'En minimarkets o plantas, el peso de la balanza viaja directo al monto del POS eliminando errores de digitación en productos a granel.']
       ]
@@ -426,33 +426,33 @@
       }
     },
     {
-      id: 'educacion', num: '11', cat: 'servicios', catLabel: 'Turismo, Edu & 3D',
-      name: 'Institutos, Academias, Colegios & Bibliotecas', shortName: 'Educación & Bibliotecas',
-      badge: 'Matrícula ·QR · Biblioteca', badgeOk: true, mod: 'lib', ficha: '', bizParam: 'Instituto / Academia',
-      platforms: ['Portal Estudiante/Padre', 'Control Carné QR', 'Biblioteca Híbrida QR', 'Motor Pensiones + SUNAT'],
-      thesis: 'Matrícula online, portal de notas y pensiones, bloqueo inteligente de carné QR en puerta por mora, emisión de certificados verificables y biblioteca física + digital integrada.',
-      kpis: [{ k: 'CATÁLOGO VIVO', v: 'Físico + OpenAlex' }, { k: 'PENSIONES', v: 'Bot + Facturación' }, { k: 'VERIFICACIÓN', v: 'QR Anti-Fraude' }],
-      hardware: ['Lector Carnet Estudiantil QR', 'Molinete Acceso Campus', 'Impresora Etiquetas Lomo Libro', 'Escáner Documentos'],
+      id: 'biomedico', num: '11', cat: 'servicios', catLabel: 'Técnico, Turismo & 3D',
+      name: 'Equipos Biomédicos, Maquinaria Técnica e Importadoras B2B', shortName: 'Equipos Técnicos & B2B',
+      badge: 'Catálogo PDF · Series · SAT', badgeOk: true, mod: 'inv', ficha: '', bizParam: 'Equipos Biomédicos / Maquinaria B2B',
+      platforms: ['Catálogo Técnico B2B', 'Cotizador Multi-Ítem PDF', 'Inventario por Serie y Lote', 'Mantenimiento y Garantías'],
+      thesis: 'Catálogo web especializado para equipos médicos, hospitalarios, industriales o de laboratorio: fichas técnicas descargables, cotizador formal con RUC, control de entradas/salidas por número de serie y alertas de calibración.',
+      kpis: [{ k: 'TRAZABILIDAD', v: 'N.º de Serie + Lote' }, { k: 'COTIZACIÓN B2B', v: 'Proforma PDF + RUC' }, { k: 'POSTVENTA', v: 'Alertas Calibración' }],
+      hardware: ['Lector Código de Barras / QR', 'Impresora Etiquetas de Serie', 'PC o Tablet en Almacén', 'Celular Técnico de Campo'],
       layers: [
-        { short: '01 Portal', tag: '01 · ADMISIÓN, PORTAL ALUMNO & PADRES', title: 'Matrícula Online, Horarios, Notas & Pagos Directos', desc: 'Estudiantes y apoderados descargan boletas, consultan récord académico en tiempo real y abonan mensualidades por Yape/pasarela sin hacer fila en secretaría.', devices: 'Portal Web Responsive Estudiante/Padre', protocols: 'Validación instantánea de voucher · Horarios', roles: 'Alumno · Apoderado · Admisión' },
-        { short: '02 Campus', tag: '02 · ASISTENCIA QR, BIBLIOTECA & AULAS', title: 'Check-In QR Campus + Gestión Híbrida de Biblioteca', desc: 'Controla ingreso al campus y préstamos físicos por código de barras/QR con alertas de mora, combinado con búsqueda digital segura vía metadatos OpenAlex.', devices: 'Control Puerta QR + Módulo Bibliotecario', protocols: 'Separación física/digital · Devolución con sanción auto', roles: 'Vigilancia · Bibliotecario · Docente' },
-        { short: '03 Tesorería', tag: '03 · PENSIONES, MORAS & FACTURACIÓN MASIVA', title: 'Cronogramas, Becas & Emisión Automática SUNAT', desc: 'Genera automáticamente cuotas de todo el ciclo, aplica descuentos por pronto pago o becas y emite comprobantes al detectar transferencias.', devices: 'Núcleo Tesorería Educativa + OSE', protocols: 'Conciliación bancaria · Recordatorios WhatsApp', roles: 'Tesorería · Secretaría Académica' },
-        { short: '04 Dirección', tag: '04 · DESERCIÓN, CERTIFICACIÓN & AUDITORÍA', title: 'Certificados con QR Verificable & Retención Escolar', desc: 'Emite diplomas y constancias con QR verificable en web contra falsificaciones y detecta alumnos con inasistencias seguidas antes del retiro.', devices: 'Consola Dirección Académica', protocols: 'Validación pública certificados · Radar abandono', roles: 'Director · Coordinación Académica' }
+        { short: '01 Catálogo B2B', tag: '01 · CATÁLOGO TÉCNICO Y COTIZADOR FORMAL', title: 'Fichas Técnicas PDF, Filtros por Especificación y Carrito de Cotización', desc: 'Clínicas, empresas o constructoras filtran equipos por potencia, certificación o uso, descargan ficha técnica en PDF y solicitan proforma formal con RUC en segundos.', devices: 'Portal Web B2B + Buscador Técnico', protocols: 'Descarga ficha PDF · Cotización multi-ítem · WhatsApp', roles: 'Comprador Técnico · Jefe de Compras · Asesor B2B' },
+        { short: '02 Almacén', tag: '02 · INVENTARIO, ENTRADAS Y SALIDAS POR SERIE', title: 'Control de Stock, Lotes, Números de Serie y Guías de Remisión', desc: 'Registra cada ingreso de importación y cada salida a cliente, demostración o consignación con número de serie único, stock mínimo y guía electrónica SUNAT (Perú).', devices: 'Panel Almacén + Escáner Barras / QR', protocols: 'Entradas y salidas auditadas · Stock por sede/bodega', roles: 'Almacenero · Logística · Importaciones' },
+        { short: '03 Postventa', tag: '03 · INSTALACIÓN, GARANTÍAS Y MANTENIMIENTO', title: 'Historial por Número de Serie y Cronograma Preventivo', desc: 'Cada equipo vendido guarda su fecha de instalación, garantía vigente, certificados de calibración, repuestos usados y avisos automáticos de mantenimiento preventivo.', devices: 'Módulo Servicio Técnico + App Campo', protocols: 'Acta con foto y firma digital · Alerta vencimiento', roles: 'Ingeniero de Campo · Jefe Técnico' },
+        { short: '04 Dirección', tag: '04 · MARGEN POR IMPORTACIÓN Y CONTRATOS', title: 'Rentabilidad por Lote, Equipos en Consignación y Renovaciones', desc: 'Visualiza valorización exacta del inventario, equipos prestados en demo, contratos de mantenimiento activos y margen neto por línea técnica.', devices: 'Tablero Gerencial B2B', protocols: 'Kardex valorizado · Alertas reposición y contratos', roles: 'Gerencia Comercial · Dirección' }
       ],
       innovations: [
-        { tag: 'EDTECH · CERTIFICADOS QR', title: 'Títulos y constancias imposibles de adulterar con verificación web pública', detail: 'Cualquier empleador escanea el QR impreso del certificado y confirma nombre, notas y fecha real directo en tu portal oficial en 1 segundo.' },
-        { tag: 'BIBLIOTECA · HÍBRIDA ZERO-COPYRIGHT', title: 'Inventario Excel + QR de estantes unido a repositorio OpenAlex abierto', detail: 'Separa los libros físicos catalogados de tu sede del buscador académico de artículos abiertos verificados, sin alojar PDFs ilegales en tu servidor.' },
-        { tag: 'PADRES · TRANSPARENCIA VIVO', title: 'Aviso WhatsApp instantáneo al padre al cruzar puerta o faltar a clase', detail: 'En academias y colegios, apenas el alumno registra su QR en torno o el docente toma lista en 1 clic, el apoderado recibe confirmación al instante.' },
-        { tag: 'COBRANZA · SUAVE Y EFECTIVA', title: 'Escalera automática de cobranza + beca pronto pago', detail: 'Envía links de pago 3 días antes del vencimiento evitando llamadas incómodas en secretaría, y habilita automáticamente examen o biblioteca al pagar.' }
+        { tag: 'CATÁLOGO B2B · CERO FRICCIÓN', title: 'Buscador técnico por especificaciones + proforma PDF automática con RUC', detail: 'En vez de responder 20 correos pidiendo fichas técnicas, el cliente compara modelos, descarga especificaciones y genera su solicitud de cotización formal en un clic.' },
+        { tag: 'INVENTARIO · TRAZABILIDAD TOTAL', title: 'Control de entradas, salidas, consignaciones y demostraciones por número de serie', detail: 'Sabes exactamente qué equipo está en bodega, cuál salió en demostración a una clínica y cuál tiene garantía activa, evitando pérdidas de activos de alto valor.' },
+        { tag: 'POSTVENTA · INGRESO RECURRENTE', title: 'Recordatorios automáticos de calibración y mantenimiento preventivo', detail: 'El sistema avisa al cliente y a tu equipo técnico 15 días antes de vencer la calibración o mantenimiento, convirtiendo cada venta en servicio recurrente.' },
+        { tag: 'PORTAL CLIENTE · QR EN EQUIPO', title: 'Etiqueta QR física en cada máquina para ver manual, garantía y pedir soporte', detail: 'Al escanear el QR adherido al equipo, el cliente ve el historial técnico, descarga el manual y abre un ticket de servicio con el número de serie precargado.' }
       ],
       hier: {
-        out: 'Campus ordenado, cobranza automatizada y biblioteca/academia en un solo ecosistema',
-        outDesc: 'Cada pago, asistencia y préstamo sincroniza con acceso al campus, notas y dirección.',
+        out: 'Catálogo técnico B2B conectado a inventario por serie, guías y servicio postventa',
+        outDesc: 'Desde la cotización online hasta la salida de almacén y el mantenimiento preventivo, todo queda unido por número de serie.',
         tiers: [
-          ['NIVEL 01 · CAMPUS & BIBLIOTECA', 'Puerta, Aulas & Estantes', 'Check-in estudiantil QR, préstamo ágil de ejemplares y aviso en tiempo real a apoderados.', 'Control QR', ''],
-          ['NIVEL 02 · PORTAL & DOCENTES', 'Alumnos, Padres & Profesores', 'Asistencia en 1 clic, subida de notas y matrículas digitales sin papeleo manual.', 'Campus Web', 'ok'],
-          ['NIVEL 03 · TESORERÍA AUTO', 'Cobranzas & Secretaría', 'Conciliación Yape/BCP automática, cronogramas flexibles y emisión SUNAT masiva.', 'Finanzas Edu', ''],
-          ['NIVEL 04 · DIRECCIÓN', 'Promotoría & Rectorado', 'Deserción por ciclo, morosidad comparada y verificación antifraude de egresados.', 'BI Académico', 'ok']
+          ['NIVEL 01 · ALMACÉN & CAMPO', 'Entradas, Salidas & Técnicos', 'Registro de ingresos/salidas con lector QR, despacho de equipos y actas de mantenimiento con foto.', 'Stock & SAT', ''],
+          ['NIVEL 02 · COMERCIAL B2B', 'Catálogo Técnico & Cotizaciones', 'Proformas PDF con RUC, seguimiento de licitaciones/cotizaciones y lista de precios por volumen.', 'Ventas B2B', 'ok'],
+          ['NIVEL 03 · ADMINISTRACIÓN', 'SUNAT Perú & Garantías', 'Guías de remisión, facturas vía PSE/OSE (Perú), cuentas por cobrar y pólizas de garantía.', 'Operación', ''],
+          ['NIVEL 04 · GERENCIA', 'Kardex Valorizado & Contratos', 'Rotación de stock, alertas de reposición, equipos en demo y rentabilidad por importación.', 'Dirección BI', 'ok']
         ]
       }
     },
